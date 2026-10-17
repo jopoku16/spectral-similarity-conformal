@@ -1,0 +1,11 @@
+experiment 1b: rep 0
+experiment 1b: rep 25
+experiment 1b: rep 50
+experiment 1b: rep 75
+experiment 1b: rep 100
+experiment 1b: rep 125
+experiment 1b: rep 150
+experiment 1b: rep 175
+experiment 1b: rep 200
+experiment 1b: rep 225
+done 1b

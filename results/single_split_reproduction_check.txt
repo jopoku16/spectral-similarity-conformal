@@ -1,0 +1,13 @@
+U.S. utilities, Split: |coverage difference| 0.00e+00, |width difference| 1.78e-15
+U.S. utilities, Projected ACI: |coverage difference| 0.00e+00, |width difference| 0.00e+00
+U.S. utilities, Projected Spectral ACI: |coverage difference| 0.00e+00, |width difference| 0.00e+00
+U.S. gasoline, Split: |coverage difference| 0.00e+00, |width difference| 8.33e-17
+U.S. gasoline, Projected ACI: |coverage difference| 0.00e+00, |width difference| 0.00e+00
+U.S. gasoline, Projected Spectral ACI: |coverage difference| 0.00e+00, |width difference| 0.00e+00
+Seattle temperature, Split: |coverage difference| 0.00e+00, |width difference| 0.00e+00
+Seattle temperature, Projected ACI: |coverage difference| 1.11e-16, |width difference| 1.78e-15
+Seattle temperature, Projected Spectral ACI: |coverage difference| 1.11e-16, |width difference| 0.00e+00
+German electricity, Split: |coverage difference| 0.00e+00, |width difference| 2.84e-14
+German electricity, Projected ACI: |coverage difference| 0.00e+00, |width difference| 0.00e+00
+German electricity, Projected Spectral ACI: |coverage difference| 0.00e+00, |width difference| 5.68e-14
+largest difference (coverage, or relative width) 3.99e-16

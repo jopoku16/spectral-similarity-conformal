@@ -1,0 +1,6 @@
+dataset,source,frequency,working_period
+co2_weekly,statsmodels.datasets.co2,weekly,52
+sunspots_annual,statsmodels.datasets.sunspots,annual,11
+elnino_monthly,statsmodels.datasets.elnino,monthly,12
+realgdp_quarterly,statsmodels.datasets.macrodata,quarterly,4
+nile_annual,statsmodels.datasets.nile,annual,10

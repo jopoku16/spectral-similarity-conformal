@@ -1,0 +1,4 @@
+seed 1, n 600: max |reference - mine| = 0.000e+00; infinite values agree: True
+seed 2, n 900: max |reference - mine| = 0.000e+00; infinite values agree: True
+seed 3, n 400: max |reference - mine| = 0.000e+00; infinite values agree: True
+overall max difference 0.000e+00

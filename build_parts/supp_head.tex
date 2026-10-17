@@ -1,0 +1,50 @@
+
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{splitgray}{RGB}{113,128,150}
+\definecolor{acigold}{RGB}{214,158,46}
+\definecolor{spectralgreen}{RGB}{56,161,105}
+\definecolor{hybridorange}{RGB}{192,86,33}
+\usepackage[authoryear,round]{natbib}
+\usepackage{hyperref}
+\emergencystretch=2em
+
+\newtheorem{assumption}{Assumption}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+\newcommand{\mainref}[1]{\textup{(main paper, #1)}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Supplementary Materials\par}
+\vspace{0.6em}
+{\large Spectral Similarity Weights for Adaptive Conformal Prediction: A Bias-Variance Account and a Benchmark\par}
+\vspace{0.6em}
+{\normalsize Jeffery Opoku and David Banahene\par}
+\vspace{0.4em}
+{\small Corresponding author: Jeffery Opoku, University of Texas Rio Grande Valley, School of Mathematical and Statistical Sciences, Edinburg, Texas, United States. Email: \texttt{jeffery.opoku01@utrgv.edu}\par}
+\end{center}
+
+\vspace{1em}
+\noindent
+This document holds the proofs, method and simulation details, the complete result tables for the rolling-origin study, and the feature lag distances. Sections, tables and figures here carry an ``S'' prefix. Numbered results without that prefix are in the main paper. The result tables are generated from the files in \path{results/} by \path{src/make_revision_tables.py}. Tables~\ref{tab:pidcheck} and~\ref{tab:calib-ess} are typed from \path{results/pid_reference_check.txt} and \path{results/calibration_ess_check.csv}.
+
+\vspace{1em}

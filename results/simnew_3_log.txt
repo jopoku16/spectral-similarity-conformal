@@ -1,0 +1,16 @@
+experiment 3: rep 0
+experiment 3: rep 25
+experiment 3: rep 50
+experiment 3: rep 75
+experiment 3: rep 100
+experiment 3: rep 125
+experiment 3: rep 150
+experiment 3: rep 175
+experiment 3: rep 200
+experiment 3: rep 225
+ regime   rep  true_conditional_coverage  deficit  mismatch_weight    n_eff  eps_n  deficit_within_bound  deficit_within_mismatch  uniform_true_conditional_coverage  uniform_deficit  uniform_mismatch_weight  uniform_within_bound
+      0 124.5                     0.9434  -0.0434           0.2659 136.5739 0.2002                   1.0                   0.9653                             1.0000          -0.1000                     0.75                   1.0
+      1 124.5                     0.8816   0.0184           0.2860 178.4438 0.1756                   1.0                   1.0000                             0.9631          -0.0631                     0.75                   1.0
+      2 124.5                     0.8302   0.0698           0.2697 164.5010 0.1864                   1.0                   0.9985                             0.6431           0.2569                     0.75                   1.0
+      3 124.5                     0.9166  -0.0166           0.2793 175.3336 0.1793                   1.0                   0.9998                             0.9936          -0.0936                     0.75                   1.0
+done 3

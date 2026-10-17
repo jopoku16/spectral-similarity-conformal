@@ -1,0 +1,11 @@
+phase simulation 1b: rep 0
+phase simulation 1b: rep 25
+phase simulation 1b: rep 50
+phase simulation 1b: rep 75
+phase simulation 1b: rep 100
+phase simulation 1b: rep 125
+phase simulation 1b: rep 150
+phase simulation 1b: rep 175
+phase simulation 1b: rep 200
+phase simulation 1b: rep 225
+done 1b

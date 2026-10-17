@@ -1,0 +1,9 @@
+Finished U.S. utilities
+Finished U.S. gasoline
+Finished Seattle temperature
+Finished German electricity
+Finished Mauna Loa CO2
+Finished Sunspots
+Finished El Nino
+Finished U.S. real GDP
+Finished Nile flow

@@ -1,0 +1,5 @@
+dataset,n_calibration,n_test,selected_bandwidth,safeguard_bandwidth,gated_median_bandwidth,gated_share_uniform
+U.S. utilities,207,208,0.04,0.04,0.12,0.0
+U.S. gasoline,362,363,0.06,0.06,0.06,0.0
+Seattle temperature,219,220,0.04,0.04,0.04,0.0
+German electricity,875,876,0.35,0.35,0.35,0.0

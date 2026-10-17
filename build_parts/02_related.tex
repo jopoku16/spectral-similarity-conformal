@@ -1,0 +1,46 @@
+\section{Related Work}
+
+\subsection{Conformal prediction and its limits for ordered data}
+
+Split conformal prediction gives finite-sample marginal coverage under exchangeability and can sit on top of almost any prediction model \citep{lei2018distribution,angelopoulos2023gentle}. Jackknife+ and conformalized quantile regression refine the idea \citep{barber2021predictive,romano2019conformalized}. For ordered data, exchangeability is the weak point. A residual from last summer may say little about next winter.
+
+\citet{tibshirani2019conformal} reweight calibration scores under covariate shift. \citet{barber2023conformal} study conformal prediction with fixed weights and without exchangeability. Their coverage bound loses the weighted total variation distance between the test residual and each calibration residual. Localized conformal methods use nearby calibration points to improve conditional behaviour \citep{guan2023localized,hore2023conformal}. This paper also localizes, but the neighbourhood is defined by the local frequency content of the series. It is closest to the weighting in \citet{barber2023conformal}, and Corollary~\ref{cor:barber} applies their bound to a model with recurring regimes.
+
+\subsection{Conformal methods for time series}
+
+EnbPI and sequential predictive conformal inference (SPCI) use the dependence of residuals in time \citep{xu2021enbpi,xu2022sequential}. SPCI fits a model to past residuals to predict the quantile of the next one, so it is the closest published competitor to any method that tries to learn structure in the residuals. We did not run EnbPI or SPCI. Both need a bootstrap ensemble or a quantile forest around the point forecaster, which would change the forecasting model that all other methods share. The conformal PID score forecaster, described next, plays a similar role and was run.
+
+Adaptive conformal inference (ACI) updates the miscoverage level after each observation \citep{gibbs2021adaptive}. AgACI combines ACI experts with different learning rates \citep{zaffran2022adaptive}, and strongly adaptive online conformal prediction pursues the same aim with online learning tools \citep{bhatnagar2023improved}. Conformal PID control adds a tangent integrator and a score forecaster to a quantile tracker, and was designed for seasonal and trending errors \citep{angelopoulos2023pid}. Other work uses dynamic programming or related ideas for the interval width \citep{yang2024bellman,stocker2025gentle}, and copula or dual-splitting methods for multi-step forecasts \citep{sun2022copula,yu2025dual}. These last methods answer different questions and are not compared here.
+
+Conformal PID control and AgACI are the strongest baselines for our question. They adapt to a changing error level through feedback, without selecting which past residuals are relevant. Spectral weighting selects residuals and then adds the same kind of feedback. Whether the selection adds anything beyond the feedback is the empirical question of this paper.
+
+\subsection{Local spectra}
+
+The features are local summaries of oscillatory behaviour, in the spirit of locally stationary time series \citep{dahlhaus1997fitting,dahlhaus2009empirical}. We do not assume local stationarity or any model for the spectrum. The features are coordinates for similarity, and nothing more.
+
+\subsection{Relation to the companion paper}
+\label{sec:companion}
+
+The same authors have a companion manuscript on streaming data under drift \citep{opoku2026dasc}. The two share the core of the method: causal local Fourier features, Gaussian kernel weights on calibration residuals, an effective sample size through Hoeffding's inequality, a Lipschitz condition on conditional residual laws, and the adaptive level update. Table~\ref{tab:companion} lists what differs. The difference is real but narrow, and a reader could reasonably see the two as one line of work. The companion paper also states its Lipschitz condition for features computed from past responses. Its theory has not been rechecked here against Remark~\ref{rem:excluded}.
+
+\begin{table}[h]
+\centering
+\caption{Differences between this paper and the companion manuscript \citep{opoku2026dasc}. Entries for the companion are taken from its text.}
+\label{tab:companion}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.17\linewidth}p{0.38\linewidth}p{0.38\linewidth}@{}}
+\toprule
+ & This paper & Companion (drift-aware) \\
+\midrule
+Setting & Ordered series with recurring seasons or regimes; one-step forecasts; rolling-origin and single chronological splits & Streaming data with drift \\
+Features & Normalized powers at the first six Fourier frequencies of a causal window (window length set per series) & Six-band periodogram, window length 64, $\ell_2$ normalized \\
+Weights & $\exp\{-d^2/(2b^2)\}$, bandwidth chosen on a validation part of the calibration block, plus an effective sample size rule & $\exp\{-d^2/h^2\}$, bandwidth fixed at 0.55 \\
+Drift handling & None in the method; effective sample size used as a diagnostic and a bandwidth rule & Drift score and drift-gated calibration window \\
+Level update & Projected ACI, $\alpha_t\in[0.005,0.50]$ & Projected ACI, $\alpha_t\in[0.01,0.35]$ \\
+Theory & Working model with exogenous features; fixed-time bound; effective sample size concentration; cluster mismatch bound; bandwidth rate; pathwise identity & Lipschitz-based instantaneous bound; data-dependent bound; mixing concentration; gate trade-off; long-run result \\
+Evidence & Four simulations; nine public series with four origins each; four single splits; Conformal PID and AgACI compared & Synthetic streams and stress tests; household electricity, hourly weather, financial volatility \\
+\bottomrule
+\end{tabular}
+\end{table}
+

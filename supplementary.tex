@@ -1,0 +1,298 @@
+
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{splitgray}{RGB}{113,128,150}
+\definecolor{acigold}{RGB}{214,158,46}
+\definecolor{spectralgreen}{RGB}{56,161,105}
+\definecolor{hybridorange}{RGB}{192,86,33}
+\usepackage[authoryear,round]{natbib}
+\usepackage{hyperref}
+\emergencystretch=2em
+
+\newtheorem{assumption}{Assumption}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+\newcommand{\mainref}[1]{\textup{(main paper, #1)}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Supplementary Materials\par}
+\vspace{0.6em}
+{\large Spectral Similarity Weights for Adaptive Conformal Prediction: A Bias-Variance Account and a Benchmark\par}
+\vspace{0.6em}
+{\normalsize Jeffery Opoku and David Banahene\par}
+\vspace{0.4em}
+{\small Corresponding author: Jeffery Opoku, University of Texas Rio Grande Valley, School of Mathematical and Statistical Sciences, Edinburg, Texas, United States. Email: \texttt{jeffery.opoku01@utrgv.edu}\par}
+\end{center}
+
+\vspace{1em}
+\noindent
+This document holds the proofs, method and simulation details, the complete result tables for the rolling-origin study, and the feature lag distances. Sections, tables and figures here carry an ``S'' prefix. Numbered results without that prefix are in the main paper. The result tables are generated from the files in \path{results/} by \path{src/make_revision_tables.py}. Tables~\ref{tab:pidcheck} and~\ref{tab:calib-ess} are typed from \path{results/pid_reference_check.txt} and \path{results/calibration_ess_check.csv}.
+
+\vspace{1em}
+
+\section{Additional Method Details}
+
+\subsection{Weighted quantile computation}
+
+The weighted quantile is computed by sorting the calibration residuals. Let \(R_{(1)}\le\cdots\le R_{(N)}\) be the sorted residuals and \(w_{(j)}\) the weight attached to \(R_{(j)}\). The radius is
+\[
+ q_t(\alpha)=R_{(k)},\qquad k=\min\Bigl\{j:\sum_{\ell=1}^jw_{(\ell)}\ge1-\alpha\Bigr\}.
+\]
+Equal weights give the empirical quantile without the finite-sample correction. The split baseline and projected ACI in the code use the corrected rank \(\lceil(N+1)(1-\alpha)\rceil\); the weighted methods do not have that correction. The rank-corrected check of Section~7.2 replaces the weighted quantile by the \((1-a)(1+1/S)\) quantile of the normalised weights, where \(S\) is the sum of the unnormalised kernel values. For equal unit weights \(S=N\), and this is the order statistic of rank \(\lceil(N+1)(1-a)\rceil\). If the target level exceeds one, which happens when \(S<(1-a)/a\), the code returns the largest residual, where the exact rule would return infinity. Projected ACI has the same cap in its code, but it applies at 0.0\% of test steps, against 5.6\% of steps for the rank-corrected projected spectral variant (\path{results/rolling_v2_rank_corrected_cap_share.csv}).
+
+\subsection{Adaptive truncation}
+
+The experiments project \(\alpha_t\) to \([0.005,0.50]\), which keeps every interval finite. The identity of Proposition~3 uses no projection, and it allows a whole-line interval when \(\alpha_t\le0\) and an empty interval when \(\alpha_t\ge1\). Projection adds boundary terms to the telescoping sum, so we do not claim the identity for the projected rule. In the rolling-origin study the projection was active in 0.9\% of test steps for projected ACI and 1.0\% for projected spectral ACI, as means of the per-origin rates; pooled over all test steps the rates are 1.0\% and 1.1\%.
+
+\subsection{Choice of score}
+
+The paper uses absolute residual scores \(R_i=|Y_i-\widehat f(X_i)|\), which give symmetric intervals. Other scores, such as quantile regression scores or residuals scaled by a fitted volatility model, are possible. The weighting idea does not depend on the score.
+
+\subsection{Scaled ACI}
+
+For the block of calibration and test scores \(s_0,s_1,\dots\), the scale at position \(j\) is \(\sigma_j=\max\{\bar s_{j-20:j-1},10^{-8}\}\), the mean of the previous 20 scores (for the first five positions of the calibration block, the mean of the first five calibration scores, which includes the score itself and the next ones; no test point is affected). The normalised scores \(s_j/\sigma_j\) are used in projected ACI with equal weights, and the radius at a test point is the ACI quantile times \(\sigma_j\). For test points only past observed scores enter \(\sigma_j\). It is the simplest form of locally weighted conformal prediction \citep{lei2018distribution}.
+
+\subsection{AgACI details}
+
+The AgACI code is our reimplementation for symmetric intervals. The five experts have learning rates 0.001, 0.005, 0.01, 0.02 and 0.05 and start at \(\alpha_1=\alpha\). The lower and upper endpoints are combined with separate exponential weights (learning rate 0.08) from the pinball loss at levels \(\alpha/2\) and \(1-\alpha/2\). Each loss is divided by the median past score and clipped at 50 before it enters the weight update.
+
+\subsection{Conformal PID control: implementation and check}
+\label{sec:pidcheck}
+
+We wrote the quantile tracker and the tangent integrator from the algorithm of \citet{angelopoulos2023pid}. The radius at test step \(i\) is \(q_i+K_I\tan\{x_i\log(i+1)/(C_{\mathrm{sat}}(i+1))\}\), with \(x_i\) the number of misses so far minus \(i\alpha\), \(\tan(x)=\pm\infty\) outside \((-\pi/2,\pi/2)\), and \(q_{i+1}=q_i-\eta_i\{\alpha\mathbf 1[\text{covered}]-(1-\alpha)\mathbf 1[\text{miss}]\}\). The step is \(\eta_i=0.1\times(\max-\min)\) of the last 100 scores. The constants are \(K_I=\max\) calibration score, \(C_{\mathrm{sat}}=(2/\pi)(\lceil\delta\log T\rceil-1/\log T)\) with \(\delta=0.05\) and \(T\) the test length. These follow the heuristics in their Appendix~B. The tracker starts at the split radius, and the radius is clipped to \([0,10K_I]\).
+
+\emph{Check against the public code.} We ran the authors' \path{quantile_integrator_log} (MIT licence, github.com/aangelopoulos/conformal-time-series, file \path{core/methods.py}, downloaded 17 October 2026) and our function on three synthetic score sequences (lengths 600, 900 and 400, with scale changes). We configured our function to match the public code: tracker started at zero, integrator lag of one step (the public code uses outcomes up to two steps back at each radius), and no clipping. The two radius paths agreed exactly on every step, including the infinite values (Table~\ref{tab:pidcheck}). This checks the tracker and the integrator. It does not check our warm start, our Theta scorecaster, or our choice of constants.
+
+\begin{table}[h]
+\centering
+\caption{Differential test of our Conformal PID code against the public reference code (maximum absolute difference between radius paths).}
+\label{tab:pidcheck}
+\begin{tabular}{lrr}
+\toprule
+Sequence & Length & Max. abs. difference \\
+\midrule
+Seed 1 & 600 & 0 \\
+Seed 2 & 900 & 0 \\
+Seed 3 & 400 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Differences from the public code that remain in our experiments.} (i) The tracker starts at the split radius. (ii) The integrator uses outcomes up to the previous step. (iii) The scorecaster is a Theta model fitted to all scores seen so far, forecasting the next score; the radius moves by the change in the forecast from its first value; the public code adds the forecast of the score itself and forecasts with a one-step offset. (iv) The Theta model is seasonal only when at least two full periods of score history exist. (v) We use absolute scores and a symmetric interval, where the paper's examples use one-sided scores. We did not tune \(\eta\), \(K_I\) or \(C_{\mathrm{sat}}\) per series. Table~\ref{tab:pidsens} shows that a step of 0.05 or 0.20 changes the overall results little.
+
+\section{Simulation Design Details}
+
+\subsection{Simulation 1: recurring regimes}
+
+The series has \(n=2400\) points, with 480 for training, 960 for calibration and 960 for testing. It cycles through four regimes in blocks of 120 points, with the pattern repeating every 480 points. Each regime has its own oscillation period (36, 24, 12, 18) and noise scale (0.28, 0.55, 1.25, 0.42). The noise is AR(1) with coefficient 0.35. The forecaster is a linear regression on harmonic terms with period 24, fitted on the training block. Because it cannot follow the regime-specific oscillations, the residuals keep structure that depends on the regime. Features come from a 96-point window of the response. Coverage was evaluated for 250 repetitions.
+
+\subsection{Simulation 2: slowly changing frequency}
+
+The local period moves smoothly between 13 and 35 over the record, and the noise scale grows with the local frequency, from 0.35 to 1.30. The noise is AR(1) with coefficient 0.30. There are no blocks. The regime variable in the tables is a quartile bin of the local frequency. The forecaster is the same harmonic regression.
+
+\subsection{Simulation 1b: equal scale, different shape}
+
+The regimes and block structure are those of Simulation~1. The mean is known and used as the forecast, so the residual is the noise itself. The noise has unit variance in every regime and a different shape: Gaussian, Student \(t\) with 3 degrees of freedom rescaled to unit variance, uniform, and a symmetric two-point mixture with small Gaussian blur. The errors are independent. Only the shape of the absolute residual law separates the regimes, so a method that tracks the residual scale cannot separate them. We built this design to test the mechanism of spectral weighting, and it favours the method by construction. Features come from a 96-point window of the response.
+
+\subsection{Simulation 3: exogenous features}
+
+An exogenous covariate \(x_t\) carries the regime through its spectrum: \(x_t=\sin(2\pi t/p_r)+0.25\cos(\pi t/p_r)+0.3e_t\) with regime period \(p_r\in\{36,24,12,18\}\) and \(e_t\) independent standard normal. The response is \(y_t=\sigma_{r}\varepsilon_t\) with scale \(\sigma_r\in\{0.28,0.55,1.25,0.42\}\) and independent standard normal \(\varepsilon_t\), and the forecast is zero. Features come from a 48-point window of \(x\), which does not depend on the response. Residuals are independent given the regime path, so Assumption~1(a) and~(c) hold. For the bound check the bandwidth was fixed at 0.15 before the runs, so part~(b) holds too. For the method comparison the validation rule picks the bandwidth, as in the other simulations. In the bound check, the true conditional coverage of the fixed spectral quantile is computed from the known normal law, \(2\Phi(\hat q/\sigma_r)-1\). Mismatch weight is the weight on pool points from other regimes.
+
+\section{Additional Empirical Tables}
+
+\begin{table}[h]
+\centering
+\caption{Rolling-origin results by series: mean coverage over the four origins. Method names are abbreviated: ACI is projected ACI, Scaled is scaled ACI, PID+sc is Conformal PID with the scorecaster, Spec. is projected spectral ACI, Safe is the safeguarded spectral ACI, Sp.Ag. is spectral AgACI, Gated is the online-gated spectral ACI.}
+\label{tab:rolling-coverage-dataset}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+
+\resizebox{\linewidth}{!}{\input{tables/rolling_by_dataset_coverage.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Rolling-origin results by series: mean normalized interval score (lower is better).}
+\label{tab:rolling-score-dataset}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+
+\resizebox{\linewidth}{!}{\input{tables/rolling_by_dataset_score.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Rolling-origin results for the six series with at least 40 test points per origin (24 origins).}
+\label{tab:rolling-long}
+\scriptsize
+\input{tables/rolling_long_series.tex}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Conformal PID step size check (all 36 origins, no scorecaster).}
+\label{tab:pidsens}
+\scriptsize
+\input{tables/pid_sensitivity.tex}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Paired comparisons with scaled ACI as the reference (all 36 origins), with the layout of Table~6.}
+\label{tab:paired-scaled}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+
+\resizebox{\linewidth}{!}{\input{tables/rolling_paired_scaled.tex}}
+\end{table}
+
+\subsection{Phase-aware and recency weights}
+
+\begin{table}[h]
+\centering
+\caption{Paired differences for the phase-aware and recency variants (36 origins; phase bins: 32 origins). Positive values are worse. The last column gives the exact sign-flip $p$-value over the nine series means, then the number of series where the method is worse and better (series with an exactly tied mean are in neither count).}
+\label{tab:phase-paired}
+\tiny
+\setlength{\tabcolsep}{2pt}
+\resizebox{0.9\linewidth}{!}{\input{tables/phase_rolling_paired.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Phase-aware and recency weights in the simulations (250 repetitions). Regime dev. is the mean absolute deviation of regime coverage from 0.90; the last column is the paired difference from projected ACI with a 95\% normal interval. Phase ACI with period 480 uses the known recurrence period of the regime pattern and is not available on real data.}
+\label{tab:phase-sim}
+\tiny
+\setlength{\tabcolsep}{2pt}
+\resizebox{0.85\linewidth}{!}{\input{tables/phase_sim_table.tex}}
+\end{table}
+
+\subsection{All methods in the single splits}
+
+\begin{table}[h]
+\centering
+\caption{Single chronological splits with every method, including the post hoc rank-corrected, phase and recency variants. Layout and intervals as in Table~4.}
+\label{tab:single-all}
+\tiny
+\setlength{\tabcolsep}{2pt}
+\resizebox{\linewidth}{!}{\input{tables/single_split_all.tex}}
+\end{table}
+
+\subsection{Seasonal coverage in the single splits}
+
+Coverage by season for every method and series, with the number of test points in each season, is in the file \path{results/single_split_v2_by_season.csv}. Season 0 is December to February, season 1 March to May, season 2 June to August and season 3 September to November. Seasons hold between 6 and 273 test points (Seattle has 6 in season 1), so differences of a few percentage points are within noise.
+
+\subsection{Feature lag distances}
+
+\begin{table}[h]
+\centering
+\caption{Median distance between the spectral feature at time \(t\) and at time \(t-L\), over each series, for the window used in the benchmark (raw distances; Figure~1 divides them by the typical distance between two random times). ``Seasonal ordinate kept'' says whether the window length divided by the nominal period is an integer from 1 to 6, so that the seasonal frequency is among the six retained ordinates. A dash means that fewer than 30 times had full windows.}
+\label{tab:lag}
+\scriptsize
+\resizebox{\linewidth}{!}{\input{tables/feature_lag.tex}}
+\end{table}
+
+\subsection{Calibration effective sample size and the bandwidth}
+
+\begin{table}[h]
+\centering
+\caption{Leave-one-out effective sample size over the calibration block (each calibration point against the others), by bandwidth. The utilities series at \(b=0.04\) has median 25.7, above the floor of 20, so the safeguard as coded leaves that bandwidth unchanged. The test-period median at the same bandwidth is 3.3 (main paper, Table on effective sample size).}
+\label{tab:calib-ess}
+\scriptsize
+\begin{tabular}{lrrrrrr}
+\toprule
+Series & Bandwidth & Calibration points & Mean & 10th pct. & Median & 90th pct. \\
+\midrule
+U.S. utilities & 0.04 & 207 & 25.42 & 7.47 & 25.65 & 42.57 \\
+U.S. utilities & 0.08 & 207 & 99.06 & 61.15 & 101.76 & 126.98 \\
+U.S. utilities & 0.12 & 207 & 154.12 & 117.07 & 158.48 & 179.36 \\
+U.S. gasoline & 0.06 & 362 & 53.94 & 15.55 & 61.26 & 85.13 \\
+Seattle temperature & 0.04 & 219 & 204.96 & 197.66 & 206.31 & 209.97 \\
+German electricity & 0.35 & 875 & 690.62 & 560.42 & 697.46 & 796.74 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section{Proofs}
+\label{sec:proofs}
+
+This section proves the results of Section~4 of the main paper. Results are cited by their main-paper numbers. Throughout, \(\mathcal I=\mathcal I_{t-1}\), \(w_i=w_{t,i}\) and \(N=|\mathcal I|\).
+
+\begin{proof}[Proof of Proposition~1]
+Condition on \(\mathcal H_t\). By Assumption~1 the weights are fixed and the indicators \(\mathbf 1\{R_i\le r\}\), \(i\in\mathcal I\), are independent Bernoulli variables. The weighted sum \(\widehat F_t(r)=\sum_iw_i\mathbf 1\{R_i\le r\}\) has summands in \([0,w_i]\). Hoeffding's inequality gives
+\[
+ \mathbb P\{|\widehat F_t(r)-\mathbb E\widehat F_t(r)|>u\}
+ \le2\exp\Bigl\{-\frac{2u^2}{\sum_iw_i^2}\Bigr\}=2\exp\{-2u^2n_{\mathrm{eff}}(t)\},
+\]
+and \(\mathbb E\{\widehat F_t(r)\mid\mathcal H_t\}=\overline F_t(r)\). A union bound over \(\mathcal G\), with \(u=\sqrt{\log(2|\mathcal G|/\delta)/(2n_{\mathrm{eff}})}\), gives the grid statement.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~1]
+For each \(r\), Assumption~2 gives
+\[
+ |\overline F_t(r)-F_t(r)|\le\sum_iw_i|F_i(r)-F_t(r)|\le L\sum_iw_i\|Z_i-Z_t\|=LB_t .
+\]
+On \(E_t\), \(\sup_r|\widehat F_t(r)-\overline F_t(r)|\le\varepsilon_n\). Hence \(\sup_r|\widehat F_t(r)-F_t(r)|\le LB_t+\varepsilon_n\). By definition of \(q_t(a)\), \(\widehat F_t(q_t(a))\ge1-a\) (the weighted empirical distribution function is right continuous and the infimum is attained). Therefore \(F_t(q_t(a))\ge1-a-LB_t-\varepsilon_n\).
+
+The level \(a\) and the quantile \(q_t(a)\) are functions of \(\mathcal H_t\) and the pool residuals. Under Assumption~1(c), \(R_t\) is independent of the pool residuals given \(\mathcal H_t\), so
+\(\mathbb P\{R_t\le q_t(a)\mid\mathcal H_t,(R_i)_{i\in\mathcal I}\}=F_t(q_t(a))\). In the adaptive method the level \(\alpha_t\) is a function of the earlier pool residuals and weights, so it is covered by this argument. The event \(E_t\) is determined by the pool residuals, so conditioning on the pool residuals on \(E_t\) is legitimate.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~1]
+Insert \(B_t\le c_1b\) and \(n_{\mathrm{eff}}(t)\ge c_2Nb^d\) into Theorem~1 with the grid concentration level of Proposition~1. The first term increases in \(b\) and the second decreases. The two orders are equal when \(b\asymp(Nb^d)^{-1/2}\), that is \(b^{(d+2)/2}\asymp N^{-1/2}\), so \(b\asymp N^{-1/(d+2)}\). Substituting this choice into either term gives the stated order.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~2]
+For every \(r\), \(\overline F_t(r)-F_t(r)=\sum_{i\in M}w_i\{F_i(r)-F_t(r)\}\), because \(F_i=F_t\) for \(i\notin M\) and \(\sum_iw_i=1\). Each difference of distribution functions lies in \([-1,1]\), so \(|\overline F_t(r)-F_t(r)|\le W_M\).
+
+Write \(k_i=\exp\{-\|Z_i-Z_t\|^2/(2b^2)\}\) for the unnormalised weights, so \(w_i=k_i/\sum_jk_j\). Split \(W_M=W_{M_0}+W_B\). Since \(S_0\subset\mathcal I\setminus M\) is nonempty,
+\[
+ W_{M_0}=\frac{\sum_{i\in M_0}k_i}{\sum_jk_j}\le\frac{\sum_{i\in M_0}k_i}{\sum_{i\in S_0}k_i}
+ \le\frac{|M_0|e^{-\Delta^2/(2b^2)}}{|S_0|e^{-\rho^2/(2b^2)}} ,
+\]
+because \(k_i\le e^{-\Delta^2/(2b^2)}\) on \(M_0\) and \(k_i\ge e^{-\rho^2/(2b^2)}\) on \(S_0\).
+\end{proof}
+
+\begin{proof}[Derivation of Corollary~2]
+We use the coverage bound of \citet{barber2023conformal} for nonexchangeable split conformal prediction in the following form. We state it from our reading of that paper and do not reproduce its proof, so the reader should check the exact statement there. For fixed weights \(w_1,\dots,w_N\) and \(w_{N+1}=1\), let \(\tilde w_i=w_i/(1+\sum_{j\le N}w_j)\) and let \(\tilde q\) be the \((1-\alpha)\) quantile of \(\sum_{i\le N}\tilde w_i\delta_{R_i}+\tilde w_{N+1}\delta_{+\infty}\). Then
+\(\mathbb P\{R_{N+1}\le\tilde q\}\ge1-\alpha-\sum_{i\le N}\tilde w_i\,d_{\mathrm{TV}}(R,R^i)\),
+where \(R^i\) is the residual vector with entries \(i\) and \(N+1\) swapped. Here \(w_i=k_i\), the unnormalised kernel weights, which are fixed numbers when the features are fixed in advance. If swapping \(R_i\) and \(R_t\) leaves the joint law unchanged, \(d_{\mathrm{TV}}=0\). For \(i\in M'\), \(d_{\mathrm{TV}}\le1\). So \(\mathbb P\{R_t\le\tilde q_t\}\ge1-\alpha-\sum_{i\in M'}\tilde w_i\). Finally \(\tilde w_i=k_i/(1+\sum_jk_j)\le k_i/\sum_jk_j=w_{t,i}\), so \(\sum_{i\in M'}\tilde w_i\le W_{M'}\). For uniform weights and \(M'=\emptyset\) the quantile is the order statistic of rank \(\lceil(N+1)(1-\alpha)\rceil\) and the bound is \(1-\alpha\).
+\end{proof}
+
+\begin{proof}[Proof of Proposition~3]
+Summing \(\alpha_{t+1}-\alpha_t=\gamma(\alpha-M_t)\) over \(t=1,\dots,T\) gives \(\alpha_{T+1}-\alpha_1=\gamma T\alpha-\gamma\sum_tM_t\), and rearranging proves the identity. The range claim follows by induction. If \(\alpha_t\in[0,1]\), the update moves by at most \(\gamma\), so \(\alpha_{t+1}\in[-\gamma,1+\gamma]\). If \(\alpha_t\in[-\gamma,0]\), the interval covers by convention, so \(M_t=0\) and \(\alpha_{t+1}=\alpha_t+\gamma\alpha\in[\alpha_t,\alpha_t+\gamma]\subset[-\gamma,1+\gamma]\). If \(\alpha_t\in[1,1+\gamma]\), the interval misses by convention, so \(M_t=1\) and \(\alpha_{t+1}=\alpha_t-\gamma(1-\alpha)\in[\alpha_t-\gamma,\alpha_t]\subset[-\gamma,1+\gamma]\). Since \(\alpha_1\in[0,1]\) and \(\alpha_{T+1}\in[-\gamma,1+\gamma]\), we get \(|\alpha_1-\alpha_{T+1}|\le1+\gamma\), which gives the bound. Nothing in the argument uses the weights, the forecaster or the data.
+\end{proof}
+
+\begin{proof}[Proof of the statement in Remark~5]
+With \(d_i=\|Z_i-Z_t\|\) and \(w_i=\phi(d_i)/\sum_j\phi(d_j)\) for a non-increasing \(\phi\ge0\) that is not identically zero on \(\{d_i\}\), the sequences \((\phi(d_i))\) and \((d_i)\) are oppositely ordered. Chebyshev's sum inequality gives
+\(N\sum_i\phi(d_i)d_i\le\bigl(\sum_i\phi(d_i)\bigr)\bigl(\sum_id_i\bigr)\). Dividing by \(N\sum_j\phi(d_j)\) gives \(B_t\le N^{-1}\sum_id_i\).
+\end{proof}
+
+\begin{proof}[Why the naive version of the assumptions is empty (Remark~1)]
+Suppose past responses belong to the conditioning \(\sigma\)-field. Then \(R_i\) is known and \(F_i(r)=\mathbf 1\{R_i\le r\}\). For a continuous \(F_t\), at \(r=R_i\) we have \(F_t(R_i)\in(0,1)\) and \(|F_i(R_i)-F_t(R_i)|=1-F_t(R_i)\), while just below \(R_i\) we have \(|F_i-F_t|=F_t(R_i^-)=F_t(R_i)\). The larger of the two is at least \(1/2\). Hence \(\sup_r|F_i-F_t|\ge1/2\).
+\end{proof}
+
+\renewcommand{\bibfont}{\footnotesize}\setlength{\bibsep}{1pt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

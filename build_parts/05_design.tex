@@ -1,0 +1,28 @@
+\section{Experimental design and reporting}
+\label{sec:design}
+
+\subsection{What was planned and what was added}
+
+The two original simulations, the four single chronological splits and the rolling-origin study of nine series were designed in the first version of this paper. After that version was reviewed, and knowing its results, we added Simulations~1b and~3; scaled ACI, Conformal PID and spectral AgACI as comparison methods; the online effective sample size gate; the regime-level and phase-bin measures of conditional calibration; and the interval estimates for all comparisons. After a second review we also added the finite-sample rank check of the weighted quantile, the feature lag diagnostic (Section~\ref{sec:lag}) and the phase-aware and recency weights (Section~\ref{sec:phase}), which we ran on every experiment. Each is labelled as added. The conditional-calibration measures were chosen after we saw that overall coverage hid regime differences, so they are post hoc. Several comparisons are reported without correction for multiple testing. The intervals describe the data and do not form a family of confirmed findings.
+
+\subsection{Measures}
+
+For a test block we report coverage and the mean interval width. The rolling-origin study also reports the absolute coverage error \(|\text{coverage}-0.90|\) per origin and an interval score
+\[
+ \mathrm{IS}_t=(u_t-l_t)+\frac{2}{\alpha}\{(l_t-e_t)_++(e_t-u_t)_+\},
+\]
+where \(e_t\) is the forecast error and \([l_t,u_t]\) is the interval. We divide the score and the width by the median calibration score at that origin, so that series in different units can be averaged, with equal weight for each origin whatever the length of its test block.
+
+Overall coverage can hide where a method fails, so we also measure conditional calibration. In Simulations~1, 1b, 2 and~3 the regime of every test point is known. For each repetition we compute coverage inside each regime and report the mean over regimes of the absolute deviation from 0.90 (the regime deviation) and the largest shortfall \(0.90-\min_{\text{regime}}\text{coverage}\). The real series have no regimes, so we use seasonal phase bins. The phase of test point \(t\) is \(t \bmod p\) for the nominal period \(p\) of the series, cut into \(\min(p,4)\) bins of nearly equal length. We average the absolute deviation over bins that hold at least five test points, and keep an origin only if two or more bins qualify. This removes the four Nile flow origins (10 test points each), so the phase-bin comparison uses 32 origins. The bins were fixed before the phase-bin results were computed.
+
+\subsection{Intervals}
+
+\emph{Simulations.} Repetitions are independent, so we report Monte Carlo standard errors and, for paired differences from projected ACI, normal 95\% intervals on the mean over 250 repetitions.
+
+\emph{Single splits.} Test errors are dependent in time. We use a moving block bootstrap with blocks of 20 test points and 2000 resamples, and the same resampled blocks for both methods in a paired difference. The intervals are approximate, and too narrow if dependence extends beyond 20 points.
+
+\emph{Rolling origins.} The four origins of a series overlap in time and share the series, so they are not independent. For each mean paired difference we give two intervals. The origin bootstrap resamples the 36 origins as if independent, and is too narrow. The series bootstrap resamples the nine series and then the origins within each chosen series. It respects the dependence but rests on nine clusters, so it is rough. We also report an exact sign-flip test on the nine series means, which assumes no distribution. With nine series the smallest attainable two-sided \(p\)-value is \(2/512\approx0.004\). The sign-flip test is our primary summary.
+
+\subsection{Short test blocks}
+
+The test block is 10\% of a series. For three series it is short: 10 points for Nile flow, 20 for U.S. real GDP and 31 for sunspots. The other six series have 73 (El Ni\~no), 105 (utilities), 146 (Seattle), 187 (gasoline), 228 (Mauna Loa) and 438 (German electricity) points. With \(\gamma=0.005\) the level \(\alpha_t\) can move by at most \(0.05\) in 10 steps, so every ACI-type method on the short series is close to split conformal, and the bound of Proposition~\ref{prop:adaptive-long-run} is vacuous. Averaging over origins also gives the short blocks the same weight as the 438-point blocks. We therefore report the main comparisons for all nine series and again for the six series with at least 40 test points, and we repeat the study at \(\gamma=0.02\).

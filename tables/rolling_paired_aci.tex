@@ -1,0 +1,30 @@
+\begin{tabular}{llrrrr}
+\toprule
+Method minus Projected ACI & Metric & Mean difference & Origin bootstrap 95\% & Series bootstrap 95\% & Series sign-flip $p$ (series worse / better) \\
+\midrule
+Split & Abs. coverage error & +0.068 & (+0.040, +0.102) & (+0.023, +0.131) & 0.008 (8 / 0) \\
+Split & Norm. interval score & +0.962 & (+0.352, +1.858) & (+0.182, +2.573) & 0.008 (8 / 1) \\
+Scaled ACI & Abs. coverage error & -0.062 & (-0.100, -0.029) & (-0.121, -0.016) & 0.020 (1 / 8) \\
+Scaled ACI & Norm. interval score & -0.166 & (-0.566, +0.178) & (-0.724, +0.262) & 0.441 (5 / 4) \\
+AgACI-EWA & Abs. coverage error & -0.021 & (-0.031, -0.011) & (-0.037, -0.007) & 0.008 (1 / 8) \\
+AgACI-EWA & Norm. interval score & -0.198 & (-0.314, -0.096) & (-0.387, -0.057) & 0.008 (1 / 8) \\
+Conformal PID & Abs. coverage error & -0.065 & (-0.096, -0.038) & (-0.115, -0.026) & 0.004 (0 / 9) \\
+Conformal PID & Norm. interval score & +0.253 & (-0.067, +0.563) & (-0.196, +0.672) & 0.223 (6 / 3) \\
+Conformal PID + scorecaster & Abs. coverage error & -0.073 & (-0.109, -0.042) & (-0.133, -0.027) & 0.004 (0 / 9) \\
+Conformal PID + scorecaster & Norm. interval score & +0.279 & (-0.236, +0.750) & (-0.434, +0.903) & 0.355 (7 / 2) \\
+Projected Spectral ACI & Abs. coverage error & +0.010 & (-0.008, +0.032) & (-0.010, +0.041) & 0.426 (4 / 5) \\
+Projected Spectral ACI & Norm. interval score & +0.298 & (+0.059, +0.584) & (+0.040, +0.736) & 0.016 (7 / 2) \\
+Safe Projected Spectral ACI & Abs. coverage error & -0.000 & (-0.008, +0.008) & (-0.011, +0.010) & 0.867 (3 / 5) \\
+Safe Projected Spectral ACI & Norm. interval score & +0.187 & (+0.056, +0.336) & (+0.031, +0.371) & 0.016 (7 / 2) \\
+Spectral AgACI-EWA & Abs. coverage error & -0.005 & (-0.023, +0.018) & (-0.028, +0.025) & 0.641 (3 / 6) \\
+Spectral AgACI-EWA & Norm. interval score & +0.087 & (-0.201, +0.403) & (-0.279, +0.569) & 0.754 (5 / 4) \\
+Gated Spectral ACI & Abs. coverage error & -0.004 & (-0.011, +0.003) & (-0.014, +0.005) & 0.391 (3 / 5) \\
+Gated Spectral ACI & Norm. interval score & +0.139 & (+0.033, +0.266) & (+0.007, +0.321) & 0.016 (7 / 2) \\
+\midrule
+\multicolumn{6}{l}{\textit{Post hoc check: finite-sample rank in the weighted quantile}} \\
+Projected Spectral ACI (rank corrected) & Abs. coverage error & -0.033 & (-0.054, -0.014) & (-0.071, -0.005) & 0.023 (1 / 7) \\
+Projected Spectral ACI (rank corrected) & Norm. interval score & +0.141 & (-0.096, +0.387) & (-0.265, +0.550) & 0.523 (5 / 4) \\
+Safe Projected Spectral ACI (rank corrected) & Abs. coverage error & -0.023 & (-0.040, -0.008) & (-0.055, -0.002) & 0.047 (1 / 6) \\
+Safe Projected Spectral ACI (rank corrected) & Norm. interval score & +0.192 & (-0.028, +0.429) & (-0.198, +0.589) & 0.422 (5 / 3) \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,11 @@
+simulation 1: rep 0
+simulation 1: rep 25
+simulation 1: rep 50
+simulation 1: rep 75
+simulation 1: rep 100
+simulation 1: rep 125
+simulation 1: rep 150
+simulation 1: rep 175
+simulation 1: rep 200
+simulation 1: rep 225
+Max |coverage difference| for recomputed ACI and spectral ACI vs saved: 2.78e-08

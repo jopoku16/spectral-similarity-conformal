@@ -1,0 +1,74 @@
+\section{Method}
+\label{sec:method}
+
+This section states the method as it is implemented. The pieces are separate: a weighted conformal quantile, spectral features that define the weights, a bandwidth rule, and an adaptive level update. A user can change the point forecaster, the score or the features without changing the rest.
+
+\subsection{Weighted conformal quantile}
+
+Let \(\widehat f\) be a point forecaster fitted on training data. On a calibration block, define the scores \(R_i=|Y_i-\widehat f(X_i)|\). Split conformal prediction returns \(\widehat f(X_t)\pm q_\alpha\), where \(q_\alpha\) is an empirical quantile of the scores, and treats all calibration scores alike. That is reasonable when scores are exchangeable and crude when the calibration block holds several regimes.
+
+For a test index \(t\), let \(w_{t,i}\ge0\) be weights over the pool \(\mathcal I\) of available scores, with \(\sum_iw_{t,i}=1\). The weighted quantile is
+\[
+ q_t(a)=\inf\Bigl\{q:\sum_{i\in\mathcal I}w_{t,i}\mathbf 1\{R_i\le q\}\ge1-a\Bigr\},
+\]
+and the interval is \([\widehat f(X_t)-q_t(a),\,\widehat f(X_t)+q_t(a)]\). The implementation uses this quantile without the extra point mass at infinity that finite-sample conformal guarantees need (see Corollary~\ref{cor:barber}). Section~\ref{sec:theory} says which statements hold for which version.
+
+\subsection{Local spectral features and weights}
+\label{sec:features}
+
+For each index \(i\), let \(Z_i\in\mathbb R^6\) be computed from the \(m\) observations before time \(i\) (zero padded at the start of the series). We remove the window mean, take the squared modulus of the discrete Fourier transform at the first six positive frequencies, and divide by their sum, so that the features describe relative frequency content and not scale. The window length \(m\) is set per series (96, 208, 730, 180, 156, 55, 72, 40 and 40 for the nine series of Section~\ref{sec:rolling}; 96 in Simulations 1, 1b and 2; 48 in Simulation 3, where the features come from an exogenous covariate). The feature at time \(i\) uses no observation from time \(i\) or later.
+
+The squared modulus of the discrete Fourier transform is unchanged by a circular shift of the window. For a window that holds whole seasonal cycles, the features at a given season and at the same season one year later therefore differ only through trend, noise and edge effects, and they do not record the phase within the season. They record which frequencies dominate and how strongly, so they can tell apart regimes that differ in oscillation period or in the balance of frequencies, as in our simulations. They cannot match a season to the same season of an earlier year. Section~\ref{sec:lag} measures how this plays out on the real series. The features also keep only ordinates one to six of the window. When the window is more than six seasonal periods long, as for the utilities, German electricity and GDP series, the seasonal frequency itself is not among them.
+
+With bandwidth \(b>0\) the weights are Gaussian,
+\[
+ w_{t,i}=\frac{\exp\{-\|Z_t-Z_i\|_2^2/(2b^2)\}}{\sum_{j\in\mathcal I}\exp\{-\|Z_t-Z_j\|_2^2/(2b^2)\}} .
+\]
+The effective sample size is \(n_{\mathrm{eff}}(t)=1/\sum_iw_{t,i}^2\). It equals the pool size under equal weights and is close to one when a single score dominates.
+
+\subsection{Bandwidth rules}
+\label{sec:bandwidth-rules}
+
+\emph{Validation rule (used in all spectral methods).} The first 70\% of the calibration block is the reference set and the last 30\% the validation set. For each bandwidth in a grid we compute coverage and mean width on the validation set. Among bandwidths with coverage at least \(1-\alpha\) we take the one with the smallest width. If none qualifies we take the one with coverage closest to \(1-\alpha\). This rule uses calibration residuals, so the weights are not fixed in advance in the sense of Assumption~\ref{ass:working}(b). The grids are \(\{0.04,0.06,0.08,0.12,0.18,0.25,0.35\}\) in the single splits (with 0.50 added in the rolling-origin study), \(\{0.12,0.18,0.25,0.35\}\) in Simulations 1, 1b and 3, and \(\{0.04,0.06,0.08,0.12,0.18,0.25\}\) in Simulation 2.
+
+\emph{Calibration safeguard (the rule as coded).} Starting from the validated bandwidth, we compute for every calibration point its effective sample size against the other calibration points (leave one out). If the median is below a floor \(n_{\min}=20\), we move to the next wider bandwidth in the grid and repeat. If no bandwidth in the grid meets the floor, we use equal weights. We cannot tell from the project record whether the floor was fixed before or after the utilities result in Section~\ref{sec:real} was seen, so we treat the rule as post hoc.
+
+\emph{Online gate (exploratory).} At each test time we compute the effective sample size of that test point against the current pool, for each grid bandwidth not smaller than the validated one, and use the first for which it reaches 20. If none does we use equal weights. It uses features only, so it is available at prediction time. We added it after the safeguard above turned out not to change the utilities result (Section~\ref{sec:safeguard}), so it is a post hoc repair, and results for it are labelled exploratory.
+
+\subsection{Adaptive level update}
+
+The adaptive version replaces \(\alpha\) by a level \(\alpha_t\) with \(\alpha_1=\alpha\). After observing \(Y_t\), with \(M_t=\mathbf 1\{Y_t\notin\widehat C_t\}\), the level is updated by \(\alpha_{t+1}=\alpha_t+\gamma(\alpha-M_t)\), and the new pair \((R_t,Z_t)\) joins the pool (Algorithm~\ref{alg:sa}). The experiments project \(\alpha_t\) to \([0.005,0.50]\), so every interval is finite. The pathwise identity of Proposition~\ref{prop:adaptive-long-run} is for the unprojected update.
+
+\begin{algorithm}[h]
+\caption{Spectral adaptive conformal prediction}
+\label{alg:sa}
+\begin{algorithmic}[1]
+\STATE Fit \(\widehat f\) on training data; compute calibration scores \(R_i\) and features \(Z_i\).
+\STATE Choose the bandwidth (validation rule, and safeguard if used); set \(\alpha_1=\alpha\).
+\FOR{each test time \(t\)}
+    \STATE Compute weights \(w_{t,i}\) from \(Z_t\) and the pool features; compute \(q_t(\alpha_t)\).
+    \STATE Return \([\widehat f(X_t)-q_t(\alpha_t),\,\widehat f(X_t)+q_t(\alpha_t)]\).
+    \STATE Observe \(Y_t\); set \(M_t\); update \(\alpha_{t+1}=\Pi_{[0.005,0.50]}\{\alpha_t+\gamma(\alpha-M_t)\}\).
+    \STATE Add \((R_t,Z_t)\) to the pool.
+\ENDFOR
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Comparison methods}
+\label{sec:baselines}
+
+All methods share the point forecaster, the scores and the calibration block, and all adaptive methods start from \(\alpha_1=\alpha\) with the same projection.
+
+\begin{itemize}
+\item \emph{Split}: equal weights, fixed level.
+\item \emph{Projected ACI}: equal weights, adaptive level.
+\item \emph{Scaled ACI}: ACI on scores divided by a causal scale, the mean of the previous 20 observed scores in the calibration and test block. This follows the idea of locally weighted conformal prediction \citep{lei2018distribution} in its simplest form. It tracks the error scale and uses no spectral information.
+\item \emph{AgACI}: ACI experts with \(\gamma\in\{0.001,0.005,0.01,0.02,0.05\}\) whose lower and upper endpoints are combined by exponentially weighted aggregation with pinball losses (learning rate 0.08), as in \citet{zaffran2022adaptive}. Our code is a reimplementation for symmetric intervals.
+\item \emph{Conformal PID}: a quantile tracker plus a tangent integrator \citep{angelopoulos2023pid}, written from the published algorithm. The tracker starts at the split radius and its step is 0.1 times the range of the last 100 scores. The integrator constant \(K_I\) is the largest calibration score and the saturation constant \(C_{\mathrm{sat}}\) follows the paper's heuristic with the test length as horizon and \(\delta=0.05\). The radius is kept in \([0,10K_I]\); this bound is active on 0.006\% of test points on average for plain PID (at most 0.23\% at one origin) and on 0.03\% with the scorecaster (at most 0.54\%). With the scorecaster, a Theta model forecasts the next score from all scores seen so far and the radius moves by the change in that forecast from its first value. We checked the tracker and integrator against the authors' public code on three synthetic sequences when started at zero, with their one-step integrator lag and no clipping; the radii agreed exactly (supplement). Our scorecaster alignment and warm start differ from the public code, and the PID results below come from our implementation, not theirs.
+\item \emph{Spectral ACI} (validation bandwidth), \emph{Safe spectral ACI} (with the calibration safeguard), \emph{Gated spectral ACI} (online gate, exploratory) and \emph{Spectral AgACI} (the AgACI experts with spectral weights). 
+\item \emph{Oracle regime ACI} (simulations only): equal weights over pool scores from the same true regime as the test point. It is an upper reference for any similarity weighting, not a usable method.
+\end{itemize}
+
+The weighted quantile of the spectral methods is the plain one defined above. For equal weights it is the order statistic of rank \(\lceil N(1-a)\rceil\), while projected ACI uses rank \(\lceil(N+1)(1-a)\rceil\). The two differ by one order statistic, which matters when the pool has 20 to 30 points. After a review pointed this out, we added a post hoc check, labelled \emph{rank corrected}, in which the spectral quantile has the finite-sample form of Corollary~\ref{cor:barber}. Its target level is \((1-a)(1+1/S)\), with \(S\) the sum of the unnormalised kernel values. With equal weights it reproduces projected ACI exactly, and a unit test confirms this. With concentrated weights it is more than a one-rank shift, because the target level exceeds one when \(S<(1-a)/a\), which is below 9 for \(a=0.1\). The exact rule then gives an infinite interval, and the code returns the largest pool residual.
+
+Phase-aware and recency variants (Phase ACI, Spectral + phase ACI, Recency ACI) were added late and are defined in Section~\ref{sec:phase}. None of the methods was tuned per series. The learning rate is \(\gamma=0.005\) in the rolling-origin study and \(0.02\) in the simulations and single splits, as in the original experiments, and Section~\ref{sec:rolling} reports a check at \(\gamma=0.02\).
