@@ -1,0 +1,26 @@
+{
+ "rule": "ARIMA becomes the main real-data analysis if the regression RMSE is more than 10% above ARIMA's on five or more of nine series (mean over origins)",
+ "ratios": {
+  "ABS_RETAIL_TURNOVER_M": 1.625128987807021,
+  "ABS_UNEMP_RATE_M": 1.3698729742690658,
+  "EIA_CRUDE_STOCKS_W": 1.3041150801295802,
+  "EIA_ETHANOL_PROD_W": 0.9947225535811451,
+  "EIA_GASOLINE_STOCKS_W": 1.0461325199806775,
+  "EIA_NATGAS_STORAGE_W": 1.1151028406111723,
+  "EIA_REFINERY_UTIL_W": 0.9026126558611669,
+  "ONS_D7BT": 1.6452325067486189,
+  "WB_COPPER_M": 1.1978767389285299,
+  "WB_GOLD_M": 1.1320435370140554,
+  "ZEN_SAUGEEN_DAY": 1.3081707875849249,
+  "ZEN_USBIRTHS_DAY": 1.1784004628474622
+ },
+ "series_above_1_10": 9,
+ "series_with_arima": 12,
+ "threshold": 7,
+ "main_forecaster": "ARIMA",
+ "arima_origins_failed": [],
+ "rules_sha256": "[rule-file hash not shipped]",
+ "test_rules_sha256": "[rule-file hash not shipped]",
+ "written": "2026-12-22 22:13:28",
+ "seconds": 521.4367344379425
+}

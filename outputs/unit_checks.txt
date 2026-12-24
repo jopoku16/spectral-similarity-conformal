@@ -1,0 +1,10 @@
+aci: max abs difference 0.000e+00
+scaled: max abs difference 0.000e+00
+oracle_plain: max abs difference 0.000e+00
+kernel_plain: max abs difference 0.000e+00
+kernel_rc: max abs difference 0.000e+00
+rc_inf_bandwidth_vs_aci: max abs difference 0.000e+00
+oracle_rc_single_regime_vs_aci: max abs difference 0.000e+00
+agaci: max abs difference 0.000e+00
+tie_stress_rc_vs_aci: max abs difference 0.000e+00
+ALL WITHIN 1e-12

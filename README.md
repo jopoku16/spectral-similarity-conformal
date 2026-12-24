@@ -1,67 +1,125 @@
-# Spectral similarity weights for adaptive conformal prediction
+# Spectral similarity weights versus equal weights in adaptive conformal prediction: code and stored outputs
 
-Code, public data, saved results and paper sources for "Spectral Similarity Weights for Adaptive Conformal Prediction: A Bias-Variance Account and a Benchmark" (Jeffery Opoku and David Banahene).
+Code and stored outputs for "Spectral Similarity Weights versus Equal Weights in Adaptive Conformal Prediction with Tuned Step Sizes: Simulations and Public Time Series" (Opoku and Banahene).
+This release (v3.0.0) of the repository `jopoku16/spectral-similarity-conformal` holds the code and the stored outputs of this paper. Release v2.0.0 holds the code, the nine series and the files of the earlier version of the study (arXiv:2606.15950, version 3). Release v3.0.0 does not repeat them, apart from the nine modules that the new scripts import.
 
-This version replaces the earlier arXiv version (arXiv:2606.15950) and withdraws several statements made there. The paper says which ones.
+License: MIT, see `LICENSE`. To cite, see `CITATION.cff`: please cite the paper when you use this code.
 
-## What the study finds
+## What this release contains and what it leaves out
 
-- Weighting calibration residuals by local spectral similarity lowers regime-level miscalibration only in simulations with recurring regimes, and in each of those a scaled-error baseline or Conformal PID calibrates better.
-- On nine public series (36 forecast origins) spectral weighting does not differ from projected ACI in coverage error with the plain weighted quantile.
-- The features do not record seasonal phase, so on real series the weights act like a recency kernel. A pure recency kernel does at least as well, especially with a finite-sample rank correction (a post hoc check).
-- Weights on calendar phase help on German electricity and not across the series.
+It contains the code of the tuned-step simulations, the twelve further public series, the extensions, the stored outputs from which the tables are built, and the script that builds the tables.
 
-## Layout
+It leaves out four kinds of files:
 
-| Path | Contents |
+* Per-repetition files of the simulations and extensions. They are too large (about 107 MB for the files that the extension scripts need, and several GB for the full simulation).
+* The FRED series, the Australian Bureau of Statistics files, and the World Bank workbook with the two copper and gold series extracted from it. They are not redistributed. The sources are given in "Data".
+* The earlier release's data and results (`vendor_A/data/`, `vendor_A/results/`). They stay in release v2.0.0.
+* The text of the paper and its supplement.
+
+## What you can rebuild from this release
+
+* The 42 table files rebuild from the stored outputs and are byte-identical to the ones used in the paper: `cd tables_and_extensions` then `python make_tables.py`.
+* `python scripts/unit_checks.py` reproduces its stored output `outputs/unit_checks.txt` exactly.
+* A run of one of the twelve series reproduces the stored rows for that series (checked for `EIA_CRUDE_STOCKS_W`).
+* The simulation analyses and the extension analyses cannot be rebuilt from the stored outputs alone. They need the per-repetition files, which are not shipped. The simulations can be rerun with the scripts (see "Order of the runs"). It takes hours.
+
+## What the code does
+
+* `scripts/` runs the tuned-step simulation comparison of adaptive conformal inference (ACI) with spectral, recency and phase similarity weights (designs 1, 1b, 2, 3, 4, 5, 6a, 6b), the rolling-origin comparison on the nine series of the earlier version (regression and ARIMA residuals), the forecast-accuracy tables, and the single-split analyses.
+* `new_series/` repeats the rolling-origin comparison on twelve further public series.
+* `tables_and_extensions/` holds the extension analyses (X1 to X9) and `make_tables.py`, which builds every table file and both figures from the stored outputs.
+* `vendor_A/src/` holds the nine modules of release v2.0.0 that the scripts import.
+
+## Folder tree
+
+```
+README.md                     this file
+requirements.txt              package versions of the runs
+CHECKSUMS.sha256              sha256 of every other file in this folder
+scripts/                      simulation, rolling-origin, analysis and unit-check scripts (engine.py is the shared engine)
+vendor_A/src/                 nine modules of release v2.0.0 imported by the scripts (read only)
+outputs/                      compact stored outputs of the nine-series and simulation runs (analysis json/txt, per-origin csv)
+rerun_independent/part2/outputs/   analysis files of the second-seed run of designs 1, 1b and 3
+new_series/scripts/           scripts of the twelve-series run (driver, engine, forecasters, extraction, report)
+new_series/series_csv/        eight of the twelve extracted series (date,value), see "Data"
+new_series/data_raw/          raw files as downloaded, for the sources whose terms are recorded below
+new_series/run/               compact stored outputs of the twelve-series run
+new_series/extras/            leave-one-series-out script and its stored output
+tables_and_extensions/        make_tables.py, extension scripts (extensions/), their stored outputs, feature_lag.tex (lag_table/)
+tables_and_extensions/figures/   receives the two figure files written by make_tables.py
+```
+
+## What is stored and what must be fetched or regenerated
+
+Stored here: the analysis outputs listed above (numbers behind every table and figure), the per-origin result tables of the rolling-origin runs, the selected steps, the extension outputs, eight of the twelve extracted series, and the raw files of eight of the twelve series.
+
+Not stored here:
+
+1. Per-repetition simulation files (`outputs/metrics_<design>_dev.npz`, `_eval.npz`, about 80 MB in total, and `outputs/sim/`, several GB of per-test-time radii). They are regenerated by `scripts/run_test1.py` (see "Order of the runs"). The extension runs that start from them (`run_x1_x6.py` and the `x7`, `x8`, `x9` analysis scripts) need them and the per-repetition files of the extension runs (`extensions/x7_runs`, `x8_runs`, `x9_runs`, written by the `x*_run_*.py` scripts).
+2. Release v2.0.0 content: `vendor_A/data/` (nine earlier series) and `vendor_A/results/` (saved results used only by the reproduction guards) and the remaining modules of `vendor_A/src/`. Copy them from release v2.0.0 into `vendor_A/` to run the guards and the nine-series runs. Two of the nine series (U.S. utilities, U.S. gasoline) come from FRED; no FRED file is in this release, and the file in v2.0.0 is not repeated here. Fetch those two series from FRED under its terms.
+3. Small files that the scripts read and that are not part of this release: `TEST_RULES.sha256` (repository root), `new_series/NEW_SERIES_RULES_FROZEN.sha256`, and `EXTENSION_RULES_FIX4.md/.sha256`, `EXTENSION_RULES_FIX4_X8.md/.sha256`, `EXTENSION_RULES_FIX4_X9.md/.sha256` (in `tables_and_extensions/extensions/`). The scripts copy the first word of each `.sha256` file into the header line of their outputs. The extension scripts also check that the `.md` file matches its `.sha256` file. To rerun, create stand-ins: a one-line `TEST_RULES.sha256` and `new_series/NEW_SERIES_RULES_FROZEN.sha256` holding any 64 hexadecimal characters, and for each extension name a `.md` file with any text plus a `.sha256` file holding the sha256 of that `.md` file. Only the header lines of the outputs change. No statistic depends on these files.
+4. Raw files of the Australian Bureau of Statistics (two series) and the World Bank workbook, with the two series extracted from it (`WB_COPPER_M`, `WB_GOLD_M`; see "Data").
+
+## Software
+
+Python 3.13.7 with the packages in `requirements.txt` (numpy 2.4.6, scipy 1.16.3, pandas 2.3.3, statsmodels 0.14.6; matplotlib 3.11.0 for `make_tables.py`; openpyxl 3.1.5 and xlrd 2.0.1 for `new_series/scripts/extract_series.py`). The runs used 8 processes. Set the environment variable `PYTHONDONTWRITEBYTECODE=1`. `extract_series.py` is meant to run under `python -I`; the other scripts import numpy and pandas and run with plain `python`.
+
+## Order of the runs
+
+All paths are relative to the folder that holds this README. Run every command from that folder.
+
+1. Unit check of the engine against the released functions (about 12 s): `python scripts/unit_checks.py` (writes `outputs/unit_checks.txt`; the stored file is reproduced exactly).
+2. Simulations (needs release v2.0.0 content for the guards, placeholders from item 3 above):
+   * guards: `python scripts/run_test1.py repro 1` (also `1b`, `2`, `3`), about 10 minutes each;
+   * `bash scripts/chain_test1.sh` runs development, selection and evaluation for designs 1, 1b, 3, 2, 4, 5, 6a, 6b, about 1 hour on 8 cores; `python scripts/run_test1.py ext 2` is the extension of design 2 to 1,000 repetitions;
+   * `python scripts/analyze_test1.py <design>` for each design writes `outputs/test1_analysis_<design>.json/.txt`.
+3. Real-series analysis, nine series: `python scripts/run_test2.py guard`, `python scripts/run_test2.py main`, `python scripts/analyze_test2.py regression`; `python scripts/run_test3a.py` (accuracy and residual description, ARIMA forecasts); `python scripts/run_test2.py arima`, `python scripts/analyze_test2.py arima`; `python scripts/run_test3d.py guard`, `python scripts/run_test3d.py 3d`, `python scripts/run_test3d.py 3e`. A rerun in place overwrites the stored outputs: copy the folder first, or give the scripts an output folder as the last argument (`run_test2.py`, `run_test3a.py`, `run_test3d.py`).
+4. Real-series analysis, twelve further series (about 10 minutes in total: 527 s for the accuracy run, 21 s and 22 s for the interval runs): fetch the missing raw files (see "Data"), run `python -I new_series/scripts/extract_series.py new_series` (stops if a count or date differs from the expected values in the script), then from `new_series/`: `python scripts/driver.py guard` (needs the release v2.0.0 content and, from step 3, the folder `outputs/arima_preds/`, which is not stored here) and `python scripts/driver.py run`. A single series can be run alone with `SERIES_ONLY=<ID>` and `RUN_DIR=<existing folder>`: `python scripts/run_test3a.py`. For `EIA_CRUDE_STOCKS_W` this reproduces the stored `test3a_*` rows of `new_series/run/` exactly (checked; about 50 s).
+5. Extensions: `python tables_and_extensions/extensions/run_x1_x6.py`; `x7_run_bandwidths.py` then `x7_analyze.py`; `x8_run_bandwidths.py` then `x8_analyze.py`; `x9_run_plain_aci.py` then `x9_analyze.py`.
+6. Tables and figures (about 8 s, reads only stored outputs): `cd tables_and_extensions` then `python make_tables.py`. It writes 42 table files and `SOURCES.json` into `tables_and_extensions/tables/` and two figures (pdf and png each) into `tables_and_extensions/figures/`. `SOURCES.json` lists, for each table file, the stored output files it was built from. The table files written from the stored outputs in this release are byte-identical to the ones used for the paper.
+
+## Random seeds
+
+Simulations: `numpy.random.SeedSequence([20261222, design_code, stream, rep])`, stream 1 for development and stream 2 for evaluation; the bootstrap of `run_test3d.py 3d` uses seed 20261223 and the one of `3e` uses 20261224. The twelve-series run uses no random numbers: a rerun gives the same numbers up to the fields that hold times and paths.
+
+## Which stored outputs build which tables
+
+`make_tables.py` names every table file by a short label. Labels that start with `t_` are tables of the main paper. Labels that start with `s_` are tables of the supplement. The groups are:
+
+| Table files | Stored outputs |
 |---|---|
-| `main.tex`, `main.pdf` | Main paper |
-| `supplementary.tex`, `supplementary.pdf` | Supplement |
-| `build_parts/` | Editable text of both documents; `src/assemble_paper.py` builds `main.tex` and `supplementary.tex` from it |
-| `src/` | Analysis, table and figure code |
-| `tests/` | Unit tests |
-| `data/` | Public input data as CSV files, with sources in `DATA_SOURCES.md` |
-| `results/` | Saved result files that the tables and figures are built from |
-| `tables/`, `figures/` | Generated tables and figures used by the paper |
-| `references.bib` | Bibliography |
+| `t_tuned`, `s_labels`, `s_comp`, `s_covwid`, `s_dev`, `s_eq_a` to `s_eq_c`, `s_eq_plain`, `s_seed`, `s_covreg`, `s_shares`, `s_selsteps`, `s_cce`, `s_reading1`, and the two figures | `outputs/test1_analysis_<design>.json/.txt`, `outputs/selected_steps_<design>.json`, `rerun_independent/part2/outputs/`, extension outputs `x1` to `x5` |
+| `s_x2`, `s_x3pairs`, `s_x7d`, `s_x7lo`, `s_x8d`, `s_x8lo`, `s_x9d`, `s_x9lo` | `tables_and_extensions/extensions/x2_*`, `x3_*`, `x7_bandwidth_profile.json`, `x8_plain_rank_bandwidth.json`, `x9_plain_rank_like_for_like.json` |
+| `t_acc`, `s_acc_mae`, `t_resid`, `s_orders` (nine series) | `outputs/test3a_*.csv`, `outputs/test3b_residual_description.csv` |
+| `t_int9`, `s_other`, `s_common`, `s_means9`, `s_caps` (nine series) | `outputs/test2_analysis_arima.json/.txt`, `outputs/test2_analysis_regression.json/.txt`, extension output `x5` |
+| `s_acc_new`, `s_acc_new_mae`, `s_resid_new`, `t_int12`, `s_means12`, `s_perseries`, and the twelve-series halves of `s_other`, `s_common`, `s_caps`, `s_orders` | `new_series/run/` |
+| `s_loo` | `new_series/extras/post_hoc_checks_output.txt` |
+| `s_german`, `s_onerule` | `outputs/test3d_german_other_forecasters.csv`, `outputs/test3e_single_splits_one_rule.csv` |
+| `s_lag` | `tables_and_extensions/lag_table/feature_lag.tex` (from the lag diagnostic of release v2.0.0) |
 
-The two raw per-repetition files of the first-version simulations are not included because of their size (about 180 MB). Everything in the revision is rebuilt from the other saved files or by rerunning the code.
+## Data
 
-## Quick check
+The twelve further series, as recorded when they were downloaded on 2026-12-22. "Shipped" means the extracted series file in `new_series/series_csv/` and, where noted, the raw file in `new_series/data_raw/`.
 
-```
-python -m pip install -r requirements.txt
-python -m pytest tests -q
-python run_all.py
-```
+| Series (ID) | Source | Terms as recorded | Shipped |
+|---|---|---|---|
+| EIA_CRUDE_STOCKS_W, EIA_NATGAS_STORAGE_W, EIA_ETHANOL_PROD_W, EIA_REFINERY_UTIL_W, EIA_GASOLINE_STOCKS_W | U.S. Energy Information Administration, weekly spreadsheets from `https://www.eia.gov/dnav/` (files `WCESTUS1w.xls`, `NW2_EPG0_SWO_R48_BCFw.xls`, `W_EPOOXE_YOP_NUS_MBBLDw.xls`, `WPULEUS3w.xls`, `WGTSTUS1w.xls`) | public domain; EIA asks for acknowledgment with date: "Source: U.S. Energy Information Administration (Dec 2026)" | csv and raw |
+| WB_COPPER_M, WB_GOLD_M | World Bank Commodity Price Data (The Pink Sheet), page `https://www.worldbank.org/en/research/commodity-markets`, "Monthly prices" (December 2026 edition), workbook `CMO-Historical-Data-Monthly.xlsx`, `https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx` | terms as on the World Bank pages (the commodity page prints no licence line for the workbook) | neither; the World Bank workbook is not redistributed here. Fetch it into `new_series/data_raw/WB_GOLD_M/` (both series are read from this one file), then run `extract_series.py` |
+| ZEN_SAUGEEN_DAY, ZEN_USBIRTHS_DAY | Zenodo records 4656058 (`saugeenday_dataset.zip`) and 4656049 (`us_births_dataset.zip`) | CC BY 4.0 | csv and raw |
+| ONS_D7BT | U.K. Office for National Statistics, series D7BT, `https://www.ons.gov.uk/generator?format=csv&uri=/economy/inflationandpriceindices/timeseries/d7bt/mm23` | Open Government Licence v3.0 | csv and raw |
+| ABS_UNEMP_RATE_M, ABS_RETAIL_TURNOVER_M | Australian Bureau of Statistics, table 62020001 (`https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020001.xlsx`) and table 850101 (`https://www.abs.gov.au/statistics/industry/retail-and-wholesale-trade/retail-trade-australia/jun-2025/850101.xlsx`) | not recorded in enough detail to redistribute here | neither; fetch both workbooks into `new_series/data_raw/ABS_UNEMP_RATE_M/` and `new_series/data_raw/ABS_RETAIL_TURNOVER_M/`, then run `extract_series.py` |
 
-This runs the tests and checks that the five original methods are reproduced from the saved first-version results.
+Sources may have changed since 2026-12-22 (the EIA and World Bank files are updated regularly); `extract_series.py` stops when a count or a date differs.
+Please credit the sources when reusing the series files.
+The nine series of the earlier version come from FRED (two series), vega-datasets, Open Power System Data and the public example datasets in `statsmodels`; see release v2.0.0 and the original sources for their terms.
 
-## Full rebuild
+## Checksums
 
-```
-python run_all.py --revision
-```
+`CHECKSUMS.sha256` lists the sha256 of every file in this folder except itself: `sha256sum -c CHECKSUMS.sha256`.
 
-This reruns the simulations, the rolling-origin study, the phase and recency experiments, the diagnostics, the tables and the figures. It takes several hours. Then build the PDFs:
+## Notes on the files
 
-```
-python src/assemble_paper.py
-latexmk -pdf main.tex
-latexmk -pdf supplementary.tex
-python src/assemble_paper.py
-latexmk -pdf main.tex
-latexmk -pdf supplementary.tex
-```
-
-The Conformal PID code can be compared with the authors' public implementation with `src/check_pid_against_reference.py`, which needs their file `core/methods.py`, downloaded separately.
-
-## Notes
-
-- All spectral features use only observations available before the prediction time.
-- The pathwise ACI identity in the paper is for the unprojected update. The experiments use a projected update.
-- The AgACI, Conformal PID and scaled ACI results come from the code in this folder, not from the original authors' code.
-
-## Licence and citation
-
-MIT licence (see `LICENSE`). Data sources and their terms are in `DATA_SOURCES.md`. Citation details are in `CITATION.cff`.
+* In the file names and comments, `A` means the earlier version of the study (release v2.0.0; its code is in `vendor_A/`), for example "A's release v2.0.0" and "A's saved rolling-origin files". No `B` label occurs.
+* Docstrings and comments in some scripts cite section labels (for example F2, F4, B4) of a separate text that is not part of this release; the code does not read it.
+* In the stored outputs, the header field that would show the code read from the files in item 3 above reads `[rule-file hash not shipped]`.
+* `outputs/guard_test*.txt` and `outputs/unit_checks.txt` record that the scripts reproduce the saved results of release v2.0.0 and the released functions within the stated tolerances.

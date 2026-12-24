@@ -1,0 +1,34 @@
+Guard for 3d and 3e against A's saved single-split summary; rank tolerance 0; tolerance 1e-6; rules sha256 [rule-file hash not shipped]
+U.S. utilities         Split                                      |dcov| 0.00e+00  rel|dwidth| 1.63e-16  ok
+U.S. utilities         Projected ACI                              |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. utilities         Projected Spectral ACI                     |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. utilities         Projected Spectral ACI (rank corrected)    |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+U.S. utilities         Phase ACI                                  |dcov| 0.00e+00  rel|dwidth| 1.28e-16  ok
+U.S. utilities         Phase ACI (rank corrected)                 |dcov| 0.00e+00  rel|dwidth| 1.25e-16  ok
+U.S. utilities         Recency ACI                                |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. utilities         Recency ACI (rank corrected)               |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. gasoline          Split                                      |dcov| 0.00e+00  rel|dwidth| 3.99e-16  ok
+U.S. gasoline          Projected ACI                              |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. gasoline          Projected Spectral ACI                     |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. gasoline          Projected Spectral ACI (rank corrected)    |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+U.S. gasoline          Phase ACI                                  |dcov| 0.00e+00  rel|dwidth| 1.76e-16  ok
+U.S. gasoline          Phase ACI (rank corrected)                 |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+U.S. gasoline          Recency ACI                                |dcov| 0.00e+00  rel|dwidth| 1.76e-16  ok
+U.S. gasoline          Recency ACI (rank corrected)               |dcov| 0.00e+00  rel|dwidth| 1.77e-16  ok
+Seattle temperature    Split                                      |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Projected ACI                              |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Projected Spectral ACI                     |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Projected Spectral ACI (rank corrected)    |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Phase ACI                                  |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Phase ACI (rank corrected)                 |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Recency ACI                                |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+Seattle temperature    Recency ACI (rank corrected)               |dcov| 1.11e-16  rel|dwidth| 0.00e+00  ok
+German electricity     Split                                      |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+German electricity     Projected ACI                              |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+German electricity     Projected Spectral ACI                     |dcov| 0.00e+00  rel|dwidth| 2.26e-16  ok
+German electricity     Projected Spectral ACI (rank corrected)    |dcov| 0.00e+00  rel|dwidth| 1.12e-16  ok
+German electricity     Phase ACI                                  |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+German electricity     Phase ACI (rank corrected)                 |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+German electricity     Recency ACI                                |dcov| 0.00e+00  rel|dwidth| 0.00e+00  ok
+German electricity     Recency ACI (rank corrected)               |dcov| 0.00e+00  rel|dwidth| 1.11e-16  ok
+GUARD PASSED

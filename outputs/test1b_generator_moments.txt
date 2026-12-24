@@ -1,0 +1,5 @@
+Test 1B generator moments (evaluation stream reps 0..199; error = y - pred over all 2400 points)
+design 4: mean variance 1.002, mean lag-1 acf 0.002, lag-1 acf of squares 0.166   [target: variance 1, lag-1 autocorrelation of e ~0 (squares positive)]
+design 5: mean variance 0.954, mean lag-1 acf 0.400, lag-1 acf of squares 0.166   [target: variance 1, lag-1 autocorrelation d/(1-d)=0.4286]
+design 6a: mean variance 1.522, mean lag-1 acf -0.001, lag-1 acf of squares 0.143   [target: E[sigma^2]=exp(0.36*... ) approx 1.2]
+design 6b: mean variance 1.528, mean lag-1 acf 0.000, lag-1 acf of squares 0.140   [target: as 6a]

@@ -1,0 +1,8 @@
+design 1: reps 500  d = 1.527%  se = 0.0909  (selected steps aci 0.05, spectral rc 0.05)
+design 1b: reps 500  d = 1.129%  se = 0.1432  (selected steps aci 0.005, spectral rc 0.005)
+design 2: reps 1000  d = 8.758%  se = 0.3774  (selected steps aci 0.2, spectral rc 0.15)
+design 3: reps 500  d = 1.159%  se = 0.0946  (selected steps aci 0.05, spectral rc 0.015)
+design 4: reps 500  d = 0.909%  se = 0.0642  (selected steps aci 0.05, spectral rc 0.03)
+design 5: reps 500  d = 0.467%  se = 0.0379  (selected steps aci 0.005, spectral rc 0.005)
+design 6a: reps 500  d = 3.330%  se = 0.1224  (selected steps aci 0.03, spectral rc 0.02)
+design 6b: reps 500  d = 1.302%  se = 0.0701  (selected steps aci 0.03, spectral rc 0.02)

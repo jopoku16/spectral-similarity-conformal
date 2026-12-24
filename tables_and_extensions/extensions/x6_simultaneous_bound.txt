@@ -1,0 +1,3 @@
+x6_simultaneous_bound; rules sha256 [rule-file hash not shipped]
+24 rows of Table 3: Bonferroni z = 3.0781; smallest lower limit -0.853% (Simulation 3, plain); smallest (d+1)/se = 5.43; rows at or below -1%: none
+32 rows with the label-based check: Bonferroni z = 3.1628; smallest lower limit -1.202% (Simulation 3, labels); smallest (d+1)/se = 1.36; rows at or below -1%: ['3 labels']

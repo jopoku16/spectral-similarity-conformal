@@ -1,0 +1,11 @@
+{
+ "order": "(2, 0, 2)",
+ "seasonal": "(0, 1, 1)",
+ "selection_rmse": 57.17022703012311,
+ "n_fits_ok": 52,
+ "n_fits_failed": 2,
+ "failures": [
+  "(0, 0, 2)x(1, 0, 0): RuntimeError: did not converge",
+  "(2, 0, 1)x(1, 0, 0): RuntimeError: did not converge"
+ ]
+}

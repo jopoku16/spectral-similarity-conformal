@@ -1,0 +1,102 @@
+Test 2 analysis, residuals of the regression forecaster; rules sha256 [rule-file hash not shipped]
+origins: {'El Nino': 4, 'German electricity': 4, 'Mauna Loa CO2': 4, 'Nile flow': 4, 'Seattle temperature': 4, 'Sunspots': 4, 'U.S. gasoline': 4, 'U.S. real GDP': 4, 'U.S. utilities': 4}
+== Reading: smaller-step tie-break ==
+  [nine series]
+    R1: holds=False  series=9 origins=36  d_covErr=-0.0251 (p 0.0039; worse/better 0/9)  d_NIS=+0.0586 (p 0.7500; worse/better 4/5)
+    R2: holds=True  series=9 origins=36  d_covErr=-0.0083 (p 0.1719; worse/better 2/7)  d_NIS=-0.1403 (p 0.4141; worse/better 3/6)
+    R3: holds=True  series=9 origins=36  d_covErr=-0.0168 (p 0.0742; worse/better 2/7)  d_NIS=+0.1989 (p 0.0664; worse/better 6/3)
+  [six long series]
+    R1: holds=False  series=6 origins=24  d_covErr=-0.0188 (p 0.0312; worse/better 0/6)  d_NIS=+0.1457 (p 0.2812; worse/better 3/3)
+    R2: holds=True  series=6 origins=24  d_covErr=-0.0100 (p 0.0625; worse/better 1/5)  d_NIS=-0.0203 (p 0.8125; worse/better 2/4)
+    R3: holds=True  series=6 origins=24  d_covErr=-0.0088 (p 0.0625; worse/better 1/5)  d_NIS=+0.1660 (p 0.2500; worse/better 3/3)
+  [cap share < 10% origins, nine series]
+    R1: holds=False  series=8 origins=23  d_covErr=-0.0236 (p 0.0312; worse/better 0/6)  d_NIS=-0.0296 (p 0.8750; worse/better 4/4)
+    R2: holds=False  series=6 origins=16  d_covErr=-0.0104 (p 0.1875; worse/better 2/4)  d_NIS=+0.0733 (p 0.3438; worse/better 4/2)
+    R3: holds=True  series=8 origins=20  d_covErr=+0.0010 (p 0.9062; worse/better 2/4)  d_NIS=+0.2194 (p 0.1797; worse/better 5/3)
+  [cap share < 10% origins, six series]
+    R1: holds=False  series=6 origins=21  d_covErr=-0.0149 (p 0.0625; worse/better 0/5)  d_NIS=+0.0879 (p 0.3750; worse/better 3/3)
+    R2: holds=False  series=6 origins=16  d_covErr=-0.0104 (p 0.1875; worse/better 2/4)  d_NIS=+0.0733 (p 0.3438; worse/better 4/2)
+    R3: holds=True  series=6 origins=18  d_covErr=-0.0070 (p 0.2500; worse/better 1/4)  d_NIS=+0.0257 (p 0.6250; worse/better 3/3)
+  labels: {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}; sign change on six: {'R1': False, 'R2': False, 'R3': False}; cap-subset verdict differs: {'R1': False, 'R2': True, 'R3': False}
+== Reading: larger-step tie-break ==
+  [nine series]
+    R1: holds=False  series=9 origins=36  d_covErr=-0.0251 (p 0.0039; worse/better 0/9)  d_NIS=+0.0705 (p 0.6953; worse/better 4/5)
+    R2: holds=True  series=9 origins=36  d_covErr=-0.0069 (p 0.2344; worse/better 2/7)  d_NIS=-0.0849 (p 0.5352; worse/better 3/6)
+    R3: holds=True  series=9 origins=36  d_covErr=-0.0181 (p 0.0742; worse/better 2/7)  d_NIS=+0.1554 (p 0.1992; worse/better 5/4)
+  [six long series]
+    R1: holds=False  series=6 origins=24  d_covErr=-0.0188 (p 0.0312; worse/better 0/6)  d_NIS=+0.1457 (p 0.2812; worse/better 3/3)
+    R2: holds=True  series=6 origins=24  d_covErr=-0.0100 (p 0.0625; worse/better 1/5)  d_NIS=-0.0203 (p 0.8125; worse/better 2/4)
+    R3: holds=True  series=6 origins=24  d_covErr=-0.0088 (p 0.0625; worse/better 1/5)  d_NIS=+0.1660 (p 0.2500; worse/better 3/3)
+  [cap share < 10% origins, nine series]
+    R1: holds=False  series=7 origins=22  d_covErr=-0.0127 (p 0.0625; worse/better 0/5)  d_NIS=+0.0797 (p 0.3281; worse/better 4/3)
+    R2: holds=False  series=6 origins=16  d_covErr=-0.0104 (p 0.1875; worse/better 2/4)  d_NIS=+0.0733 (p 0.3438; worse/better 4/2)
+    R3: holds=True  series=7 origins=19  d_covErr=-0.0060 (p 0.2500; worse/better 1/4)  d_NIS=+0.0470 (p 0.3594; worse/better 4/3)
+  [cap share < 10% origins, six series]
+    R1: holds=False  series=6 origins=21  d_covErr=-0.0149 (p 0.0625; worse/better 0/5)  d_NIS=+0.0879 (p 0.3750; worse/better 3/3)
+    R2: holds=False  series=6 origins=16  d_covErr=-0.0104 (p 0.1875; worse/better 2/4)  d_NIS=+0.0733 (p 0.3438; worse/better 4/2)
+    R3: holds=True  series=6 origins=18  d_covErr=-0.0070 (p 0.2500; worse/better 1/4)  d_NIS=+0.0257 (p 0.6250; worse/better 3/3)
+  labels: {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}; sign change on six: {'R1': False, 'R2': False, 'R3': False}; cap-subset verdict differs: {'R1': False, 'R2': True, 'R3': False}
+FINAL (both tie readings must agree): {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}
+Common steps (mean difference over nine series: coverage error, NIS, with sign-flip p):
+  step 0.005 R1: d_covErr -0.0504 (p 0.004) d_NIS -0.1776 (p 0.562)
+  step 0.005 R3: d_covErr -0.0325 (p 0.023) d_NIS +0.1412 (p 0.523)
+  step 0.005 R2: d_covErr -0.0178 (p 0.008) d_NIS -0.3188 (p 0.039)
+  step 0.005 plain_R1: d_covErr -0.0197 (p 0.258) d_NIS -0.0457 (p 0.793)
+  step 0.005 plain_R3: d_covErr +0.0096 (p 0.426) d_NIS +0.2984 (p 0.016)
+  step 0.02 R1: d_covErr -0.0226 (p 0.008) d_NIS -0.0162 (p 0.898)
+  step 0.02 R3: d_covErr -0.0174 (p 0.008) d_NIS +0.1103 (p 0.523)
+  step 0.02 R2: d_covErr -0.0053 (p 0.406) d_NIS -0.1265 (p 0.258)
+  step 0.02 plain_R1: d_covErr +0.0018 (p 0.922) d_NIS +0.1278 (p 0.516)
+  step 0.02 plain_R3: d_covErr +0.0144 (p 0.062) d_NIS +0.2390 (p 0.027)
+  step 0.05 R1: d_covErr -0.0161 (p 0.004) d_NIS +0.1617 (p 0.258)
+  step 0.05 R3: d_covErr -0.0111 (p 0.031) d_NIS +0.1913 (p 0.250)
+  step 0.05 R2: d_covErr -0.0050 (p 0.250) d_NIS -0.0296 (p 0.789)
+  step 0.05 plain_R1: d_covErr +0.0011 (p 0.867) d_NIS +0.1844 (p 0.168)
+  step 0.05 plain_R3: d_covErr +0.0153 (p 0.062) d_NIS +0.2788 (p 0.039)
+Other comparisons at selected steps (smaller-step reading), vs ACI:
+  rec_plain_vs_aci: d_covErr +0.0044 (p 0.738) d_NIS +0.0996 (p 0.383)
+  spec_plain_vs_aci: d_covErr +0.0157 (p 0.477) d_NIS +0.2390 (p 0.277)
+  phase_rc_vs_aci: d_covErr -0.0153 (p 0.043) d_NIS -0.0213 (p 0.918)
+  scaled_vs_aci: d_covErr -0.0432 (p 0.020) d_NIS +0.0661 (p 0.543)
+  pid_vs_aci: d_covErr -0.0374 (p 0.012) d_NIS +0.2411 (p 0.055)
+Means over 36 origins at selected steps (smaller-step reading):
+             coverage  abs_cov_err  normalized_width  normalized_interval_score  cap_share
+method                                                                                    
+aci            0.8456       0.0636            5.6265                     7.9844        NaN
+agaci10        0.8531       0.0623            5.5625                     7.7426        NaN
+agaci5         0.8422       0.0693            5.3824                     7.8575        NaN
+phase_plain    0.7949       0.1107            5.1606                     8.1478        NaN
+phase_rc       0.8640       0.0482            6.0029                     7.9631     0.2423
+pid            0.8801       0.0262            6.1883                     8.2255        NaN
+rec_plain      0.8412       0.0679            5.5459                     8.0840        NaN
+rec_rc         0.8757       0.0385            6.1025                     8.0430     0.1974
+scaled         0.9069       0.0203            6.4215                     8.0504        NaN
+spec_plain     0.8246       0.0793            5.4592                     8.2234        NaN
+spec_rc        0.8665       0.0468            6.0530                     8.1833     0.2192
+split          0.7612       0.1579            4.8210                     9.0176        NaN
+Cap share by series (share of test steps where the corrected-rank target exceeds one):
+method               phase_rc  rec_rc  spec_rc
+dataset                                       
+El Nino                 0.154   0.127    0.038
+German electricity      0.018   0.005    0.035
+Mauna Loa CO2           0.000   0.000    0.044
+Nile flow               1.000   0.475    0.975
+Seattle temperature     0.146   0.128    0.000
+Sunspots                0.387   0.274    0.266
+U.S. gasoline           0.031   0.017    0.003
+U.S. real GDP           0.412   0.750    0.375
+U.S. utilities          0.033   0.000    0.238
+Mean number of tied steps at the selection minimum, by method:
+method
+aci            1.03
+agaci10         NaN
+agaci5          NaN
+phase_plain    2.86
+phase_rc       2.19
+pid            1.00
+rec_plain      1.44
+rec_rc         1.86
+scaled         1.06
+spec_plain     1.81
+spec_rc        1.92
+split           NaN

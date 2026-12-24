@@ -1,0 +1,101 @@
+x8_plain_rank_bandwidth; rules sha256 [rule-file hash not shipped]
+Simulation 1 (500 repetitions; ACI step 0.05, finite-sample rank; spectral ACI with the plain rank; interval z = 2.394)
+   bandwidth 0.12 (grid  ): step 0.15   d -0.073% (se 0.072)  [-0.245, +0.099]   development score 4.0055
+   bandwidth 0.18 (grid  ): step 0.1    d -0.213% (se 0.058)  [-0.352, -0.073]   development score 3.9981
+   bandwidth 0.25 (grid  ): step 0.1    d -0.077% (se 0.057)  [-0.214, +0.060]   development score 4.0002
+   bandwidth 0.35 (grid  ): step 0.05   d +0.075% (se 0.033)  [-0.004, +0.155]   development score 4.0054
+   bandwidth 0.5  (beyond): step 0.05   d +0.009% (se 0.028)  [-0.058, +0.076]   development score 4.0040
+   bandwidth 0.7  (beyond): step 0.05   d -0.041% (se 0.022)  [-0.094, +0.013]   development score 4.0041
+   bandwidth 1.0  (beyond): step 0.1    d +0.186% (se 0.055)  [+0.055, +0.318]   development score 4.0030
+   bandwidth 1.4  (beyond): step 0.05   d -0.064% (se 0.011)  [-0.090, -0.039]   development score 4.0037
+   bandwidth 2.0  (beyond): step 0.05   d -0.054% (se 0.009)  [-0.076, -0.032]   development score 4.0037
+   plain-rank joint choice in the grid: bandwidth 0.18, step 0.1, d -0.213% (se 0.058) [-0.352, -0.073]; over all bandwidths: bandwidth 0.18, step 0.1, d -0.213% (se 0.058) [-0.352, -0.073]
+   smallest lower limit -0.352%; intervals at or below -1%: none; estimates at or below -1%: none
+Simulation 1b (500 repetitions; ACI step 0.005, finite-sample rank; spectral ACI with the plain rank; interval z = 2.394)
+   bandwidth 0.12 (grid  ): step 0.005  d +0.466% (se 0.024)  [+0.409, +0.524]   development score 3.8459
+   bandwidth 0.18 (grid  ): step 0.005  d +0.068% (se 0.015)  [+0.033, +0.104]   development score 3.8297
+   bandwidth 0.25 (grid  ): step 0.005  d -0.022% (se 0.011)  [-0.049, +0.006]   development score 3.8251
+   bandwidth 0.35 (grid  ): step 0.005  d -0.047% (se 0.007)  [-0.065, -0.029]   development score 3.8242
+   bandwidth 0.5  (beyond): step 0.005  d -0.039% (se 0.005)  [-0.050, -0.028]   development score 3.8245
+   bandwidth 0.7  (beyond): step 0.005  d -0.023% (se 0.003)  [-0.030, -0.016]   development score 3.8256
+   bandwidth 1.0  (beyond): step 0.005  d -0.012% (se 0.002)  [-0.017, -0.008]   development score 3.8259
+   bandwidth 1.4  (beyond): step 0.005  d -0.004% (se 0.001)  [-0.008, -0.001]   development score 3.8261
+   bandwidth 2.0  (beyond): step 0.005  d +0.000% (se 0.001)  [-0.003, +0.004]   development score 3.8262
+   plain-rank joint choice in the grid: bandwidth 0.35, step 0.005, d -0.047% (se 0.007) [-0.065, -0.029]; over all bandwidths: bandwidth 0.35, step 0.005, d -0.047% (se 0.007) [-0.065, -0.029]
+   smallest lower limit -0.065%; intervals at or below -1%: none; estimates at or below -1%: none
+Simulation 3 (500 repetitions; ACI step 0.05, finite-sample rank; spectral ACI with the plain rank; interval z = 2.394)
+   bandwidth 0.12 (grid  ): step 0.05   d -0.357% (se 0.067)  [-0.516, -0.197]   development score 2.8447
+   bandwidth 0.18 (grid  ): step 0.05   d -0.614% (se 0.063)  [-0.764, -0.464]   development score 2.8369
+   bandwidth 0.25 (grid  ): step 0.05   d -0.855% (se 0.062)  [-1.003, -0.706]   development score 2.8323
+   bandwidth 0.35 (grid  ): step 0.05   d -1.029% (se 0.057)  [-1.166, -0.892]   development score 2.8262
+   bandwidth 0.5  (beyond): step 0.05   d -1.114% (se 0.057)  [-1.250, -0.978]   development score 2.8302
+   bandwidth 0.7  (beyond): step 0.05   d -0.969% (se 0.047)  [-1.082, -0.856]   development score 2.8283
+   bandwidth 1.0  (beyond): step 0.05   d -0.600% (se 0.040)  [-0.696, -0.503]   development score 2.8395
+   bandwidth 1.4  (beyond): step 0.05   d -0.371% (se 0.037)  [-0.458, -0.283]   development score 2.8422
+   bandwidth 2.0  (beyond): step 0.05   d -0.245% (se 0.028)  [-0.311, -0.179]   development score 2.8442
+   plain-rank joint choice in the grid: bandwidth 0.35, step 0.05, d -1.029% (se 0.057) [-1.166, -0.892]; over all bandwidths: bandwidth 0.35, step 0.05, d -1.029% (se 0.057) [-1.166, -0.892]
+   smallest lower limit -1.250%; intervals at or below -1%: [0.25, 0.35, 0.5, 0.7]; estimates at or below -1%: [0.35, 0.5]
+Simulation 2 (1000 repetitions; ACI step 0.2, finite-sample rank; spectral ACI with the plain rank; interval z = 2.394)
+   bandwidth 0.04 (grid  ): step 0.15   d +1.394% (se 0.050)  [+1.273, +1.515]   development score 3.8389
+   bandwidth 0.06 (grid  ): step 0.2    d -0.272% (se 0.045)  [-0.380, -0.164]   development score 3.7642
+   bandwidth 0.08 (grid  ): step 0.2    d -0.864% (se 0.044)  [-0.970, -0.758]   development score 3.7441
+   bandwidth 0.12 (grid  ): step 0.15   d -1.199% (se 0.042)  [-1.299, -1.100]   development score 3.7329
+   bandwidth 0.18 (grid  ): step 0.15   d -1.278% (se 0.039)  [-1.372, -1.184]   development score 3.7298
+   bandwidth 0.25 (grid  ): step 0.2    d -1.087% (se 0.038)  [-1.179, -0.995]   development score 3.7352
+   bandwidth 0.35 (beyond): step 0.2    d -0.604% (se 0.036)  [-0.691, -0.516]   development score 3.7521
+   bandwidth 0.5  (beyond): step 0.2    d -0.208% (se 0.032)  [-0.285, -0.132]   development score 3.7610
+   bandwidth 0.7  (beyond): step 0.2    d -0.124% (se 0.026)  [-0.187, -0.061]   development score 3.7717
+   bandwidth 1.0  (beyond): step 0.2    d -0.116% (se 0.020)  [-0.164, -0.067]   development score 3.7635
+   bandwidth 1.4  (beyond): step 0.2    d -0.127% (se 0.015)  [-0.164, -0.091]   development score 3.7629
+   bandwidth 2.0  (beyond): step 0.2    d -0.115% (se 0.011)  [-0.141, -0.090]   development score 3.7654
+   plain-rank joint choice in the grid: bandwidth 0.18, step 0.15, d -1.278% (se 0.039) [-1.372, -1.184]; over all bandwidths: bandwidth 0.18, step 0.15, d -1.278% (se 0.039) [-1.372, -1.184]
+   smallest lower limit -1.372%; intervals at or below -1%: [0.12, 0.18, 0.25]; estimates at or below -1%: [0.12, 0.18, 0.25]
+Simulation 4 (500 repetitions; ACI step 0.05, finite-sample rank; spectral ACI with the plain rank; interval z = 1.96)
+   bandwidth 0.12 (grid  ): step 0.05   d +0.924% (se 0.047)  [+0.832, +1.016]   development score 4.2240
+   bandwidth 0.18 (grid  ): step 0.05   d +0.186% (se 0.034)  [+0.120, +0.253]   development score 4.1913
+   bandwidth 0.25 (grid  ): step 0.05   d +0.026% (se 0.027)  [-0.026, +0.079]   development score 4.1786
+   bandwidth 0.35 (grid  ): step 0.05   d -0.024% (se 0.020)  [-0.063, +0.016]   development score 4.1795
+   bandwidth 0.5  (beyond): step 0.05   d -0.031% (se 0.014)  [-0.059, -0.004]   development score 4.1805
+   bandwidth 0.7  (beyond): step 0.05   d -0.040% (se 0.011)  [-0.062, -0.019]   development score 4.1813
+   bandwidth 1.0  (beyond): step 0.05   d -0.043% (se 0.010)  [-0.062, -0.024]   development score 4.1818
+   bandwidth 1.4  (beyond): step 0.05   d -0.035% (se 0.009)  [-0.053, -0.018]   development score 4.1818
+   bandwidth 2.0  (beyond): step 0.05   d -0.035% (se 0.009)  [-0.052, -0.018]   development score 4.1814
+   plain-rank joint choice in the grid: bandwidth 0.25, step 0.05, d +0.026% (se 0.027) [-0.026, +0.079]; over all bandwidths: bandwidth 0.25, step 0.05, d +0.026% (se 0.027) [-0.026, +0.079]
+   smallest lower limit -0.063%; intervals at or below -1%: none; estimates at or below -1%: none
+Simulation 5 (500 repetitions; ACI step 0.005, finite-sample rank; spectral ACI with the plain rank; interval z = 1.96)
+   bandwidth 0.12 (grid  ): step 0.005  d +0.803% (se 0.026)  [+0.752, +0.854]   development score 3.7808
+   bandwidth 0.18 (grid  ): step 0.005  d +0.200% (se 0.014)  [+0.173, +0.227]   development score 3.7556
+   bandwidth 0.25 (grid  ): step 0.005  d +0.062% (se 0.008)  [+0.046, +0.079]   development score 3.7489
+   bandwidth 0.35 (grid  ): step 0.005  d +0.017% (se 0.005)  [+0.007, +0.027]   development score 3.7466
+   bandwidth 0.5  (beyond): step 0.005  d +0.003% (se 0.003)  [-0.003, +0.009]   development score 3.7455
+   bandwidth 0.7  (beyond): step 0.005  d -0.001% (se 0.002)  [-0.006, +0.003]   development score 3.7454
+   bandwidth 1.0  (beyond): step 0.005  d -0.002% (se 0.002)  [-0.006, +0.001]   development score 3.7454
+   bandwidth 1.4  (beyond): step 0.005  d -0.003% (se 0.002)  [-0.007, -0.000]   development score 3.7453
+   bandwidth 2.0  (beyond): step 0.005  d -0.004% (se 0.002)  [-0.007, -0.001]   development score 3.7454
+   plain-rank joint choice in the grid: bandwidth 0.35, step 0.005, d +0.017% (se 0.005) [+0.007, +0.027]; over all bandwidths: bandwidth 1.4, step 0.005, d -0.003% (se 0.002) [-0.007, -0.000]
+   smallest lower limit -0.007%; intervals at or below -1%: none; estimates at or below -1%: none
+Simulation 6a (500 repetitions; ACI step 0.03, finite-sample rank; spectral ACI with the plain rank; interval z = 1.96)
+   bandwidth 0.12 (grid  ): step 0.03   d +2.467% (se 0.053)  [+2.363, +2.571]   development score 5.3988
+   bandwidth 0.18 (grid  ): step 0.02   d +0.882% (se 0.044)  [+0.796, +0.969]   development score 5.3160
+   bandwidth 0.25 (grid  ): step 0.02   d +0.299% (se 0.035)  [+0.231, +0.367]   development score 5.2859
+   bandwidth 0.35 (grid  ): step 0.02   d +0.080% (se 0.031)  [+0.020, +0.140]   development score 5.2799
+   bandwidth 0.5  (beyond): step 0.03   d -0.028% (se 0.017)  [-0.061, +0.005]   development score 5.2761
+   bandwidth 0.7  (beyond): step 0.03   d -0.041% (se 0.013)  [-0.067, -0.015]   development score 5.2745
+   bandwidth 1.0  (beyond): step 0.03   d -0.058% (se 0.010)  [-0.078, -0.038]   development score 5.2761
+   bandwidth 1.4  (beyond): step 0.03   d -0.070% (se 0.010)  [-0.089, -0.050]   development score 5.2756
+   bandwidth 2.0  (beyond): step 0.03   d -0.079% (se 0.010)  [-0.098, -0.059]   development score 5.2765
+   plain-rank joint choice in the grid: bandwidth 0.35, step 0.02, d +0.080% (se 0.031) [+0.020, +0.140]; over all bandwidths: bandwidth 0.7, step 0.03, d -0.041% (se 0.013) [-0.067, -0.015]
+   smallest lower limit -0.098%; intervals at or below -1%: none; estimates at or below -1%: none
+Simulation 6b (500 repetitions; ACI step 0.03, finite-sample rank; spectral ACI with the plain rank; interval z = 1.96)
+   bandwidth 0.12 (grid  ): step 0.02   d +0.243% (se 0.045)  [+0.154, +0.331]   development score 5.3090
+   bandwidth 0.18 (grid  ): step 0.02   d -0.128% (se 0.036)  [-0.199, -0.057]   development score 5.2889
+   bandwidth 0.25 (grid  ): step 0.02   d -0.170% (se 0.033)  [-0.234, -0.106]   development score 5.2847
+   bandwidth 0.35 (grid  ): step 0.02   d -0.181% (se 0.030)  [-0.240, -0.121]   development score 5.2825
+   bandwidth 0.5  (beyond): step 0.03   d -0.128% (se 0.017)  [-0.162, -0.093]   development score 5.2853
+   bandwidth 0.7  (beyond): step 0.03   d -0.111% (se 0.014)  [-0.139, -0.083]   development score 5.2863
+   bandwidth 1.0  (beyond): step 0.03   d -0.099% (se 0.012)  [-0.123, -0.076]   development score 5.2862
+   bandwidth 1.4  (beyond): step 0.03   d -0.089% (se 0.011)  [-0.110, -0.068]   development score 5.2860
+   bandwidth 2.0  (beyond): step 0.03   d -0.079% (se 0.010)  [-0.098, -0.059]   development score 5.2866
+   plain-rank joint choice in the grid: bandwidth 0.35, step 0.02, d -0.181% (se 0.030) [-0.240, -0.121]; over all bandwidths: bandwidth 0.35, step 0.02, d -0.181% (se 0.030) [-0.240, -0.121]
+   smallest lower limit -0.240%; intervals at or below -1%: none; estimates at or below -1%: none
+All designs: 75 rows; smallest lower limit -1.372%; smallest estimate -1.278%; rows with an interval at or below -1%: [('3', 0.25), ('3', 0.35), ('3', 0.5), ('3', 0.7), ('2', 0.12), ('2', 0.18), ('2', 0.25)]

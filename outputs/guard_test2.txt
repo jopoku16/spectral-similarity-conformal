@@ -1,0 +1,16 @@
+Test 2 guard against A's saved rolling-origin files; rank tolerance 0; tolerance 1e-6; rules sha256 [rule-file hash not shipped]; 40 s
+rolling_origin_v2_raw.csv                Projected ACI                              -> aci         step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 3.73e-16  max rel dNIS 1.96e-16  ok
+rolling_origin_v2_raw.csv                Scaled ACI                                 -> scaled      step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 4.71e-16  max rel dNIS 1.94e-16  ok
+rolling_origin_v2_raw.csv                AgACI-EWA                                  -> agaci5      step None: n=36  max|dcov| 1.11e-16  max rel dwidth 4.27e-16  max rel dNIS 1.88e-16  ok
+rolling_origin_v2_raw.csv                Conformal PID                              -> pid         step 0.1: n=36  max|dcov| 1.11e-16  max rel dwidth 4.02e-16  max rel dNIS 1.88e-16  ok
+rolling_origin_v2_raw.csv                Projected Spectral ACI                     -> spec_plain  step 0.005: n=36  max|dcov| 0.00e+00  max rel dwidth 4.37e-16  max rel dNIS 1.96e-16  ok
+rolling_origin_v2_raw.csv                Split                                      -> split       step None: n=36  max|dcov| 1.11e-16  max rel dwidth 3.71e-16  max rel dNIS 1.89e-16  ok
+rolling_v2_phase_raw.csv                 Projected Spectral ACI (rank corrected)    -> spec_rc     step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 2.81e-16  max rel dNIS 1.87e-16  ok
+rolling_v2_phase_raw.csv                 Phase ACI                                  -> phase_plain step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 2.71e-16  max rel dNIS 1.93e-16  ok
+rolling_v2_phase_raw.csv                 Phase ACI (rank corrected)                 -> phase_rc    step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 3.38e-16  max rel dNIS 1.96e-16  ok
+rolling_v2_phase_raw.csv                 Recency ACI                                -> rec_plain   step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 4.27e-16  max rel dNIS 1.73e-16  ok
+rolling_v2_phase_raw.csv                 Recency ACI (rank corrected)               -> rec_rc      step 0.005: n=36  max|dcov| 1.11e-16  max rel dwidth 3.26e-16  max rel dNIS 1.65e-16  ok
+rolling_origin_v2_raw_gamma0.02.csv      Projected ACI                              -> aci         step 0.02: n=36  max|dcov| 1.11e-16  max rel dwidth 3.14e-16  max rel dNIS 1.80e-16  ok
+rolling_origin_v2_raw_gamma0.02.csv      Projected Spectral ACI                     -> spec_plain  step 0.02: n=36  max|dcov| 0.00e+00  max rel dwidth 3.61e-16  max rel dNIS 1.94e-16  ok
+rolling_origin_v2_raw_gamma0.02.csv      Scaled ACI                                 -> scaled      step 0.02: n=36  max|dcov| 1.11e-16  max rel dwidth 4.99e-16  max rel dNIS 1.91e-16  ok
+GUARD PASSED

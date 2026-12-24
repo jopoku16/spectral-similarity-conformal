@@ -1,9 +1,0 @@
-finished U.S. utilities
-finished U.S. gasoline
-finished Seattle temperature
-finished German electricity
-finished Mauna Loa CO2
-finished Sunspots
-finished El Nino
-finished U.S. real GDP
-finished Nile flow

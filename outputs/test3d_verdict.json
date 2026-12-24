@@ -1,0 +1,81 @@
+{
+ "rules_sha256": "[rule-file hash not shipped]",
+ "forecasters": {
+  "full_day_of_week_dummies": {
+   "combos": {
+    "plain/fixed": {
+     "width_diff": 3.251840521447714,
+     "width_lo": -6.874305952065952,
+     "width_hi": 13.351988016846247,
+     "cov_diff": 0.0,
+     "width_ratio": 1.022032271369949,
+     "pass_": false
+    },
+    "plain/selected": {
+     "width_diff": -21.465110762699716,
+     "width_lo": -32.83566910446281,
+     "width_hi": -10.977098893907826,
+     "cov_diff": 0.0045662100456621,
+     "width_ratio": 0.877841359515408,
+     "pass_": true
+    },
+    "rc/fixed": {
+     "width_diff": 1.6575445475458137,
+     "width_lo": -9.12465179760966,
+     "width_hi": 12.761335335672847,
+     "cov_diff": 0.0,
+     "width_ratio": 1.011230400457354,
+     "pass_": false
+    },
+    "rc/selected": {
+     "width_diff": -15.281792987550553,
+     "width_lo": -27.61334172336035,
+     "width_hi": -3.382336520350789,
+     "cov_diff": 0.007990867579908675,
+     "width_ratio": 0.9130308212166265,
+     "pass_": true
+    }
+   },
+   "result": "not decided"
+  },
+  "arima": {
+   "combos": {
+    "plain/fixed": {
+     "width_diff": 8.16656503384254,
+     "width_lo": 1.2584454288676075,
+     "width_hi": 16.454131116530675,
+     "cov_diff": 0.0,
+     "width_ratio": 1.0798727688624286,
+     "pass_": false
+    },
+    "plain/selected": {
+     "width_diff": -8.456721842383281,
+     "width_lo": -16.210633697938356,
+     "width_hi": 0.8086929094459623,
+     "cov_diff": 0.001141552511415525,
+     "width_ratio": 0.9320638846056859,
+     "pass_": false
+    },
+    "rc/fixed": {
+     "width_diff": 8.470803609725552,
+     "width_lo": 1.7133209510235596,
+     "width_hi": 17.019265275771748,
+     "cov_diff": 0.0,
+     "width_ratio": 1.082848362315715,
+     "pass_": false
+    },
+    "rc/selected": {
+     "width_diff": -1.8086569273600288,
+     "width_lo": -10.381880334053522,
+     "width_hi": 8.060570981695673,
+     "cov_diff": 0.0045662100456621,
+     "width_ratio": 0.9854703597900025,
+     "pass_": false
+    }
+   },
+   "result": "FAIL"
+  }
+ },
+ "note": "rows: rank (plain, finite-sample) x step (0.02, selected, smaller-step tie-break)",
+ "overall": "FAIL"
+}

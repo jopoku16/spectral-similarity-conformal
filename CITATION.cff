@@ -1,13 +1,14 @@
 cff-version: 1.2.0
 message: "Please cite the paper when you use this code."
-title: "Spectral Similarity Weights for Adaptive Conformal Prediction: A Bias-Variance Account and a Benchmark"
+title: "Spectral Similarity Weights versus Equal Weights in Adaptive Conformal Prediction with Tuned Step Sizes: Simulations and Public Time Series"
 type: software
+version: 3.0.0
+license: MIT
+date-released: 2026-12-24
+repository-code: "https://github.com/jopoku16/spectral-similarity-conformal"
 authors:
   - family-names: Opoku
     given-names: Jeffery
     orcid: "https://orcid.org/0009-0002-4508-0027"
   - family-names: Banahene
     given-names: David
-version: 2.0.0
-date-released: 2026-10-17
-license: MIT

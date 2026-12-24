@@ -1,0 +1,105 @@
+Test 2 analysis, residuals of the arima forecaster; rules sha256 [rule-file hash not shipped]
+origins: {'ABS_RETAIL_TURNOVER_M': 4, 'ABS_UNEMP_RATE_M': 4, 'EIA_CRUDE_STOCKS_W': 4, 'EIA_ETHANOL_PROD_W': 4, 'EIA_GASOLINE_STOCKS_W': 4, 'EIA_NATGAS_STORAGE_W': 4, 'EIA_REFINERY_UTIL_W': 4, 'ONS_D7BT': 4, 'WB_COPPER_M': 4, 'WB_GOLD_M': 4, 'ZEN_SAUGEEN_DAY': 4, 'ZEN_USBIRTHS_DAY': 4}
+== Reading: smaller-step tie-break ==
+  [nine series]
+    R1: holds=False  series=12 origins=48  d_covErr=-0.0086 (p 0.1250; worse/better 5/6)  d_NIS=+0.2157 (p 0.5288; worse/better 9/3)
+    R2: holds=True  series=12 origins=48  d_covErr=-0.0047 (p 0.2769; worse/better 5/7)  d_NIS=-0.4333 (p 0.4917; worse/better 4/8)
+    R3: holds=True  series=12 origins=48  d_covErr=-0.0040 (p 0.3726; worse/better 7/5)  d_NIS=+0.6489 (p 0.0195; worse/better 10/2)
+  [six long series]
+    R1: holds=False  series=12 origins=48  d_covErr=-0.0086 (p 0.1250; worse/better 5/6)  d_NIS=+0.2157 (p 0.5288; worse/better 9/3)
+    R2: holds=True  series=12 origins=48  d_covErr=-0.0047 (p 0.2769; worse/better 5/7)  d_NIS=-0.4333 (p 0.4917; worse/better 4/8)
+    R3: holds=True  series=12 origins=48  d_covErr=-0.0040 (p 0.3726; worse/better 7/5)  d_NIS=+0.6489 (p 0.0195; worse/better 10/2)
+  [cap share < 10% origins, nine series]
+    R1: holds=False  series=12 origins=41  d_covErr=-0.0105 (p 0.1172; worse/better 4/6)  d_NIS=-0.0658 (p 0.9707; worse/better 9/3)
+    R2: holds=False  series=11 origins=29  d_covErr=-0.0008 (p 0.7686; worse/better 5/6)  d_NIS=+0.4166 (p 0.1787; worse/better 9/2)
+    R3: holds=True  series=12 origins=33  d_covErr=+0.0043 (p 0.1616; worse/better 9/3)  d_NIS=+0.1024 (p 0.4229; worse/better 8/4)
+  [cap share < 10% origins, six series]
+    R1: holds=False  series=12 origins=41  d_covErr=-0.0105 (p 0.1172; worse/better 4/6)  d_NIS=-0.0658 (p 0.9707; worse/better 9/3)
+    R2: holds=False  series=11 origins=29  d_covErr=-0.0008 (p 0.7686; worse/better 5/6)  d_NIS=+0.4166 (p 0.1787; worse/better 9/2)
+    R3: holds=True  series=12 origins=33  d_covErr=+0.0043 (p 0.1616; worse/better 9/3)  d_NIS=+0.1024 (p 0.4229; worse/better 8/4)
+  labels: {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}; sign change on six: {'R1': False, 'R2': False, 'R3': False}; cap-subset verdict differs: {'R1': False, 'R2': True, 'R3': False}
+== Reading: larger-step tie-break ==
+  [nine series]
+    R1: holds=False  series=12 origins=48  d_covErr=-0.0086 (p 0.1250; worse/better 5/6)  d_NIS=+0.2157 (p 0.5288; worse/better 9/3)
+    R2: holds=True  series=12 origins=48  d_covErr=-0.0047 (p 0.2769; worse/better 5/7)  d_NIS=-0.4333 (p 0.4917; worse/better 4/8)
+    R3: holds=True  series=12 origins=48  d_covErr=-0.0040 (p 0.3726; worse/better 7/5)  d_NIS=+0.6489 (p 0.0195; worse/better 10/2)
+  [six long series]
+    R1: holds=False  series=12 origins=48  d_covErr=-0.0086 (p 0.1250; worse/better 5/6)  d_NIS=+0.2157 (p 0.5288; worse/better 9/3)
+    R2: holds=True  series=12 origins=48  d_covErr=-0.0047 (p 0.2769; worse/better 5/7)  d_NIS=-0.4333 (p 0.4917; worse/better 4/8)
+    R3: holds=True  series=12 origins=48  d_covErr=-0.0040 (p 0.3726; worse/better 7/5)  d_NIS=+0.6489 (p 0.0195; worse/better 10/2)
+  [cap share < 10% origins, nine series]
+    R1: holds=False  series=12 origins=41  d_covErr=-0.0105 (p 0.1172; worse/better 4/6)  d_NIS=-0.0658 (p 0.9707; worse/better 9/3)
+    R2: holds=False  series=11 origins=29  d_covErr=-0.0008 (p 0.7686; worse/better 5/6)  d_NIS=+0.4166 (p 0.1787; worse/better 9/2)
+    R3: holds=True  series=12 origins=33  d_covErr=+0.0043 (p 0.1616; worse/better 9/3)  d_NIS=+0.1024 (p 0.4229; worse/better 8/4)
+  [cap share < 10% origins, six series]
+    R1: holds=False  series=12 origins=41  d_covErr=-0.0105 (p 0.1172; worse/better 4/6)  d_NIS=-0.0658 (p 0.9707; worse/better 9/3)
+    R2: holds=False  series=11 origins=29  d_covErr=-0.0008 (p 0.7686; worse/better 5/6)  d_NIS=+0.4166 (p 0.1787; worse/better 9/2)
+    R3: holds=True  series=12 origins=33  d_covErr=+0.0043 (p 0.1616; worse/better 9/3)  d_NIS=+0.1024 (p 0.4229; worse/better 8/4)
+  labels: {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}; sign change on six: {'R1': False, 'R2': False, 'R3': False}; cap-subset verdict differs: {'R1': False, 'R2': True, 'R3': False}
+FINAL (both tie readings must agree): {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}
+Common steps (mean difference over nine series: coverage error, NIS, with sign-flip p):
+  step 0.005 R1: d_covErr -0.0198 (p 0.002) d_NIS -0.3175 (p 0.280)
+  step 0.005 R3: d_covErr -0.0069 (p 0.109) d_NIS +0.6740 (p 0.229)
+  step 0.005 R2: d_covErr -0.0128 (p 0.000) d_NIS -0.9915 (p 0.164)
+  step 0.005 plain_R1: d_covErr -0.0152 (p 0.023) d_NIS -0.8007 (p 0.092)
+  step 0.005 plain_R3: d_covErr +0.0001 (p 0.955) d_NIS -0.2132 (p 0.360)
+  step 0.02 R1: d_covErr -0.0101 (p 0.004) d_NIS +0.1943 (p 0.400)
+  step 0.02 R3: d_covErr -0.0020 (p 0.387) d_NIS +0.6818 (p 0.045)
+  step 0.02 R2: d_covErr -0.0081 (p 0.014) d_NIS -0.4875 (p 0.377)
+  step 0.02 plain_R1: d_covErr -0.0092 (p 0.005) d_NIS +0.0898 (p 0.659)
+  step 0.02 plain_R3: d_covErr +0.0012 (p 0.352) d_NIS +0.0386 (p 0.667)
+  step 0.05 R1: d_covErr -0.0069 (p 0.006) d_NIS +0.1399 (p 0.579)
+  step 0.05 R3: d_covErr -0.0028 (p 0.218) d_NIS +0.6844 (p 0.002)
+  step 0.05 R2: d_covErr -0.0041 (p 0.016) d_NIS -0.5445 (p 0.313)
+  step 0.05 plain_R1: d_covErr -0.0047 (p 0.040) d_NIS -0.3245 (p 0.642)
+  step 0.05 plain_R3: d_covErr +0.0042 (p 0.078) d_NIS +0.1245 (p 0.454)
+Other comparisons at selected steps (smaller-step reading), vs ACI:
+  rec_plain_vs_aci: d_covErr -0.0062 (p 0.338) d_NIS -0.5357 (p 0.373)
+  spec_plain_vs_aci: d_covErr +0.0072 (p 0.115) d_NIS -0.1007 (p 0.768)
+  phase_rc_vs_aci: d_covErr -0.0066 (p 0.049) d_NIS +1.6175 (p 0.026)
+  scaled_vs_aci: d_covErr -0.0111 (p 0.061) d_NIS +0.3882 (p 0.399)
+  pid_vs_aci: d_covErr -0.0136 (p 0.009) d_NIS +0.5939 (p 0.077)
+Means over 36 origins at selected steps (smaller-step reading):
+             coverage  abs_cov_err  normalized_width  normalized_interval_score  cap_share
+method                                                                                    
+aci            0.8829       0.0276            8.5437                    15.2252        NaN
+agaci10        0.8998       0.0251            8.6680                    14.4945        NaN
+agaci5         0.8941       0.0285            8.2480                    15.1546        NaN
+phase_plain    0.8679       0.0368            8.4366                    15.1525        NaN
+phase_rc       0.8898       0.0210           10.3039                    16.8428     0.0596
+pid            0.8904       0.0141            9.7568                    15.8191        NaN
+rec_plain      0.8852       0.0214            8.9819                    14.6895        NaN
+rec_rc         0.8966       0.0190           10.0198                    15.4409     0.0415
+scaled         0.8896       0.0165           10.4538                    15.6134        NaN
+spec_plain     0.8715       0.0348            8.7284                    15.1246        NaN
+spec_rc        0.8905       0.0236            9.9357                    15.8742     0.1022
+split          0.8479       0.0829            6.6271                    18.4873        NaN
+Cap share by series (share of test steps where the corrected-rank target exceeds one):
+method                 phase_rc  rec_rc  spec_rc
+dataset                                         
+ABS_RETAIL_TURNOVER_M     0.043   0.115    0.062
+ABS_UNEMP_RATE_M          0.161   0.038    0.216
+EIA_CRUDE_STOCKS_W        0.039   0.000    0.107
+EIA_ETHANOL_PROD_W        0.052   0.032    0.055
+EIA_GASOLINE_STOCKS_W     0.008   0.032    0.025
+EIA_NATGAS_STORAGE_W      0.057   0.105    0.060
+EIA_REFINERY_UTIL_W       0.017   0.011    0.062
+ONS_D7BT                  0.032   0.000    0.250
+WB_COPPER_M               0.159   0.062    0.303
+WB_GOLD_M                 0.131   0.097    0.072
+ZEN_SAUGEEN_DAY           0.015   0.006    0.000
+ZEN_USBIRTHS_DAY          0.001   0.000    0.014
+Mean number of tied steps at the selection minimum, by method:
+method
+aci            1.00
+agaci10         NaN
+agaci5          NaN
+phase_plain    1.21
+phase_rc       1.00
+pid            1.00
+rec_plain      1.00
+rec_rc         1.00
+scaled         1.00
+spec_plain     1.00
+spec_rc        1.00
+split           NaN

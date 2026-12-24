@@ -1,0 +1,49 @@
+dataset,origin,ar_p,order,seasonal,selection_rmse,n_fits_ok,n_fits_failed,failures,seconds
+WB_COPPER_M,1,3,"(2, 1, 0)","(0, 0, 0)",137.19350881034097,54,0,[],71.96811985969543
+WB_COPPER_M,2,3,"(2, 1, 0)","(1, 0, 0)",138.02197137266955,54,0,[],95.94008326530457
+WB_COPPER_M,3,10,"(2, 1, 0)","(0, 0, 0)",127.11018559673155,54,0,[],101.58418917655945
+WB_COPPER_M,4,8,"(2, 0, 0)","(0, 0, 0)",102.35203390116604,54,0,[],108.94141578674316
+EIA_CRUDE_STOCKS_W,1,6,"(2, 1, 2)","(0, 0, 0)",4266.549783941806,18,0,[],24.442689418792725
+EIA_CRUDE_STOCKS_W,2,7,"(1, 1, 2)","(0, 0, 0)",3538.945491480315,18,0,[],25.014435529708862
+EIA_CRUDE_STOCKS_W,3,1,"(0, 1, 0)","(0, 0, 0)",3175.2946431196483,18,0,[],24.986793518066406
+EIA_CRUDE_STOCKS_W,4,1,"(0, 1, 0)","(0, 0, 0)",3339.140098040112,18,0,[],24.738449096679688
+ZEN_SAUGEEN_DAY,1,5,"(0, 1, 2)","(0, 0, 0)",6.328911257592585,54,0,[],151.57395958900452
+ZEN_SAUGEEN_DAY,2,4,"(2, 0, 2)","(0, 0, 0)",9.268625945092106,54,0,[],195.4631245136261
+ZEN_SAUGEEN_DAY,3,4,"(2, 0, 2)","(0, 0, 0)",7.377737664816836,54,0,[],208.9942238330841
+ZEN_SAUGEEN_DAY,4,10,"(1, 0, 2)","(0, 1, 1)",9.531597025470074,54,0,[],236.6411051750183
+ONS_D7BT,1,10,"(0, 1, 0)","(0, 1, 1)",0.14970410413923319,50,5,"['(0, 0, 2)x(1, 0, 0): RuntimeError: did not converge', '(1, 0, 1)x(0, 1, 1): RuntimeError: did not converge', '(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge', 'refit (1, 0, 0)x(0, 1, 1): RuntimeError']",80.85871529579163
+ONS_D7BT,2,10,"(2, 1, 1)","(1, 0, 0)",0.13231257503414545,50,4,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(1, 0, 0): RuntimeError: did not converge', '(0, 1, 1)x(0, 1, 1): RuntimeError: did not converge']",83.75043106079102
+ONS_D7BT,3,10,"(2, 1, 2)","(0, 1, 1)",0.21756827907081122,53,1,"['(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",78.84766721725464
+ONS_D7BT,4,1,"(2, 1, 0)","(0, 1, 1)",0.2716873739726328,52,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(0, 1, 0)x(0, 1, 1): RuntimeError: did not converge']",95.2687120437622
+ABS_UNEMP_RATE_M,1,9,"(1, 1, 2)","(0, 0, 0)",0.18498200692971645,53,1,"['(1, 0, 0)x(1, 0, 0): RuntimeError: did not converge']",51.88528227806091
+ABS_UNEMP_RATE_M,2,1,"(2, 1, 2)","(0, 0, 0)",0.19104188517905177,54,0,[],59.89632868766785
+ABS_UNEMP_RATE_M,3,2,"(2, 1, 2)","(1, 0, 0)",0.15990129300488545,53,1,"['(2, 0, 2)x(1, 0, 0): RuntimeError: did not converge']",70.99747681617737
+ABS_UNEMP_RATE_M,4,3,"(2, 1, 0)","(1, 0, 0)",0.13742196555108022,53,1,"['(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",110.0749454498291
+EIA_ETHANOL_PROD_W,1,9,"(1, 1, 2)","(0, 0, 0)",16.447743743850484,14,4,"['(1, 0, 2)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 0)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",26.878612756729126
+EIA_ETHANOL_PROD_W,2,2,"(2, 1, 1)","(0, 0, 0)",19.71725092568504,16,2,"['(1, 0, 2)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge']",24.892802476882935
+EIA_ETHANOL_PROD_W,3,6,"(2, 1, 2)","(0, 0, 0)",23.896901231307176,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",32.80450105667114
+EIA_ETHANOL_PROD_W,4,1,"(1, 0, 0)","(0, 0, 0)",45.603126509773425,15,3,"['(1, 0, 2)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",40.65955829620361
+WB_GOLD_M,1,4,"(1, 0, 1)","(0, 1, 1)",44.83467406414718,54,0,[],48.271596908569336
+WB_GOLD_M,2,9,"(2, 1, 1)","(0, 0, 0)",13.042003547993506,54,0,[],58.3769474029541
+WB_GOLD_M,3,3,"(1, 1, 2)","(0, 0, 0)",9.403998961022776,54,0,[],76.04244017601013
+WB_GOLD_M,4,3,"(2, 1, 2)","(0, 0, 0)",9.18009388463252,54,0,[],100.14484405517578
+EIA_NATGAS_STORAGE_W,1,2,"(1, 0, 1)","(0, 0, 0)",39.775491828436685,14,4,"['(1, 0, 2)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 0)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",27.638941526412964
+EIA_NATGAS_STORAGE_W,2,5,"(1, 0, 1)","(0, 0, 0)",37.88860259428424,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",21.759231567382812
+EIA_NATGAS_STORAGE_W,3,3,"(1, 1, 1)","(0, 0, 0)",44.85516801714928,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",28.15291452407837
+EIA_NATGAS_STORAGE_W,4,5,"(2, 0, 0)","(0, 0, 0)",37.22770280173096,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",22.042535543441772
+EIA_REFINERY_UTIL_W,1,10,"(0, 0, 2)","(0, 0, 0)",1.5359328182354333,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",31.955469369888306
+EIA_REFINERY_UTIL_W,2,10,"(1, 0, 2)","(0, 0, 0)",2.177982583761784,17,1,"['(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",41.78094148635864
+EIA_REFINERY_UTIL_W,3,10,"(1, 1, 1)","(0, 0, 0)",1.7754770994750266,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",52.99413752555847
+EIA_REFINERY_UTIL_W,4,2,"(1, 1, 1)","(0, 0, 0)",1.4822490210153882,16,2,"['(2, 0, 1)x(0, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(0, 0, 0): RuntimeError: did not converge']",37.02339506149292
+ZEN_USBIRTHS_DAY,1,10,"(2, 1, 1)","(0, 1, 1)",298.2433047294117,52,2,"['(1, 0, 1)x(1, 0, 0): RuntimeError: did not converge', '(2, 0, 2)x(1, 0, 0): RuntimeError: did not converge']",149.69392848014832
+ZEN_USBIRTHS_DAY,2,9,"(2, 1, 2)","(0, 1, 1)",295.69719075257314,54,0,[],162.0315387248993
+ZEN_USBIRTHS_DAY,3,7,"(2, 1, 2)","(0, 1, 1)",305.3115258369929,53,1,"['(2, 0, 2)x(1, 0, 0): RuntimeError: did not converge']",174.5147933959961
+ZEN_USBIRTHS_DAY,4,10,"(2, 1, 2)","(0, 1, 1)",316.1905724903801,53,1,"['(2, 0, 0)x(1, 0, 0): RuntimeError: did not converge']",199.81711339950562
+EIA_GASOLINE_STOCKS_W,1,10,"(2, 1, 2)","(0, 0, 0)",2406.4142708071845,18,0,[],26.162827730178833
+EIA_GASOLINE_STOCKS_W,2,10,"(2, 0, 1)","(0, 0, 0)",1994.0216055361195,18,0,[],30.672011852264404
+EIA_GASOLINE_STOCKS_W,3,10,"(2, 0, 2)","(0, 0, 0)",2230.7605841867135,18,0,[],20.721579551696777
+EIA_GASOLINE_STOCKS_W,4,10,"(1, 0, 2)","(0, 0, 0)",2215.670986603007,18,0,[],22.630626916885376
+ABS_RETAIL_TURNOVER_M,1,9,"(1, 1, 1)","(0, 0, 0)",67.65369011304871,53,1,"['(2, 0, 2)x(0, 1, 1): RuntimeError: did not converge']",46.89692950248718
+ABS_RETAIL_TURNOVER_M,2,3,"(2, 0, 2)","(0, 1, 1)",219.5385462694696,53,1,"['(0, 0, 2)x(1, 0, 0): RuntimeError: did not converge']",53.001638889312744
+ABS_RETAIL_TURNOVER_M,3,9,"(2, 0, 1)","(0, 0, 0)",101.30638845921595,54,0,[],46.41053318977356
+ABS_RETAIL_TURNOVER_M,4,2,"(0, 1, 0)","(0, 1, 1)",165.95443038613047,54,0,[],54.46435761451721

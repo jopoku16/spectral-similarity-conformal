@@ -1,0 +1,16 @@
+Reproduction guard, Simulation 2, A's seed 20260614, 250 repetitions, step 0.02, tolerance 1e-6 (rules F4)
+rules sha256 [rule-file hash not shipped]
+cells compared: 7500 of 7500 new cells; methods not in the saved files: []
+              cells      max_dcov  max_rel_dwid
+method                                         
+aci             750  1.110223e-16  2.412046e-16
+agaci           750  1.110223e-16  2.457561e-16
+oracle_aci      750  1.110223e-16  2.460526e-16
+pid             750  1.110223e-16  2.460122e-16
+recency         750  1.110223e-16  2.463658e-16
+recency_rc      750  1.110223e-16  2.411413e-16
+scaled_aci      750  1.110223e-16  2.409585e-16
+spectral_aci    750  1.110223e-16  2.464913e-16
+spectral_rc     750  1.110223e-16  2.383202e-16
+split           750  1.110223e-16  2.297615e-16
+GUARD PASSED

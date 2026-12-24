@@ -1,0 +1,1127 @@
+forecaster,reading,step,comparison,subset,series,d_cov,d_nis
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.08653846153846151,-2.5138739128599106
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,-0.007627118644067787,0.4580260718757918
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.014317180616740116,0.030375178981879802
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.014534883720930258,0.4594709909691368
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.008290155440414504,0.05654848079812802
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,0.005681818181818177,0.3575449510575621
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,0.0013297872340425343,0.06618348058584367
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,ONS_D7BT,-2.7755575615628914e-17,-0.3031560548604413
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,WB_COPPER_M,-0.012500000000000011,0.3203007551778696
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,WB_GOLD_M,-0.02812500000000004,-0.5072823018743255
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.2903002233375913
+regression,smaller-step tie-break,selected,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.14399046825723616
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.043269230769230754,-0.4524823150205015
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,-0.008474576271186418,0.6992602329114026
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.010572687224669614,0.10790826731895753
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.005813953488372131,0.4628006663390085
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.003886010362694259,0.016255310784355048
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,-0.16283332202887202
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.004255319148936204,1.518805891841623
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ONS_D7BT,0.0,-0.19232146466845768
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,WB_COPPER_M,-0.018750000000000017,-0.16963353566826989
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,WB_GOLD_M,0.012500000000000011,-0.15668243342154975
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.08392467375506563
+regression,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,0.7691235230357547
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.043269230769230754,-2.061391597839409
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,0.0008474576271186307,-0.2412341610356108
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.0037444933920705026,-0.07753308833707773
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.008720930232558127,-0.0033296753698717207
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.04029317001377297
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,0.014204545454545442,0.5203782730864341
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,0.005585106382978738,-1.4526224112557793
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,ONS_D7BT,-2.7755575615628914e-17,-0.1108345901919836
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,WB_COPPER_M,0.0062500000000000056,0.4899342908461395
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,WB_GOLD_M,-0.04062500000000005,-0.3505998684527758
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,1.374224897092657
+regression,smaller-step tie-break,selected,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0015000000000000013,-0.6251330547785185
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,ABS_RETAIL_TURNOVER_M,-0.08173076923076925,-0.017199757162043916
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,ABS_UNEMP_RATE_M,-0.012711864406779627,1.3685356850995178
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_CRUDE_STOCKS_W,-0.0033039647577093045,0.3297285405453485
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_ETHANOL_PROD_W,-0.01686046511627909,0.1746274498406939
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_GASOLINE_STOCKS_W,0.0038860103626942866,-0.16508003285572026
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_NATGAS_STORAGE_W,-0.015340909090909072,-1.810245471361796
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_REFINERY_UTIL_W,0.010106382978723377,0.0569723189144109
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,ONS_D7BT,0.021276595744680826,-0.06719791180062984
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,WB_COPPER_M,-0.006250000000000033,1.0538653475491837
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,WB_GOLD_M,-0.015625000000000028,1.042683053574712
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,ZEN_SAUGEEN_DAY,-0.003500000000000003,2.807168110388381
+regression,smaller-step tie-break,selected,phase-ACI (rc),all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,-0.10365819054756553
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.07307692307692304,-3.6623073901386802
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,ABS_UNEMP_RATE_M,-0.000847457627118603,0.0621016778632999
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.015638766519823766,0.4573460779187888
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01686046511627909,-0.005487765297284453
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0038860103626942866,0.4053848180636974
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,-0.04517397770361509
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_REFINERY_UTIL_W,-0.0018617021276595702,-0.40360851624660943
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,ONS_D7BT,-0.013829787234042573,-0.24215919662643604
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,WB_COPPER_M,-0.009374999999999994,-1.672814399586167
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,WB_GOLD_M,-0.04062500000000002,-1.1850164471059914
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,ZEN_SAUGEEN_DAY,0.0040000000000000036,4.026174572244714
+regression,smaller-step tie-break,selected,scaled-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0010000000000000009,0.23561742238238415
+regression,smaller-step tie-break,selected,PID-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0692307692307692,-3.4497293649748064
+regression,smaller-step tie-break,selected,PID-ACI,all origins,ABS_UNEMP_RATE_M,-0.012711864406779655,-0.20979150570643057
+regression,smaller-step tie-break,selected,PID-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.006607929515418526,0.1280081047082373
+regression,smaller-step tie-break,selected,PID-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01744186046511631,0.7901571790194633
+regression,smaller-step tie-break,selected,PID-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.00518134715025903,0.26911389689331844
+regression,smaller-step tie-break,selected,PID-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.02215909090909088,-0.11687837451896943
+regression,smaller-step tie-break,selected,PID-ACI,all origins,EIA_REFINERY_UTIL_W,-0.004521276595744694,1.234333380949144
+regression,smaller-step tie-break,selected,PID-ACI,all origins,ONS_D7BT,-0.002127659574468116,-1.152863001736986
+regression,smaller-step tie-break,selected,PID-ACI,all origins,WB_COPPER_M,-0.0031250000000000167,-0.12972132138275372
+regression,smaller-step tie-break,selected,PID-ACI,all origins,WB_GOLD_M,-0.03125,-0.7617160094497737
+regression,smaller-step tie-break,selected,PID-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,7.009269595056271
+regression,smaller-step tie-break,selected,PID-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0015000000000000013,0.38491468672595497
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.05480769230769231,-1.7276309580683782
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.011864406779660996,0.27102474960561085
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.005506607929515461,0.0748281261871564
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.0029069767441860517,-1.3048119641341847
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.16720367124822544
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.011363636363636354,0.13398549051361908
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0007978723404255261,-0.3191651659136594
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ONS_D7BT,-0.012765957446808529,-0.38988603253829845
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.021875000000000006,-0.7464307759778561
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.021875000000000006,-0.2464793945227537
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.009500000000000008,-1.4758059702921464
+regression,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0025000000000000022,-0.003118392519672053
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538436,-2.149113429317473
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,2.7755575615628914e-17,0.645109246961235
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.007709251101321618,-0.09066072391066138
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-2.7755575615628914e-17,-0.1365661502632125
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.002590673575129515,-0.10588473459565506
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.005681818181818177,-0.6784673691202165
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0026595744680850963,0.10090052580167774
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ONS_D7BT,0.0031914893617020768,-0.5755748219416501
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.006249999999999978,-0.33072268764130386
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.024999999999999967,-0.368213711740504
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.005500000000000005,-1.532886779100159
+regression,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.006500000000000006,0.054610868439296745
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.01634615384615387,0.421482471249095
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_UNEMP_RATE_M,-0.011864406779661024,-0.3740844973556241
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.0022026431718061568,0.16548885009781777
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.002906976744186024,-1.1682458138709721
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.00181347150259073,0.2730884058438805
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.01704545454545453,0.8124528596338356
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0018617021276595702,-0.42006569171533714
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ONS_D7BT,-0.015957446808510606,0.18568878940335165
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,WB_COPPER_M,-0.028124999999999983,-0.41570808833655226
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,WB_GOLD_M,-0.04687499999999997,0.1217343172177503
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0040000000000000036,0.057080808808012584
+regression,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.009000000000000008,-0.0577292609589688
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.04807692307692307,4.152498881621406
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.009322033898305132,0.9803088449733486
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.0077092511013215625,0.08244105985091532
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.002906976744186024,-0.15785028835128467
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.0064766839378238295,-0.34568817020083165
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.01590909090909093,-2.0763170528224926
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.007446808510638309,-0.29826352683900814
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ONS_D7BT,0.04042553191489359,-1.0886918100963465
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,WB_COPPER_M,0.003124999999999989,0.5405907606038662
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,WB_GOLD_M,0.04999999999999999,0.1325993615273371
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0020000000000000018,2.541833827600402
+regression,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,-0.1116543920766353
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538436,-2.849917867168492
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,ABS_UNEMP_RATE_M,0.008474576271186474,-0.011076938820010929
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_CRUDE_STOCKS_W,0.013215859030836996,-0.09756463403376725
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01104651162790704,-1.0017446308191453
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.005181347150259058,-0.20475398942797396
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.005113636363636376,-0.25985542152323404
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_REFINERY_UTIL_W,0.007712765957446771,-0.7360471945887102
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,ONS_D7BT,0.023404255319148914,-0.8293379449417553
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,WB_COPPER_M,0.003124999999999989,-0.8687516179890293
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,WB_GOLD_M,0.0,-0.7336669167654271
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0025000000000000022,3.2894209400355896
+regression,smaller-step tie-break,selected,AgACI5-ACI,all origins,ZEN_USBIRTHS_DAY,0.0025000000000000022,-0.17960574741417945
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0798076923076923,-5.643517367335143
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,ABS_UNEMP_RATE_M,-0.004237288135593181,-0.5339510194967947
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_CRUDE_STOCKS_W,0.011894273127753263,-0.03269197116236411
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_ETHANOL_PROD_W,-0.023255813953488413,-1.9438895325169745
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.010103626943005262,-0.3564632180650791
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.017613636363636387,-0.6801445667355883
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_REFINERY_UTIL_W,0.0023936170212765784,-0.7436420274030915
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,ONS_D7BT,0.005319148936170165,-0.7060080166133995
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,WB_COPPER_M,0.0,-1.1341945254556436
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,WB_GOLD_M,-0.024999999999999994,-1.1466537271880486
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,ZEN_SAUGEEN_DAY,0.006500000000000006,-2.336201076811432
+regression,smaller-step tie-break,selected,AgACI10-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.021740973898609628
+regression,smaller-step tie-break,selected,split-ACI,all origins,ABS_RETAIL_TURNOVER_M,0.28846153846153855,8.830714032708165
+regression,smaller-step tie-break,selected,split-ACI,all origins,ABS_UNEMP_RATE_M,0.04237288135593226,0.5910458645008174
+regression,smaller-step tie-break,selected,split-ACI,all origins,EIA_CRUDE_STOCKS_W,0.11563876651982374,2.0888692713076185
+regression,smaller-step tie-break,selected,split-ACI,all origins,EIA_ETHANOL_PROD_W,0.018023255813953476,-0.6697343075796658
+regression,smaller-step tie-break,selected,split-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.015025906735751243,-0.15559889486224132
+regression,smaller-step tie-break,selected,split-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0318181818181818,0.478716530378557
+regression,smaller-step tie-break,selected,split-ACI,all origins,EIA_REFINERY_UTIL_W,0.027659574468085063,-0.526251000707112
+regression,smaller-step tie-break,selected,split-ACI,all origins,ONS_D7BT,0.15638297872340423,2.0548082038370508
+regression,smaller-step tie-break,selected,split-ACI,all origins,WB_COPPER_M,0.128125,7.9710971017161265
+regression,smaller-step tie-break,selected,split-ACI,all origins,WB_GOLD_M,0.15312499999999998,2.222930818237224
+regression,smaller-step tie-break,selected,split-ACI,all origins,ZEN_SAUGEEN_DAY,0.010000000000000009,15.651126368717978
+regression,smaller-step tie-break,selected,split-ACI,all origins,ZEN_USBIRTHS_DAY,0.050000000000000044,0.13425107928240676
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.0903846153846154,-5.479182398462332
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,-0.005649717514124279,0.41298421041542327
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.014317180616740116,0.030375178981879802
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.014534883720930258,0.4594709909691368
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,-0.008290155440414504,0.05654848079812802
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,0.2186628721170103
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,0.0013297872340425343,0.06618348058584367
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ONS_D7BT,-0.004255319148936232,-1.2266014707307642
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_COPPER_M,0.012500000000000067,0.409085646216961
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_GOLD_M,-0.02083333333333337,-0.5599312966391938
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.2903002233375913
+regression,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.14399046825723616
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538436,-0.6691384930807942
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,-0.008474576271186418,0.6992602329114026
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.0038179148311306976,0.07968933411168096
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.0038759689922481058,0.08908904059129223
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,-0.003886010362694259,0.016255310784355048
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,-0.02651515151515149,-0.2031723919390481
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,-0.006737588652482307,0.7181344999854646
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ONS_D7BT,0.0,-0.5547398827431902
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_COPPER_M,-0.01666666666666668,-0.948623250390432
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_GOLD_M,0.012500000000000011,0.13747924385059385
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.08392467375506563
+regression,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,0.0,0.07396514154194438
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.023076923076923106,-3.5218877638807964
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_UNEMP_RATE_M,0.005649717514124279,-0.4026856711920521
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.004992657856094003,0.018794970334372312
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.0077519379844961005,0.5773263029782614
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.04029317001377297
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_NATGAS_STORAGE_W,0.028409090909090884,0.5210826383636502
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_REFINERY_UTIL_W,0.0031914893617021414,-0.5739470233236723
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ONS_D7BT,-0.004255319148936232,-0.2482417302831763
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,WB_COPPER_M,0.050000000000000044,0.42292539349109326
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,WB_GOLD_M,-0.031250000000000056,-0.8649901747076862
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,1.374224897092657
+regression,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_USBIRTHS_DAY,-0.0013333333333333346,0.007744236420419289
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.08653846153846151,-2.5138739128599106
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,-0.007627118644067787,0.4580260718757918
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.014317180616740116,0.030375178981879802
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.014534883720930258,0.4594709909691368
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.008290155440414504,0.05654848079812802
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,0.005681818181818177,0.3575449510575621
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,0.0013297872340425343,0.06618348058584367
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,ONS_D7BT,-2.7755575615628914e-17,-0.3031560548604413
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,WB_COPPER_M,-0.012500000000000011,0.3203007551778696
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,WB_GOLD_M,-0.02812500000000004,-0.5072823018743255
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.2903002233375913
+regression,larger-step tie-break,selected,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.14399046825723616
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.043269230769230754,-0.4524823150205015
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,-0.008474576271186418,0.6992602329114026
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.010572687224669614,0.10790826731895753
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.005813953488372131,0.4628006663390085
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.003886010362694259,0.016255310784355048
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,-0.16283332202887202
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.004255319148936204,1.518805891841623
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,ONS_D7BT,0.0,-0.19232146466845768
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,WB_COPPER_M,-0.018750000000000017,-0.16963353566826989
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,WB_GOLD_M,0.012500000000000011,-0.15668243342154975
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.08392467375506563
+regression,larger-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,0.7691235230357547
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.043269230769230754,-2.061391597839409
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,0.0008474576271186307,-0.2412341610356108
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.0037444933920705026,-0.07753308833707773
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.008720930232558127,-0.0033296753698717207
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.04029317001377297
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,0.014204545454545442,0.5203782730864341
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,0.005585106382978738,-1.4526224112557793
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,ONS_D7BT,-2.7755575615628914e-17,-0.1108345901919836
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,WB_COPPER_M,0.0062500000000000056,0.4899342908461395
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,WB_GOLD_M,-0.04062500000000005,-0.3505998684527758
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,1.374224897092657
+regression,larger-step tie-break,selected,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0015000000000000013,-0.6251330547785185
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,ABS_RETAIL_TURNOVER_M,-0.08173076923076925,-0.017199757162043916
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,ABS_UNEMP_RATE_M,-0.012711864406779627,1.3685356850995178
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_CRUDE_STOCKS_W,-0.0033039647577093045,0.3297285405453485
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_ETHANOL_PROD_W,-0.01686046511627909,0.1746274498406939
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_GASOLINE_STOCKS_W,0.0038860103626942866,-0.16508003285572026
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_NATGAS_STORAGE_W,-0.015340909090909072,-1.810245471361796
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_REFINERY_UTIL_W,0.010106382978723377,0.0569723189144109
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,ONS_D7BT,0.021276595744680826,-0.06719791180062984
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,WB_COPPER_M,-0.006250000000000033,1.0538653475491837
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,WB_GOLD_M,-0.015625000000000028,1.042683053574712
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,ZEN_SAUGEEN_DAY,-0.003500000000000003,2.807168110388381
+regression,larger-step tie-break,selected,phase-ACI (rc),all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,-0.10365819054756553
+regression,larger-step tie-break,selected,scaled-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.07307692307692304,-3.6623073901386802
+regression,larger-step tie-break,selected,scaled-ACI,all origins,ABS_UNEMP_RATE_M,-0.000847457627118603,0.0621016778632999
+regression,larger-step tie-break,selected,scaled-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.015638766519823766,0.4573460779187888
+regression,larger-step tie-break,selected,scaled-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01686046511627909,-0.005487765297284453
+regression,larger-step tie-break,selected,scaled-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0038860103626942866,0.4053848180636974
+regression,larger-step tie-break,selected,scaled-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,-0.04517397770361509
+regression,larger-step tie-break,selected,scaled-ACI,all origins,EIA_REFINERY_UTIL_W,-0.0018617021276595702,-0.40360851624660943
+regression,larger-step tie-break,selected,scaled-ACI,all origins,ONS_D7BT,-0.013829787234042573,-0.24215919662643604
+regression,larger-step tie-break,selected,scaled-ACI,all origins,WB_COPPER_M,-0.009374999999999994,-1.672814399586167
+regression,larger-step tie-break,selected,scaled-ACI,all origins,WB_GOLD_M,-0.04062500000000002,-1.1850164471059914
+regression,larger-step tie-break,selected,scaled-ACI,all origins,ZEN_SAUGEEN_DAY,0.0040000000000000036,4.026174572244714
+regression,larger-step tie-break,selected,scaled-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0010000000000000009,0.23561742238238415
+regression,larger-step tie-break,selected,PID-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0692307692307692,-3.4497293649748064
+regression,larger-step tie-break,selected,PID-ACI,all origins,ABS_UNEMP_RATE_M,-0.012711864406779655,-0.20979150570643057
+regression,larger-step tie-break,selected,PID-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.006607929515418526,0.1280081047082373
+regression,larger-step tie-break,selected,PID-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01744186046511631,0.7901571790194633
+regression,larger-step tie-break,selected,PID-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.00518134715025903,0.26911389689331844
+regression,larger-step tie-break,selected,PID-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.02215909090909088,-0.11687837451896943
+regression,larger-step tie-break,selected,PID-ACI,all origins,EIA_REFINERY_UTIL_W,-0.004521276595744694,1.234333380949144
+regression,larger-step tie-break,selected,PID-ACI,all origins,ONS_D7BT,-0.002127659574468116,-1.152863001736986
+regression,larger-step tie-break,selected,PID-ACI,all origins,WB_COPPER_M,-0.0031250000000000167,-0.12972132138275372
+regression,larger-step tie-break,selected,PID-ACI,all origins,WB_GOLD_M,-0.03125,-0.7617160094497737
+regression,larger-step tie-break,selected,PID-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,7.009269595056271
+regression,larger-step tie-break,selected,PID-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0015000000000000013,0.38491468672595497
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.05480769230769231,-1.70363014894143
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.011864406779660996,0.27102474960561085
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.005506607929515461,0.0748281261871564
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.0029069767441860517,-1.3048119641341847
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.16720367124822544
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.011363636363636354,0.13398549051361908
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0007978723404255261,-0.3191651659136594
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ONS_D7BT,-0.012765957446808529,-0.38988603253829845
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.021875000000000006,-0.7464307759778561
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.021875000000000006,-0.2464793945227537
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.009500000000000008,-1.4758059702921464
+regression,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0025000000000000022,-0.003118392519672053
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538436,-2.149113429317473
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,2.7755575615628914e-17,0.645109246961235
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.007709251101321618,-0.09066072391066138
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-2.7755575615628914e-17,-0.1365661502632125
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.002590673575129515,-0.10588473459565506
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.005681818181818177,-0.6784673691202165
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0026595744680850963,0.10090052580167774
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ONS_D7BT,0.0031914893617020768,-0.5755748219416501
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.006249999999999978,-0.33072268764130386
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.024999999999999967,-0.368213711740504
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.005500000000000005,-1.532886779100159
+regression,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.006500000000000006,0.054610868439296745
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.01634615384615387,0.4454832803760431
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_UNEMP_RATE_M,-0.011864406779661024,-0.3740844973556241
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.0022026431718061568,0.16548885009781777
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.002906976744186024,-1.1682458138709721
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.00181347150259073,0.2730884058438805
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.01704545454545453,0.8124528596338356
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0018617021276595702,-0.42006569171533714
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ONS_D7BT,-0.015957446808510606,0.18568878940335165
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,WB_COPPER_M,-0.028124999999999983,-0.41570808833655226
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,WB_GOLD_M,-0.04687499999999997,0.1217343172177503
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0040000000000000036,0.057080808808012584
+regression,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.009000000000000008,-0.0577292609589688
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.04807692307692307,4.152498881621406
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.005084745762711895,0.7073758978250011
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.0077092511013215625,0.08244105985091532
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.002906976744186024,-0.15785028835128467
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.0064766839378238295,-0.34568817020083165
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.01590909090909093,-2.0763170528224926
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.007446808510638309,-0.29826352683900814
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ONS_D7BT,0.04042553191489359,-1.0886918100963465
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,WB_COPPER_M,-0.003124999999999989,0.03435123667591822
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,WB_GOLD_M,0.04999999999999999,0.1325993615273371
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0020000000000000018,2.541833827600402
+regression,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,-0.1116543920766353
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538436,-2.849917867168492
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,ABS_UNEMP_RATE_M,0.008474576271186474,-0.011076938820010929
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_CRUDE_STOCKS_W,0.013215859030836996,-0.09756463403376725
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01104651162790704,-1.0017446308191453
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.005181347150259058,-0.20475398942797396
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.005113636363636376,-0.25985542152323404
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_REFINERY_UTIL_W,0.007712765957446771,-0.7360471945887102
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,ONS_D7BT,0.023404255319148914,-0.8293379449417553
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,WB_COPPER_M,0.003124999999999989,-0.8687516179890293
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,WB_GOLD_M,0.0,-0.7336669167654271
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0025000000000000022,3.2894209400355896
+regression,larger-step tie-break,selected,AgACI5-ACI,all origins,ZEN_USBIRTHS_DAY,0.0025000000000000022,-0.17960574741417945
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0798076923076923,-5.643517367335143
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,ABS_UNEMP_RATE_M,-0.004237288135593181,-0.5339510194967947
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_CRUDE_STOCKS_W,0.011894273127753263,-0.03269197116236411
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_ETHANOL_PROD_W,-0.023255813953488413,-1.9438895325169745
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.010103626943005262,-0.3564632180650791
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.017613636363636387,-0.6801445667355883
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_REFINERY_UTIL_W,0.0023936170212765784,-0.7436420274030915
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,ONS_D7BT,0.005319148936170165,-0.7060080166133995
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,WB_COPPER_M,0.0,-1.1341945254556436
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,WB_GOLD_M,-0.024999999999999994,-1.1466537271880486
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,ZEN_SAUGEEN_DAY,0.006500000000000006,-2.336201076811432
+regression,larger-step tie-break,selected,AgACI10-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.021740973898609628
+regression,larger-step tie-break,selected,split-ACI,all origins,ABS_RETAIL_TURNOVER_M,0.28846153846153855,8.830714032708165
+regression,larger-step tie-break,selected,split-ACI,all origins,ABS_UNEMP_RATE_M,0.04237288135593226,0.5910458645008174
+regression,larger-step tie-break,selected,split-ACI,all origins,EIA_CRUDE_STOCKS_W,0.11563876651982374,2.0888692713076185
+regression,larger-step tie-break,selected,split-ACI,all origins,EIA_ETHANOL_PROD_W,0.018023255813953476,-0.6697343075796658
+regression,larger-step tie-break,selected,split-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.015025906735751243,-0.15559889486224132
+regression,larger-step tie-break,selected,split-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0318181818181818,0.478716530378557
+regression,larger-step tie-break,selected,split-ACI,all origins,EIA_REFINERY_UTIL_W,0.027659574468085063,-0.526251000707112
+regression,larger-step tie-break,selected,split-ACI,all origins,ONS_D7BT,0.15638297872340423,2.0548082038370508
+regression,larger-step tie-break,selected,split-ACI,all origins,WB_COPPER_M,0.128125,7.9710971017161265
+regression,larger-step tie-break,selected,split-ACI,all origins,WB_GOLD_M,0.15312499999999998,2.222930818237224
+regression,larger-step tie-break,selected,split-ACI,all origins,ZEN_SAUGEEN_DAY,0.010000000000000009,15.651126368717978
+regression,larger-step tie-break,selected,split-ACI,all origins,ZEN_USBIRTHS_DAY,0.050000000000000044,0.13425107928240676
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.0903846153846154,-5.479182398462332
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,-0.005649717514124279,0.41298421041542327
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.014317180616740116,0.030375178981879802
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.014534883720930258,0.4594709909691368
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,-0.008290155440414504,0.05654848079812802
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,0.2186628721170103
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,0.0013297872340425343,0.06618348058584367
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ONS_D7BT,-0.004255319148936232,-1.2266014707307642
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_COPPER_M,0.012500000000000067,0.409085646216961
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_GOLD_M,-0.02083333333333337,-0.5599312966391938
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.2903002233375913
+regression,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.14399046825723616
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538436,-0.6691384930807942
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,-0.008474576271186418,0.6992602329114026
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.0038179148311306976,0.07968933411168096
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.0038759689922481058,0.08908904059129223
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,-0.003886010362694259,0.016255310784355048
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,-0.02651515151515149,-0.2031723919390481
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,-0.006737588652482307,0.7181344999854646
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ONS_D7BT,0.0,-0.5547398827431902
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_COPPER_M,-0.01666666666666668,-0.948623250390432
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_GOLD_M,0.012500000000000011,0.13747924385059385
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.08392467375506563
+regression,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,0.0,0.07396514154194438
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.023076923076923106,-3.5218877638807964
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_UNEMP_RATE_M,0.005649717514124279,-0.4026856711920521
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.004992657856094003,0.018794970334372312
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.0077519379844961005,0.5773263029782614
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.04029317001377297
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_NATGAS_STORAGE_W,0.028409090909090884,0.5210826383636502
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_REFINERY_UTIL_W,0.0031914893617021414,-0.5739470233236723
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ONS_D7BT,-0.004255319148936232,-0.2482417302831763
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,WB_COPPER_M,0.050000000000000044,0.42292539349109326
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,WB_GOLD_M,-0.031250000000000056,-0.8649901747076862
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,1.374224897092657
+regression,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_USBIRTHS_DAY,-0.0013333333333333346,0.007744236420419289
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.14038461538461536,-2.3500479088555712
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,-0.017796610169491522,0.14886056751524235
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.023788546255506637,-0.15101745179086778
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.013953488372093065,0.42178942888940374
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.01217616580310879,0.047493996037562214
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.014204545454545414,0.3504646251365311
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.003989361702127658,-0.04996543687232946
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,ONS_D7BT,-0.03829787234042553,0.07072885159811881
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,WB_COPPER_M,-0.009374999999999967,-0.4745294956682462
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,WB_GOLD_M,-0.05937500000000001,-0.460177797309556
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0015000000000000013,-0.2718002884488424
+regression,common step 0.005,0.005,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,-0.006500000000000006,0.04914672142754117
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.05769230769230768,-0.28209811050344324
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.0,0.10980981144237068
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.018281938325991204,-0.14664621117234078
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008139534883720989,0.5847579317796949
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-2.7755575615628914e-17,0.0444339249269774
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,-0.16800819003837875
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,0.004787234042553212,2.0928988323424083
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,ONS_D7BT,0.002127659574468088,-0.08931063500190306
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,WB_COPPER_M,-0.03125000000000003,-1.2477378322033215
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,WB_GOLD_M,0.0062500000000000056,-0.46423340470884256
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0025000000000000022,-0.4633553098141867
+regression,common step 0.005,0.005,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0030000000000000027,1.1267914737339235
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.08269230769230768,-2.067949798352128
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,-0.017796610169491522,0.03905075607287167
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.0055066079295154335,-0.004371240618527006
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.005813953488372076,-0.1629685028902912
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.012176165803108763,0.0030600711105848166
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.0028409090909090606,0.5184728151749098
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,-0.00877659574468087,-2.1428642692147375
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,ONS_D7BT,-0.04042553191489362,0.16003948660002187
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,WB_COPPER_M,0.02187500000000006,0.7732083365350753
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,WB_GOLD_M,-0.06562500000000002,0.004055607399286565
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,0.1915550213653443
+regression,common step 0.005,0.005,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.003500000000000003,-1.0776447523063823
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.09807692307692306,-2.489181165701563
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.016101694915254205,0.18111486213784267
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.01828193832599126,-0.13865903075304953
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.014534883720930286,0.14619984325530777
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.013471502590673617,0.029365220924107316
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.00852272727272721,0.17842406326076388
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.003989361702127658,-0.013789864024190246
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,ONS_D7BT,-0.047872340425531956,-0.2206025265879885
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.03749999999999998,-1.484534165682778
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.05624999999999997,-0.8604380474156788
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0025000000000000022,-0.34588348959725046
+regression,common step 0.005,0.005,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.006500000000000006,0.025686635382759615
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.024038461538461536,-0.4443788092593026
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.004237288135593237,0.026295314368125933
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.013215859030836996,-0.25714796758991376
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.005813953488372103,0.14626029503509996
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.002590673575129515,0.03326246593606941
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,-0.09296561500432521
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0026595744680850963,0.20772139418484303
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ONS_D7BT,0.010638297872340441,0.40409383646895614
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,WB_COPPER_M,-0.003124999999999989,-1.334147225402561
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.01874999999999999,-0.1668122278693429
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0030000000000000027,-0.5540256398012371
+regression,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0040000000000000036,0.09496323021824837
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.02211538461538462,0.30790706640183774
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,-0.012711864406779683,0.18248527737627884
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.013876651982378918,0.014519135248029169
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.011627906976744207,-0.037353122504006464
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.003108808290155446,0.16168605736002406
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.004545454545454547,0.034129056178899386
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.007978723404255317,0.1437782839806776
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,ONS_D7BT,-0.022340425531914954,-0.0030166258150388092
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,WB_COPPER_M,-0.0031250000000000167,0.3446737441996197
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,WB_GOLD_M,-0.021875000000000006,-0.2911431436280978
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,0.5834545966331817
+regression,common step 0.02,0.02,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.17160753204840296
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.014423076923076927,1.0670081255406314
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.008474576271186474,0.13229753449938797
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.014977973568281983,0.1602483137050017
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.011627906976744207,0.26719299244328787
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.002590673575129543,0.04535810397858864
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.0028409090909090884,-0.14607960800881248
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.007180851063829791,1.6378451239822809
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,ONS_D7BT,0.002127659574468088,0.050544807059299535
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,WB_COPPER_M,-0.009374999999999994,0.5451757510446389
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,WB_GOLD_M,-0.0031250000000000167,0.09135184882956282
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0005000000000000004,0.057341978780284464
+regression,common step 0.02,0.02,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,0.8180048500136912
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.007692307692307693,-0.7591010591387937
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,-0.021186440677966156,0.05018774287689087
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,0.0011013215859030645,-0.14572917845697253
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,0.0,-0.30454611494729433
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.000518134715025903,0.11632795338143542
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.0017045454545454586,0.18020866418771186
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,-0.0007978723404255261,-1.4940668400016033
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,ONS_D7BT,-0.024468085106383042,-0.053561432874338344
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,WB_COPPER_M,0.006249999999999978,-0.20050200684501918
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,WB_GOLD_M,-0.01874999999999999,-0.3824949924576606
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,0.5261126178528972
+regression,common step 0.02,0.02,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0015000000000000013,-0.6463973179652882
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.0019230769230769718,0.9391659400366983
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.004237288135593209,0.3207825848934296
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.010572687224669669,-0.0018224126263308715
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.005813953488372103,0.1928755668859503
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.13756435346609552
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.0011363636363636298,0.17345413095118278
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.007446808510638281,0.03652386319636647
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,ONS_D7BT,-0.012765957446808557,0.04445275764954748
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.012500000000000011,-0.09051369737007464
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.021875000000000006,-0.47785464979781955
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,0.14597163447599648
+regression,common step 0.02,0.02,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.17346399222264663
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.0,0.1615449605260395
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.008474576271186446,0.04467527345036881
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.008810572687224655,-0.07703457191735996
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.0,0.08497604610979526
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-2.7755575615628914e-17,0.09765629220313632
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.0,-0.0510592643386123
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.006117021276595747,0.1885374528670265
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ONS_D7BT,-0.005319148936170276,-0.5117540110246346
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.009374999999999994,0.1236721483532861
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.003124999999999989,-0.4466063862447536
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0,-0.4051244459644501
+regression,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,0.04562169310975239
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.002884615384615319,0.3413017619299934
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,-0.0050847457627118675,-0.101286223123072
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.01828193832599126,-0.05887921278771935
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008720930232558155,0.1168707282584105
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0031088082901555014,0.18818277984650367
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,-2.7755575615628914e-17,0.4850237619622195
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.007446808510638281,0.24635703281816657
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,ONS_D7BT,-0.0063829787234042645,-0.0840663372629551
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,WB_COPPER_M,0.0,0.27634051464842146
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,WB_GOLD_M,-0.025000000000000022,0.35882805146259833
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,1.6221746262525913
+regression,common step 0.05,0.05,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0040000000000000036,0.12731975314903066
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.012499999999999956,1.6733317813611017
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.004237288135593209,0.36881135674755305
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.022687224669603517,0.25485129157106523
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.0029069767441860517,0.6213286495703347
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0,0.07807285342706027
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0,0.19360776478146802
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.005851063829787229,1.3129112975040187
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,ONS_D7BT,-0.00851063829787238,0.36143001555500476
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,WB_COPPER_M,-0.009375000000000022,1.0271470498040882
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,WB_GOLD_M,-0.0062500000000000056,0.22608063129867562
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,-0.00636119858066575
+regression,common step 0.05,0.05,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0010000000000000009,0.8700759728523981
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,0.009615384615384637,-1.3320300194311083
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,-0.009322033898305077,-0.47009757987062506
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,0.004405286343612258,-0.3137305043587846
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.005813953488372103,-0.5044579213119242
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.0031088082901555014,0.1101099264194434
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-2.7755575615628914e-17,0.2914159971807515
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,-0.0015957446808510523,-1.0665542646858521
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,ONS_D7BT,0.002127659574468116,-0.44549635281795985
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,WB_COPPER_M,0.009375000000000022,-0.7508065351556668
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,WB_GOLD_M,-0.018750000000000017,0.1327474201639227
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,0.0,1.628535824833257
+regression,common step 0.05,0.05,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0030000000000000027,-0.7427562197033675
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.024038461538461564,0.27334816323706845
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.007627118644067787,-0.04746477986563935
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.016519823788546273,-0.052993513957222405
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.0029069767441860517,0.6539958085842761
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.0031088082901555014,0.07445321984962705
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.0,0.06861820265222507
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.006914893617021273,0.14288552106546204
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,ONS_D7BT,-0.0053191489361702204,0.7337068556201578
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,WB_COPPER_M,0.0,0.33256972943323615
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.01874999999999999,-0.158127761681768
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,1.2678525776033318
+regression,common step 0.05,0.05,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0020000000000000018,0.13386879419883257
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.009615384615384637,-0.9763951465171998
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.008474576271186446,-0.010505983029028165
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.013215859030837024,0.04944957232010472
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.0029069767441860517,-0.2786420922769146
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.0,-0.0009765160140142726
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.0,-0.03331066041044961
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0047872340425531845,0.2590953600255397
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ONS_D7BT,0.010638297872340413,0.3254941522502781
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.021875000000000006,0.37273707980334625
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.003124999999999989,-0.3017851048749063
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,-0.30432223883751863
+regression,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.004500000000000004,0.2655000997136048
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.04134615384615381,0.06422520601455073
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,0.011864406779660996,0.08165217815514669
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.0028634361233479677,0.07352846217871778
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,0.0005813953488371937,0.4117526188847245
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0012953367875647714,0.21540947023451174
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,0.006818181818181834,0.8845108030134994
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.0034574468085106502,0.7149251671216199
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,ONS_D7BT,-0.02446808510638296,-0.5939180925827092
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,WB_COPPER_M,-0.015625000000000028,-2.655113616134645
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,WB_GOLD_M,-0.037500000000000006,0.8175857831875188
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0,2.641032610955312
+arima,smaller-step tie-break,selected,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,-0.06747406874241557
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.028846153846153855,1.6692510573181056
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.011016949152542366,0.7287895699188767
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,0.0019823788546255994,0.43401463724474065
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.00523255813953491,0.4199341864919137
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0007772020725388962,0.10130705943581941
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0153409090909091,0.565264246141661
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.006648936170212755,1.529964311525677
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ONS_D7BT,-0.03191489361702127,-0.15402765840877497
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,WB_COPPER_M,-0.012499999999999956,2.4331350741490247
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,WB_GOLD_M,0.006250000000000033,0.35955799416431433
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.7858775691741791
+arima,smaller-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.4858404023338725
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.012499999999999956,-1.6050258513035551
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,0.0008474576271186307,-0.64713739176373
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.004845814977973567,-0.3604861750660229
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,0.005813953488372103,-0.008181567607189244
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,0.0005181347150258753,0.11410241079869232
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,0.31924655687183834
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,0.0031914893617021045,-0.815039144404057
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,ONS_D7BT,0.007446808510638309,-0.43989043417393425
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,WB_COPPER_M,-0.003125000000000072,-5.08824869028367
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,WB_GOLD_M,-0.04375000000000004,0.4580277890232045
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,-0.0005000000000000004,3.4269101801294912
+arima,smaller-step tie-break,selected,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.5533144710762881
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,ABS_RETAIL_TURNOVER_M,-0.028846153846153855,13.166372988678196
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,ABS_UNEMP_RATE_M,0.0,1.1436484027391132
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_CRUDE_STOCKS_W,-0.0028634361233479677,0.15694562015530922
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_ETHANOL_PROD_W,0.0011627906976743874,0.45832321960145017
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,-0.19188107648957176
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,-0.11735481598928099
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,EIA_REFINERY_UTIL_W,0.0005319148936170082,0.32568405410495926
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,ONS_D7BT,-0.018085106382978722,-0.5371927299603965
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,WB_COPPER_M,0.0031250000000000444,1.1279125357091753
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,WB_GOLD_M,-0.021875000000000006,3.0888771994407067
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,ZEN_SAUGEEN_DAY,-0.0025000000000000022,0.593627013412239
+arima,smaller-step tie-break,selected,phase-ACI (rc),all origins,ZEN_USBIRTHS_DAY,0.0,0.19562628822890504
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0451923076923077,2.8719628490271516
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,ABS_UNEMP_RATE_M,0.0,0.1612225886593599
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.005726872246695963,0.3102179976757864
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008139534883720961,0.7192346042631257
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.004922279792746176,0.16952887356013768
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_NATGAS_STORAGE_W,0.003977272727272746,1.011743029773767
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,EIA_REFINERY_UTIL_W,-0.006648936170212755,0.6201060459533085
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,ONS_D7BT,-0.039361702127659576,-0.9583434429986126
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,WB_COPPER_M,-0.03437499999999999,-3.3370750919116956
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,WB_GOLD_M,-0.006249999999999978,1.1223920608366227
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,ZEN_SAUGEEN_DAY,0.01200000000000001,1.7167152925502318
+arima,smaller-step tie-break,selected,scaled-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.25033378412931384
+arima,smaller-step tie-break,selected,PID-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.04711538461538464,1.5314477498773547
+arima,smaller-step tie-break,selected,PID-ACI,all origins,ABS_UNEMP_RATE_M,-0.0008474576271186585,-0.1269242675027804
+arima,smaller-step tie-break,selected,PID-ACI,all origins,EIA_CRUDE_STOCKS_W,0.0011013215859030923,0.11889183147627835
+arima,smaller-step tie-break,selected,PID-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008139534883720961,0.3626291025030517
+arima,smaller-step tie-break,selected,PID-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,0.20165103019236863
+arima,smaller-step tie-break,selected,PID-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.009659090909090867,0.5824725893312368
+arima,smaller-step tie-break,selected,PID-ACI,all origins,EIA_REFINERY_UTIL_W,-0.010106382978723377,1.0553229488264981
+arima,smaller-step tie-break,selected,PID-ACI,all origins,ONS_D7BT,-0.028723404255319163,-0.9836006131041237
+arima,smaller-step tie-break,selected,PID-ACI,all origins,WB_COPPER_M,-0.024999999999999967,-0.21449985065893817
+arima,smaller-step tie-break,selected,PID-ACI,all origins,WB_GOLD_M,-0.03437499999999999,0.6812312274508792
+arima,smaller-step tie-break,selected,PID-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,3.6824709676478227
+arima,smaller-step tie-break,selected,PID-ACI,all origins,ZEN_USBIRTHS_DAY,0.0005000000000000004,0.23559676708535493
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.043269230769230754,-4.205421384047817
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.0211864406779661,-0.1006143462401703
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.005506607929515406,0.05075340163786368
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.0029069767441860794,0.46259996977905904
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,-0.08294784866599203
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.021022727272727276,1.105199914023558
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0007978723404254984,0.3350383756427555
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ONS_D7BT,-0.03723404255319146,-0.7104572895199366
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.028124999999999956,-3.398825582897894
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.015624999999999972,-0.40344572287780234
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0015000000000000013,0.6935972347958881
+arima,smaller-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0,-0.1742533254017955
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.019230769230769246,0.2726106342146233
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.030508474576271177,0.04765672689773637
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.02312775330396477,0.4462273438985467
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.01453488372093023,-0.9239160391055534
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.006476683937823857,-0.042828698753986094
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.021022727272727276,0.6496078399979346
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0031914893617021323,0.3884309277432474
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ONS_D7BT,0.015957446808510634,0.8397637748095641
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.0031250000000000444,-1.0008503322405347
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.012500000000000011,0.7764587233112372
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,-2.5294749990618106
+arima,smaller-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.003500000000000003,-0.13175539149172355
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.02403846153846151,-4.47803201826244
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_UNEMP_RATE_M,-0.009322033898305077,-0.14827107313790666
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.017621145374449365,-0.395473942260683
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_ETHANOL_PROD_W,0.01744186046511631,1.3865160088846125
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.007772020725388601,-0.040119149912005936
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.0,0.4555920740256234
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.003989361702127631,-0.053392552100491875
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ONS_D7BT,-0.05319148936170209,-1.5502210643295007
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,WB_COPPER_M,-0.03125,-2.3979752506573595
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,WB_GOLD_M,-0.028124999999999983,-1.1799044461890396
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,3.2230722338576987
+arima,smaller-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.003500000000000003,-0.04249793391007195
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.019230769230769218,-3.0561557510099373
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.01694915254237292,0.443447988570403
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.017621145374449337,0.11817421494724711
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.02034883720930236,0.07897187617932411
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.012953367875647659,-0.09423427853490773
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.01704545454545453,-0.7979963955228728
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.004521276595744694,0.2661249603777984
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ONS_D7BT,-2.7755575615628914e-17,-0.5524286263573805
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,WB_COPPER_M,-0.009374999999999994,-0.8046464448285047
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,WB_GOLD_M,0.04375000000000001,4.52497270323201
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.004500000000000004,-1.2977434777345396
+arima,smaller-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,0.29872349822837885
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538464,0.9826805755219101
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,ABS_UNEMP_RATE_M,0.016101694915254233,-0.23539084600569682
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_CRUDE_STOCKS_W,0.01101321585903084,-0.08500151416704149
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_ETHANOL_PROD_W,-0.00523255813953491,-0.8622752104480991
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.007772020725388629,-0.2064142165820093
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_NATGAS_STORAGE_W,0.013068181818181812,0.815522505352583
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,EIA_REFINERY_UTIL_W,0.0034574468085106225,-0.06770779758945045
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,ONS_D7BT,-0.005319148936170193,-0.8111334413384372
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,WB_COPPER_M,0.0031250000000000167,-1.6157301181630652
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,WB_GOLD_M,0.003124999999999961,0.12503419663410775
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,1.43008872300926
+arima,smaller-step tie-break,selected,AgACI5-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,-0.3176998486817908
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.04326923076923078,0.1120069743649239
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,ABS_UNEMP_RATE_M,0.020338983050847442,-0.4060676160327925
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_CRUDE_STOCKS_W,0.01101321585903084,-0.02783663269579839
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_ETHANOL_PROD_W,-0.0069767441860466295,-1.5839529926811793
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0018134715025907022,-0.12732504172263392
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0005681818181818565,0.2792885908021947
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,EIA_REFINERY_UTIL_W,0.0021276595744680604,-0.1849423138385291
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,ONS_D7BT,-0.015957446808510634,-0.7740557347684818
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,WB_COPPER_M,-0.0062500000000000056,-2.984292514284942
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,WB_GOLD_M,-0.0062500000000000056,-0.2805814666060822
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,ZEN_SAUGEEN_DAY,0.007500000000000007,-2.273305318264284
+arima,smaller-step tie-break,selected,AgACI10-ACI,all origins,ZEN_USBIRTHS_DAY,0.008500000000000008,-0.5183599401841916
+arima,smaller-step tie-break,selected,split-ACI,all origins,ABS_RETAIL_TURNOVER_M,0.09615384615384613,9.545422805182158
+arima,smaller-step tie-break,selected,split-ACI,all origins,ABS_UNEMP_RATE_M,0.037288135593220334,0.422282919887202
+arima,smaller-step tie-break,selected,split-ACI,all origins,EIA_CRUDE_STOCKS_W,0.05066079295154188,0.2866195063981716
+arima,smaller-step tie-break,selected,split-ACI,all origins,EIA_ETHANOL_PROD_W,0.018604651162790697,-0.09439593244148159
+arima,smaller-step tie-break,selected,split-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0383419689119171,-0.03049771819545488
+arima,smaller-step tie-break,selected,split-ACI,all origins,EIA_NATGAS_STORAGE_W,0.030113636363636315,1.218964036779747
+arima,smaller-step tie-break,selected,split-ACI,all origins,EIA_REFINERY_UTIL_W,0.039893617021276584,0.28572640932140714
+arima,smaller-step tie-break,selected,split-ACI,all origins,ONS_D7BT,0.09042553191489361,1.2698772124018556
+arima,smaller-step tie-break,selected,split-ACI,all origins,WB_COPPER_M,0.10625000000000002,7.651131539220309
+arima,smaller-step tie-break,selected,split-ACI,all origins,WB_GOLD_M,0.13437500000000002,8.483142110633503
+arima,smaller-step tie-break,selected,split-ACI,all origins,ZEN_SAUGEEN_DAY,0.004500000000000004,10.00087096973255
+arima,smaller-step tie-break,selected,split-ACI,all origins,ZEN_USBIRTHS_DAY,0.016500000000000015,0.10507651961585562
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.009615384615384581,0.2673924890600321
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,0.011864406779660996,0.08165217815514669
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.0028634361233479677,0.07352846217871778
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,0.0005813953488371937,0.4117526188847245
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,0.0012953367875647714,0.21540947023451174
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,0.0,0.38067058524327546
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,-0.0034574468085106502,0.7149251671216199
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ONS_D7BT,-0.02446808510638296,-0.5939180925827092
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_COPPER_M,-0.050000000000000044,-5.312651957147217
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_GOLD_M,-0.05000000000000001,0.3978868096117889
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0,2.641032610955312
+arima,smaller-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,-0.06747406874241557
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.006410256410256425,0.4664150588986695
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,0.013559322033898313,-0.3852938945836346
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,0.004992657856094003,0.21983881794673157
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.0077519379844961005,-0.3157815854531938
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,0.0007772020725388962,0.10130705943581941
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,0.011363636363636354,0.5769458221196073
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,-0.00886524822695034,0.573401014673714
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ONS_D7BT,0.010638297872340385,-0.0987738674355132
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_COPPER_M,0.025000000000000022,0.28910094097903816
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_GOLD_M,0.006250000000000033,0.10166065383546874
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.7858775691741791
+arima,smaller-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.4858404023338725
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.009615384615384581,0.25992545770784314
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_UNEMP_RATE_M,0.016949152542372836,0.10592218997185476
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.007342143906020541,-0.1625563941274386
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_ETHANOL_PROD_W,0.007751937984496138,0.8600074997627836
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,0.0005181347150258753,0.11410241079869232
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,0.06143930622158367
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_REFINERY_UTIL_W,0.0035460992907800915,0.014223760837370314
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ONS_D7BT,0.004255319148936232,0.05877962060702746
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,WB_GOLD_M,-0.012499999999999956,0.39674616218458425
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_SAUGEEN_DAY,-0.0005000000000000004,3.4269101801294912
+arima,smaller-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.5533144710762881
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.04134615384615381,0.06422520601455073
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,0.011864406779660996,0.08165217815514669
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.0028634361233479677,0.07352846217871778
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,0.0005813953488371937,0.4117526188847245
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0012953367875647714,0.21540947023451174
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,0.006818181818181834,0.8845108030134994
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.0034574468085106502,0.7149251671216199
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,ONS_D7BT,-0.02446808510638296,-0.5939180925827092
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,WB_COPPER_M,-0.015625000000000028,-2.655113616134645
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,WB_GOLD_M,-0.037500000000000006,0.8175857831875188
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0,2.641032610955312
+arima,larger-step tie-break,selected,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,-0.06747406874241557
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.028846153846153855,1.6692510573181056
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.011016949152542366,0.7287895699188767
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,0.0019823788546255994,0.43401463724474065
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,-0.00523255813953491,0.4199341864919137
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0007772020725388962,0.10130705943581941
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0153409090909091,0.565264246141661
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.006648936170212755,1.529964311525677
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,ONS_D7BT,-0.03191489361702127,-0.15402765840877497
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,WB_COPPER_M,-0.012499999999999956,2.4331350741490247
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,WB_GOLD_M,0.006250000000000033,0.35955799416431433
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.7858775691741791
+arima,larger-step tie-break,selected,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.4858404023338725
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.012499999999999956,-1.6050258513035551
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,0.0008474576271186307,-0.64713739176373
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.004845814977973567,-0.3604861750660229
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,0.005813953488372103,-0.008181567607189244
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,0.0005181347150258753,0.11410241079869232
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,0.31924655687183834
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,0.0031914893617021045,-0.815039144404057
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,ONS_D7BT,0.007446808510638309,-0.43989043417393425
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,WB_COPPER_M,-0.003125000000000072,-5.08824869028367
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,WB_GOLD_M,-0.04375000000000004,0.4580277890232045
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,-0.0005000000000000004,3.4269101801294912
+arima,larger-step tie-break,selected,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.5533144710762881
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,ABS_RETAIL_TURNOVER_M,-0.028846153846153855,13.166372988678196
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,ABS_UNEMP_RATE_M,0.0,1.1436484027391132
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_CRUDE_STOCKS_W,-0.0028634361233479677,0.15694562015530922
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_ETHANOL_PROD_W,0.0011627906976743874,0.45832321960145017
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,-0.19188107648957176
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,-0.11735481598928099
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,EIA_REFINERY_UTIL_W,0.0005319148936170082,0.32568405410495926
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,ONS_D7BT,-0.018085106382978722,-0.5371927299603965
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,WB_COPPER_M,0.0031250000000000444,1.1279125357091753
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,WB_GOLD_M,-0.021875000000000006,3.0888771994407067
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,ZEN_SAUGEEN_DAY,-0.0025000000000000022,0.593627013412239
+arima,larger-step tie-break,selected,phase-ACI (rc),all origins,ZEN_USBIRTHS_DAY,0.0,0.19562628822890504
+arima,larger-step tie-break,selected,scaled-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0451923076923077,2.8719628490271516
+arima,larger-step tie-break,selected,scaled-ACI,all origins,ABS_UNEMP_RATE_M,0.0,0.1612225886593599
+arima,larger-step tie-break,selected,scaled-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.005726872246695963,0.3102179976757864
+arima,larger-step tie-break,selected,scaled-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008139534883720961,0.7192346042631257
+arima,larger-step tie-break,selected,scaled-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.004922279792746176,0.16952887356013768
+arima,larger-step tie-break,selected,scaled-ACI,all origins,EIA_NATGAS_STORAGE_W,0.003977272727272746,1.011743029773767
+arima,larger-step tie-break,selected,scaled-ACI,all origins,EIA_REFINERY_UTIL_W,-0.006648936170212755,0.6201060459533085
+arima,larger-step tie-break,selected,scaled-ACI,all origins,ONS_D7BT,-0.039361702127659576,-0.9583434429986126
+arima,larger-step tie-break,selected,scaled-ACI,all origins,WB_COPPER_M,-0.03437499999999999,-3.3370750919116956
+arima,larger-step tie-break,selected,scaled-ACI,all origins,WB_GOLD_M,-0.006249999999999978,1.1223920608366227
+arima,larger-step tie-break,selected,scaled-ACI,all origins,ZEN_SAUGEEN_DAY,0.01200000000000001,1.7167152925502318
+arima,larger-step tie-break,selected,scaled-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.25033378412931384
+arima,larger-step tie-break,selected,PID-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.04711538461538464,1.5314477498773547
+arima,larger-step tie-break,selected,PID-ACI,all origins,ABS_UNEMP_RATE_M,-0.0008474576271186585,-0.1269242675027804
+arima,larger-step tie-break,selected,PID-ACI,all origins,EIA_CRUDE_STOCKS_W,0.0011013215859030923,0.11889183147627835
+arima,larger-step tie-break,selected,PID-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008139534883720961,0.3626291025030517
+arima,larger-step tie-break,selected,PID-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,0.20165103019236863
+arima,larger-step tie-break,selected,PID-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.009659090909090867,0.5824725893312368
+arima,larger-step tie-break,selected,PID-ACI,all origins,EIA_REFINERY_UTIL_W,-0.010106382978723377,1.0553229488264981
+arima,larger-step tie-break,selected,PID-ACI,all origins,ONS_D7BT,-0.028723404255319163,-0.9836006131041237
+arima,larger-step tie-break,selected,PID-ACI,all origins,WB_COPPER_M,-0.024999999999999967,-0.21449985065893817
+arima,larger-step tie-break,selected,PID-ACI,all origins,WB_GOLD_M,-0.03437499999999999,0.6812312274508792
+arima,larger-step tie-break,selected,PID-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,3.6824709676478227
+arima,larger-step tie-break,selected,PID-ACI,all origins,ZEN_USBIRTHS_DAY,0.0005000000000000004,0.23559676708535493
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.043269230769230754,-4.205421384047817
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.0211864406779661,-0.1006143462401703
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.005506607929515406,0.05075340163786368
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.0029069767441860794,0.46259996977905904
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,-0.08294784866599203
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.021022727272727276,1.105199914023558
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0007978723404254984,0.3350383756427555
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ONS_D7BT,-0.03723404255319146,-0.7104572895199366
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.028124999999999956,-3.398825582897894
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.015624999999999972,-0.40344572287780234
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0015000000000000013,0.6935972347958881
+arima,larger-step tie-break,selected,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0,-0.1742533254017955
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.019230769230769246,0.2726106342146233
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.030508474576271177,0.04765672689773637
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.02312775330396477,0.4462273438985467
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.01453488372093023,-0.9239160391055534
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.006476683937823857,-0.042828698753986094
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.021022727272727276,0.6496078399979346
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0031914893617021323,0.3884309277432474
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ONS_D7BT,0.015957446808510634,0.8397637748095641
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.0031250000000000444,-1.0008503322405347
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.012500000000000011,0.7764587233112372
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,-2.5294749990618106
+arima,larger-step tie-break,selected,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.003500000000000003,-0.13175539149172355
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.02403846153846151,-4.47803201826244
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ABS_UNEMP_RATE_M,-0.009322033898305077,-0.14827107313790666
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.017621145374449365,-0.395473942260683
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_ETHANOL_PROD_W,0.01744186046511631,1.3865160088846125
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.007772020725388601,-0.040119149912005936
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.0,0.4555920740256234
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.003989361702127631,-0.053392552100491875
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ONS_D7BT,-0.05319148936170209,-1.5502210643295007
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,WB_COPPER_M,-0.03125,-2.3979752506573595
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,WB_GOLD_M,-0.028124999999999983,-1.1799044461890396
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,3.2230722338576987
+arima,larger-step tie-break,selected,recency-spectral (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.003500000000000003,-0.04249793391007195
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.019230769230769218,-3.0561557510099373
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.01694915254237292,0.443447988570403
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.017621145374449337,0.11817421494724711
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.02034883720930236,0.07897187617932411
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.012953367875647659,-0.09423427853490773
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,0.01704545454545453,-0.7979963955228728
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.004521276595744694,0.2661249603777984
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ONS_D7BT,-2.7755575615628914e-17,-0.5524286263573805
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,WB_COPPER_M,-0.003124999999999989,-1.242907103868566
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,WB_GOLD_M,0.03125,4.239967803253138
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.004500000000000004,-1.2977434777345396
+arima,larger-step tie-break,selected,phase-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,0.29872349822837885
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.038461538461538464,0.9826805755219101
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,ABS_UNEMP_RATE_M,0.016101694915254233,-0.23539084600569682
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_CRUDE_STOCKS_W,0.01101321585903084,-0.08500151416704149
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_ETHANOL_PROD_W,-0.00523255813953491,-0.8622752104480991
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.007772020725388629,-0.2064142165820093
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_NATGAS_STORAGE_W,0.013068181818181812,0.815522505352583
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,EIA_REFINERY_UTIL_W,0.0034574468085106225,-0.06770779758945045
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,ONS_D7BT,-0.005319148936170193,-0.8111334413384372
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,WB_COPPER_M,0.0031250000000000167,-1.6157301181630652
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,WB_GOLD_M,0.003124999999999961,0.12503419663410775
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,1.43008872300926
+arima,larger-step tie-break,selected,AgACI5-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,-0.3176998486817908
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.04326923076923078,0.1120069743649239
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,ABS_UNEMP_RATE_M,0.020338983050847442,-0.4060676160327925
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_CRUDE_STOCKS_W,0.01101321585903084,-0.02783663269579839
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_ETHANOL_PROD_W,-0.0069767441860466295,-1.5839529926811793
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0018134715025907022,-0.12732504172263392
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_NATGAS_STORAGE_W,0.0005681818181818565,0.2792885908021947
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,EIA_REFINERY_UTIL_W,0.0021276595744680604,-0.1849423138385291
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,ONS_D7BT,-0.015957446808510634,-0.7740557347684818
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,WB_COPPER_M,-0.0062500000000000056,-2.984292514284942
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,WB_GOLD_M,-0.0062500000000000056,-0.2805814666060822
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,ZEN_SAUGEEN_DAY,0.007500000000000007,-2.273305318264284
+arima,larger-step tie-break,selected,AgACI10-ACI,all origins,ZEN_USBIRTHS_DAY,0.008500000000000008,-0.5183599401841916
+arima,larger-step tie-break,selected,split-ACI,all origins,ABS_RETAIL_TURNOVER_M,0.09615384615384613,9.545422805182158
+arima,larger-step tie-break,selected,split-ACI,all origins,ABS_UNEMP_RATE_M,0.037288135593220334,0.422282919887202
+arima,larger-step tie-break,selected,split-ACI,all origins,EIA_CRUDE_STOCKS_W,0.05066079295154188,0.2866195063981716
+arima,larger-step tie-break,selected,split-ACI,all origins,EIA_ETHANOL_PROD_W,0.018604651162790697,-0.09439593244148159
+arima,larger-step tie-break,selected,split-ACI,all origins,EIA_GASOLINE_STOCKS_W,0.0383419689119171,-0.03049771819545488
+arima,larger-step tie-break,selected,split-ACI,all origins,EIA_NATGAS_STORAGE_W,0.030113636363636315,1.218964036779747
+arima,larger-step tie-break,selected,split-ACI,all origins,EIA_REFINERY_UTIL_W,0.039893617021276584,0.28572640932140714
+arima,larger-step tie-break,selected,split-ACI,all origins,ONS_D7BT,0.09042553191489361,1.2698772124018556
+arima,larger-step tie-break,selected,split-ACI,all origins,WB_COPPER_M,0.10625000000000002,7.651131539220309
+arima,larger-step tie-break,selected,split-ACI,all origins,WB_GOLD_M,0.13437500000000002,8.483142110633503
+arima,larger-step tie-break,selected,split-ACI,all origins,ZEN_SAUGEEN_DAY,0.004500000000000004,10.00087096973255
+arima,larger-step tie-break,selected,split-ACI,all origins,ZEN_USBIRTHS_DAY,0.016500000000000015,0.10507651961585562
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.009615384615384581,0.2673924890600321
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,0.011864406779660996,0.08165217815514669
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.0028634361233479677,0.07352846217871778
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,0.0005813953488371937,0.4117526188847245
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,0.0012953367875647714,0.21540947023451174
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,0.0,0.38067058524327546
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,-0.0034574468085106502,0.7149251671216199
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ONS_D7BT,-0.02446808510638296,-0.5939180925827092
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_COPPER_M,-0.050000000000000044,-5.312651957147217
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,WB_GOLD_M,-0.05000000000000001,0.3978868096117889
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0,2.641032610955312
+arima,larger-step tie-break,selected,R1 recency-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,-0.06747406874241557
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.006410256410256425,0.4664150588986695
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ABS_UNEMP_RATE_M,0.013559322033898313,-0.3852938945836346
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_CRUDE_STOCKS_W,0.004992657856094003,0.21983881794673157
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_ETHANOL_PROD_W,-0.0077519379844961005,-0.3157815854531938
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,0.0007772020725388962,0.10130705943581941
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_NATGAS_STORAGE_W,0.011363636363636354,0.5769458221196073
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,EIA_REFINERY_UTIL_W,-0.00886524822695034,0.573401014673714
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ONS_D7BT,0.010638297872340385,-0.0987738674355132
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_COPPER_M,0.025000000000000022,0.28910094097903816
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,WB_GOLD_M,0.006250000000000033,0.10166065383546874
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.7858775691741791
+arima,larger-step tie-break,selected,R3 spectral-ACI,cap share < 10% origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.4858404023338725
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_RETAIL_TURNOVER_M,-0.009615384615384581,0.25992545770784314
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ABS_UNEMP_RATE_M,0.016949152542372836,0.10592218997185476
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_CRUDE_STOCKS_W,-0.007342143906020541,-0.1625563941274386
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_ETHANOL_PROD_W,0.007751937984496138,0.8600074997627836
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_GASOLINE_STOCKS_W,0.0005181347150258753,0.11410241079869232
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_NATGAS_STORAGE_W,-0.011363636363636354,0.06143930622158367
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,EIA_REFINERY_UTIL_W,0.0035460992907800915,0.014223760837370314
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ONS_D7BT,0.004255319148936232,0.05877962060702746
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,WB_GOLD_M,-0.012499999999999956,0.39674616218458425
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_SAUGEEN_DAY,-0.0005000000000000004,3.4269101801294912
+arima,larger-step tie-break,selected,R2 recency-spectral,cap share < 10% origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.5533144710762881
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.05576923076923074,-3.1024261912183873
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,0.007627118644067815,0.2321476879159381
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.018722466960352402,-0.024678035007890786
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.008139534883720906,0.21843837706791502
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.012176165803108818,0.04439926199378186
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.008522727272727265,0.26891799306259445
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.01143617021276594,0.07512913651395237
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,ONS_D7BT,-0.04574468085106381,-0.6283575717659853
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,WB_COPPER_M,-0.028124999999999983,-0.3227026054745916
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,WB_GOLD_M,-0.05000000000000002,-0.8248037258694771
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,-0.0025000000000000022,0.2399332375078238
+arima,common step 0.005,0.005,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,-0.003500000000000003,0.013973709886938135
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.03365384615384617,5.586946974545153
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.01949152542372881,0.8131659466193417
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.0017621145374449865,0.4660074831896792
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,0.0005813953488373047,1.0484690523858182
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.009585492227979331,0.32560172163323275
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.004545454545454547,-0.16155218072626565
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.003989361702127631,1.9950022374777205
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,ONS_D7BT,-0.02446808510638293,0.3309778284198872
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,WB_COPPER_M,-0.018750000000000017,-1.8135399156647298
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,WB_GOLD_M,-0.006249999999999978,-0.2560067093907985
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,-0.6426153404270902
+arima,common step 0.005,0.005,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,-0.0010000000000000009,0.395029674711012
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.022115384615384565,-8.689373165763541
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,-0.011864406779660996,-0.5810182587034036
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.016960352422907415,-0.49068551819757
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.00872093023255821,-0.8300306753179032
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.0025906735751294874,-0.2812024596394509
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.003977272727272718,0.4304701737888601
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,-0.007446808510638309,-1.9198731009637682
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,ONS_D7BT,-0.021276595744680882,-0.9593354001858725
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,WB_COPPER_M,-0.009374999999999967,1.490837310190138
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,WB_GOLD_M,-0.04375000000000004,-0.5687970164786786
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,-0.003500000000000003,0.882548577934914
+arima,common step 0.005,0.005,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0025000000000000022,-0.3810559648240739
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.01923076923076919,-3.295916891210421
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.02118644067796613,0.3797971149290329
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.014317180616740088,-0.029030825952249373
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.006395348837209269,0.0559968476426449
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.00725388601036267,0.010944950132285136
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.007386363636363608,0.1278180074111568
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.010106382978723377,0.03832323538146776
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,ONS_D7BT,-0.05319148936170212,-1.152934101140059
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.03749999999999998,-3.691634004563902
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.04374999999999998,-1.765854103025094
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,-0.0010000000000000009,-0.3047806286621988
+arima,common step 0.005,0.005,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0040000000000000036,0.019308092133414778
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.004807692307692291,-1.006594964682123
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.009322033898305104,0.06843834822041761
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.0028634361233480232,0.3400038090517541
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.006395348837209269,-0.229004969663257
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.004663212435233127,0.08052418019866048
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.0017045454545454586,-0.12429495882899788
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.0034574468085106225,0.2970134805777138
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ONS_D7BT,0.010638297872340441,0.9359903965826388
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,WB_COPPER_M,-0.015625,-1.9039641900181146
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.0031250000000000167,-0.23828628951736985
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0015000000000000013,-0.6773330135896991
+arima,common step 0.005,0.005,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,-0.10142446416583262
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.029807692307692285,0.7659855691758333
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,0.0,0.5107248679835814
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.0039647577092511155,0.035175041246513494
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.01104651162790704,-0.1632205977407577
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.005699481865284989,0.03157006669326412
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.017045454545454475,1.1057300472883973
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.0026595744680850963,0.38352575713324466
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,ONS_D7BT,-0.011702127659574485,-1.234495684551336
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,WB_COPPER_M,-0.015625000000000056,-0.7726383842979103
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,WB_GOLD_M,-0.024999999999999967,-0.023845194350589294
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.5879307231192827
+arima,common step 0.02,0.02,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,0.0005000000000000004,0.10470847141156625
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,-0.0028846153846153466,5.605779434389449
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.011864406779661052,0.4333377622196002
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,0.001321585903083733,0.3611874943568234
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,0.0011627906976743319,-0.10257936889918406
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0018134715025906467,0.2546256848976345
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.007386363636363608,0.04074728756767798
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.001861702127659598,1.4345472508151798
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,ONS_D7BT,-0.019148936170212766,-0.19372540475898226
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,WB_COPPER_M,-0.0031250000000000444,0.4289568398245336
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,WB_GOLD_M,-0.003124999999999989,-0.21030292379874704
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0,-0.017486285513576227
+arima,common step 0.02,0.02,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,0.14638939073569812
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.02692307692307694,-4.839793865213616
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,-0.011864406779661052,0.07738710576398122
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.005286343612334848,-0.3260124531103099
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.012209302325581373,-0.060641228841573636
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.003886010362694342,-0.22305561820437037
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.009659090909090867,1.0649827597207193
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,-0.0007978723404254984,-1.051021493681935
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,ONS_D7BT,0.007446808510638281,-1.0407702797923537
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,WB_COPPER_M,-0.012500000000000011,-1.201595224122444
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,WB_GOLD_M,-0.021874999999999978,0.18645772944815775
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.605417008632859
+arima,common step 0.02,0.02,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.04168091932413187
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,-0.01634615384615387,0.24339567282903718
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.00762711864406776,0.2182377906782449
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.0028634361233480232,0.010904201360391275
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.005813953488372103,-0.0959152393425966
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,0.04950116202435284
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.00738636363636358,0.8072779442307605
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0,0.4330332596216817
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,ONS_D7BT,-0.026595744680851047,-1.0832498728899664
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.02812500000000001,-1.021701930877555
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.015624999999999972,-0.030081088574962056
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,1.4602137303893121
+arima,common step 0.02,0.02,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0005000000000000004,0.08641005377797972
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.0,0.12551315879468672
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.0008474576271186585,0.07054063616972339
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.0066079295154184425,0.37265989997523197
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,-0.005232558139534937,-0.6205060930018056
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.0012953367875647437,0.12644353775981543
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.001704545454545403,-0.052357315466546206
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,0.0013297872340425343,0.24193848248709426
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ONS_D7BT,0.010638297872340441,0.16700015508193755
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,WB_COPPER_M,0.0,0.47977745461006815
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.0031250000000000167,-0.19476274672725058
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0005000000000000004,-0.06861180171841319
+arima,common step 0.02,0.02,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,-0.0005000000000000004,-0.18485880114562647
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,ABS_RETAIL_TURNOVER_M,2.7755575615628914e-17,-2.5207267677394194
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,ABS_UNEMP_RATE_M,-0.0008474576271186307,0.005571783462924307
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_CRUDE_STOCKS_W,-0.0017621145374449865,0.056181469564492215
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_ETHANOL_PROD_W,-0.0017441860465117198,-0.3334814736057281
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.004404145077720245,0.1516578903273229
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.010227272727272696,0.7969818167311031
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,EIA_REFINERY_UTIL_W,-0.0066489361702127825,0.35776504519200336
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,ONS_D7BT,-0.011702127659574485,0.10361665539601139
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,WB_COPPER_M,-0.02187500000000006,-0.3394430925896992
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,WB_GOLD_M,-0.025000000000000022,0.3812711661113468
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,2.899462349016135
+arima,common step 0.05,0.05,R1 recency-ACI,all origins,ZEN_USBIRTHS_DAY,0.0,0.1204224935003646
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,ABS_RETAIL_TURNOVER_M,0.001923076923076944,2.0055669966361807
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,ABS_UNEMP_RATE_M,0.007627118644067787,0.9122373865196896
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_CRUDE_STOCKS_W,0.00044052863436119805,0.48482492231723073
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_ETHANOL_PROD_W,0.0034883720930232176,-0.04665904546725397
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_GASOLINE_STOCKS_W,-0.0018134715025906745,0.3078651848727074
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_NATGAS_STORAGE_W,-0.004545454545454519,0.004443804103541282
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,EIA_REFINERY_UTIL_W,-0.005851063829787256,1.238112074183763
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,ONS_D7BT,-0.015957446808510606,1.102365760074289
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,WB_COPPER_M,-0.015625000000000028,1.5222956439034736
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,WB_GOLD_M,-0.0062500000000000056,0.02832819618466753
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,ZEN_SAUGEEN_DAY,0.0010000000000000009,0.1763620101809753
+arima,common step 0.05,0.05,R3 spectral-ACI,all origins,ZEN_USBIRTHS_DAY,0.0015000000000000013,0.4776385547323416
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,ABS_RETAIL_TURNOVER_M,-0.0019230769230769162,-4.5262937643756
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,ABS_UNEMP_RATE_M,-0.008474576271186418,-0.9066656030567652
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_CRUDE_STOCKS_W,-0.0022026431718061845,-0.4286434527527385
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_ETHANOL_PROD_W,-0.005232558139534937,-0.28682242813847414
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_GASOLINE_STOCKS_W,-0.0025906735751295706,-0.1562072945453845
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_NATGAS_STORAGE_W,-0.005681818181818177,0.7925380126275618
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,EIA_REFINERY_UTIL_W,-0.0007978723404255261,-0.8803470289917597
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,ONS_D7BT,0.004255319148936121,-0.9987491046782777
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,WB_COPPER_M,-0.006250000000000033,-1.8617387364931728
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,WB_GOLD_M,-0.018750000000000017,0.3529429699266793
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,ZEN_SAUGEEN_DAY,0.0,2.7231003388351596
+arima,common step 0.05,0.05,R2 recency-spectral,all origins,ZEN_USBIRTHS_DAY,-0.0015000000000000013,-0.357216061231977
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.0028846153846153744,-4.4998158343853
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,-0.007627118644067787,0.024832222779263224
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,-0.001762114537444931,0.015267895736250425
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.0,-0.16382598056760544
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,-0.002590673575129515,0.08502268279035885
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.0017045454545454308,0.42973572613768396
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-0.003989361702127658,0.3392867932528352
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,ONS_D7BT,-0.013829787234042573,0.08814021356756085
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,WB_COPPER_M,-0.024999999999999994,-1.042085480571292
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,WB_GOLD_M,-0.0062500000000000056,-0.42181996120182075
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0030000000000000027,1.2291492071217132
+arima,common step 0.05,0.05,recency-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0005000000000000004,0.021644269774214298
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ABS_RETAIL_TURNOVER_M,0.0,-0.992509298674559
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ABS_UNEMP_RATE_M,0.01779661016949155,0.06211490940013009
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_CRUDE_STOCKS_W,0.01101321585903084,0.34600099555249764
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_ETHANOL_PROD_W,0.006395348837209269,-0.18404333475318602
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_GASOLINE_STOCKS_W,0.0012953367875647714,0.11158535242305945
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_NATGAS_STORAGE_W,-0.0017045454545454308,-0.11591636399992034
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,EIA_REFINERY_UTIL_W,-2.7755575615628914e-17,0.1937475221130629
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ONS_D7BT,0.01595744680851066,1.3297332692722845
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,WB_COPPER_M,-0.0031250000000000167,0.9011006361538414
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,WB_GOLD_M,0.0,-0.1366542714867387
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ZEN_SAUGEEN_DAY,0.0015000000000000013,-0.15625886217116847
+arima,common step 0.05,0.05,spectral-ACI (plain rank),all origins,ZEN_USBIRTHS_DAY,0.0010000000000000009,0.13544411861198213

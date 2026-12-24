@@ -1,0 +1,21 @@
+{
+ "rule": "ARIMA becomes the main real-data analysis if the regression RMSE is more than 10% above ARIMA's on five or more of nine series (mean over origins)",
+ "ratios": {
+  "El Nino": 0.9366652455321395,
+  "German electricity": 1.2057069243185041,
+  "Mauna Loa CO2": 1.2650896916144843,
+  "Nile flow": 2.163906664473094,
+  "Seattle temperature": 56.55584026199545,
+  "Sunspots": 1.224432463341495,
+  "U.S. gasoline": 1.2939079769756259,
+  "U.S. real GDP": 3.443983320347196,
+  "U.S. utilities": 1.429848753327111
+ },
+ "series_above_1_10": 8,
+ "series_with_arima": 9,
+ "main_forecaster": "ARIMA",
+ "arima_origins_failed": [],
+ "rules_sha256": "[rule-file hash not shipped]",
+ "written": "2026-12-22 17:14:18",
+ "seconds": 234.9141972064972
+}

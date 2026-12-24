@@ -1,0 +1,42 @@
+Design 4: R = 500 evaluation repetitions; rules sha256 [rule-file hash not shipped]
+selected steps (development, lowest mean interval score): {'aci': 0.05, 'scaled': 0.005, 'spec_rc': 0.03, 'rec_rc': 0.05, 'spec_plain': 0.05, 'rec_plain': 0.05, 'pid': 0.05}  extended grid: False
+d (spectral rc minus ACI, selected steps): reading A 0.909% (se 0.0642), reading B 0.906% (se 0.0637)
+regime/bin deviation, spectral rc minus ACI: mean +0.00041 se 0.00026; upper limit two-sided +0.00091, one-sided +0.00083
+95% interval for d: A [0.783, 1.035], B [0.781, 1.030]
+VERDICT (Test 1B, design 4): prediction holds
+Measures at selected steps (mean over repetitions):
+  spec_rc       step 0.03: IS 4.1638 (se 0.0137)  cov 0.8991  width 3.3082  bin-dev 0.0140  CCE 0.0371  at-0.005 0.004  at-0.5 0.0
+  aci           step 0.05: IS 4.1263 (se 0.0132)  cov 0.8953  width 3.2485  bin-dev 0.0136  CCE 0.0343  at-0.005 0.013  at-0.5 0.0
+  scaled        step 0.005: IS 4.1897 (se 0.0135)  cov 0.9001  width 3.3939  bin-dev 0.0252  CCE 0.0432  at-0.005 0.0  at-0.5 0.0
+  rec_rc        step 0.05: IS 4.1508 (se 0.0132)  cov 0.8965  width 3.2971  bin-dev 0.0140  CCE 0.0369  at-0.005 0.011  at-0.5 0.0
+  spec_plain    step 0.05: IS 4.1380 (se 0.0132)  cov 0.8955  width 3.2692  bin-dev 0.0144  CCE 0.036  at-0.005 0.013  at-0.5 0.0
+  rec_plain     step 0.05: IS 4.1360 (se 0.0131)  cov 0.8954  width 3.2680  bin-dev 0.0138  CCE 0.0363  at-0.005 0.013  at-0.5 0.0
+  pid           step 0.05: IS 4.1704 (se 0.0135)  cov 0.8975  width 3.3053  bin-dev 0.0135  CCE 0.0393  at-0.005 None  at-0.5 None
+  split         step -: IS 4.3003 (se 0.0173)  cov 0.8987  width 3.2619  bin-dev 0.0563  CCE 0.0547  at-0.005 None  at-0.5 None
+  agaci5        step -: IS 4.1341 (se 0.0139)  cov 0.9027  width 3.2593  bin-dev 0.0278  CCE 0.0342  at-0.005 None  at-0.5 None
+  agaci10       step -: IS 4.0893 (se 0.0133)  cov 0.9016  width 3.2499  bin-dev 0.0152  CCE 0.0254  at-0.005 None  at-0.5 None
+Paired difference from ACI at selected steps, percent of ACI's mean score (reading A):
+  scaled        +1.537% (se 0.0636)
+  rec_rc        +0.594% (se 0.0424)
+  spec_plain    +0.283% (se 0.0341)
+  rec_plain     +0.237% (se 0.0349)
+  pid           +1.070% (se 0.0501)
+  agaci5        +0.191% (se 0.0481)
+  agaci10       -0.896% (se 0.0380)
+Reading 1 (spec_rc): spectral regime deviation at 0.02 = 0.0185; smallest ACI step with deviation no larger = 0.03
+Reading 1 (spec_plain): spectral regime deviation at 0.02 = 0.0187; smallest ACI step with deviation no larger = 0.03
+Reading 2 (spectral rc against ACI at each equal step): step, d%, se, regime-dev difference
+  0.005  -0.011%  se 0.0425  regdev diff -0.00486  (ACI 0.0416, spectral 0.0367)
+  0.010  +0.178%  se 0.0431  regdev diff -0.00432  (ACI 0.0331, spectral 0.0288)
+  0.015  +0.327%  se 0.0445  regdev diff -0.00379  (ACI 0.0264, spectral 0.0226)
+  0.020  +0.521%  se 0.0530  regdev diff -0.00306  (ACI 0.0215, spectral 0.0185)
+  0.030  +0.747%  se 0.0573  regdev diff -0.00165  (ACI 0.0157, spectral 0.0140)
+  0.050  +1.115%  se 0.0765  regdev diff +0.00105  (ACI 0.0136, spectral 0.0147)
+  0.100  +1.745%  se 0.1138  regdev diff +0.00182  (ACI 0.0215, spectral 0.0234)
+  0.150  +2.261%  se 0.1363  regdev diff +0.00061  (ACI 0.0272, spectral 0.0278)
+  0.200  +2.565%  se 0.1429  regdev diff -0.00049  (ACI 0.0314, spectral 0.0309)
+  0.300  +2.796%  se 0.1508  regdev diff -0.00218  (ACI 0.0410, spectral 0.0388)
+  0.400  +3.161%  se 0.1632  regdev diff -0.00261  (ACI 0.0516, spectral 0.0490)
+  0.500  +3.379%  se 0.1727  regdev diff -0.00283  (ACI 0.0622, spectral 0.0593)
+Sensitivity (reading A): plain_rank: +0.283% (se 0.0341); joint_bandwidth_step: +0.069% (se 0.0205); regdev_selected_steps: +0.909% (se 0.0642); joint choice {'bandwidth': 0.35, 'step': 0.05}; regdev-selected steps aci 0.05, spectral 0.03
+Mean coverage by regime or bin (selected steps): {"aci": [0.893, 0.8927, 0.8952, 0.9001], "spec_rc": [0.9079, 0.8995, 0.8947, 0.8944], "scaled": [0.8585, 0.8974, 0.9146, 0.9298], "pid": [0.8856, 0.9005, 0.9048, 0.8991]}

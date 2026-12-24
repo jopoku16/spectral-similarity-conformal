@@ -1,0 +1,47 @@
+Design 1b: R = 500 evaluation repetitions; rules sha256 [rule-file hash not shipped]
+selected steps (development, lowest mean interval score): {'aci': 0.005, 'scaled': 0.015, 'spec_rc': 0.005, 'rec_rc': 0.005, 'oracle_rc': 0.005, 'spec_plain': 0.005, 'rec_plain': 0.005, 'oracle_plain': 0.005, 'pid': 0.025}  extended grid: False
+d (spectral rc minus ACI, selected steps): reading A 1.129% (se 0.1432), reading B 1.131% (se 0.1438)
+regime/bin deviation, spectral rc minus ACI: mean -0.00627 se 0.00026; upper limit two-sided -0.00577, one-sided -0.00585
+Test 1A decision readings: {"reading A, guard two-sided": "FAIL, no gain shown", "reading A, guard one-sided": "FAIL, no gain shown", "reading B, guard two-sided": "FAIL, no gain shown", "reading B, guard one-sided": "FAIL, no gain shown"}
+VERDICT (Test 1A, design 1b): FAIL, no gain shown
+extension rule: se of d = 0.1432 points -> no extension needed
+Measures at selected steps (mean over repetitions):
+  spec_rc       step 0.005: IS 3.8155 (se 0.0097)  cov 0.9043  width 3.0639  bin-dev 0.0263  CCE 0.0339  at-0.005 0.0  at-0.5 0.0
+  aci           step 0.005: IS 3.7729 (se 0.0080)  cov 0.9043  width 3.0062  bin-dev 0.0326  CCE 0.0344  at-0.005 0.0  at-0.5 0.0
+  scaled        step 0.015: IS 3.9929 (se 0.0089)  cov 0.9071  width 3.1101  bin-dev 0.0335  CCE 0.0666  at-0.005 0.0  at-0.5 0.0
+  rec_rc        step 0.005: IS 3.7835 (se 0.0081)  cov 0.9044  width 3.0124  bin-dev 0.0316  CCE 0.0363  at-0.005 0.0  at-0.5 0.0
+  oracle_rc     step 0.005: IS 3.7391 (se 0.0082)  cov 0.9001  width 2.9727  bin-dev 0.0127  CCE 0.0175  at-0.005 0.0  at-0.5 0.0
+  spec_plain    step 0.005: IS 3.7781 (se 0.0080)  cov 0.9027  width 3.0138  bin-dev 0.0277  CCE 0.0336  at-0.005 0.0  at-0.5 0.0
+  rec_plain     step 0.005: IS 3.7836 (se 0.0081)  cov 0.9037  width 3.0063  bin-dev 0.0319  CCE 0.0365  at-0.005 0.0  at-0.5 0.0
+  oracle_plain  step 0.005: IS 3.7391 (se 0.0083)  cov 0.8997  width 2.9683  bin-dev 0.0128  CCE 0.0175  at-0.005 0.0  at-0.5 0.0
+  pid           step 0.025: IS 3.9050 (se 0.0101)  cov 0.9004  width 3.1008  bin-dev 0.0092  CCE 0.0513  at-0.005 None  at-0.5 None
+  split         step -: IS 3.7726 (se 0.0080)  cov 0.9001  width 2.9810  bin-dev 0.0388  CCE 0.0375  at-0.005 None  at-0.5 None
+  agaci5        step -: IS 3.7692 (se 0.0081)  cov 0.9050  width 3.0162  bin-dev 0.0259  CCE 0.0315  at-0.005 None  at-0.5 None
+  agaci10       step -: IS 3.8086 (se 0.0083)  cov 0.9055  width 3.0390  bin-dev 0.0191  CCE 0.0386  at-0.005 None  at-0.5 None
+Paired difference from ACI at selected steps, percent of ACI's mean score (reading A):
+  scaled        +5.831% (se 0.0587)
+  rec_rc        +0.283% (se 0.0111)
+  oracle_rc     -0.895% (se 0.0296)
+  spec_plain    +0.139% (se 0.0197)
+  rec_plain     +0.285% (se 0.0110)
+  oracle_plain  -0.896% (se 0.0298)
+  pid           +3.502% (se 0.1514)
+  agaci5        -0.097% (se 0.0136)
+  agaci10       +0.948% (se 0.0289)
+Reading 1 (spec_rc): spectral regime deviation at 0.02 = 0.0164; smallest ACI step with deviation no larger = 0.03
+Reading 1 (spec_plain): spectral regime deviation at 0.02 = 0.0174; smallest ACI step with deviation no larger = 0.03
+Reading 2 (spectral rc against ACI at each equal step): step, d%, se, regime-dev difference
+  0.005  +1.129%  se 0.1432  regdev diff -0.00627  (ACI 0.0326, spectral 0.0263)
+  0.010  +1.284%  se 0.1713  regdev diff -0.00561  (ACI 0.0283, spectral 0.0227)
+  0.015  +1.344%  se 0.1470  regdev diff -0.00505  (ACI 0.0242, spectral 0.0191)
+  0.020  +1.430%  se 0.1553  regdev diff -0.00448  (ACI 0.0209, spectral 0.0164)
+  0.030  +1.874%  se 0.2326  regdev diff -0.00369  (ACI 0.0161, spectral 0.0124)
+  0.050  +2.771%  se 0.2348  regdev diff -0.00238  (ACI 0.0112, spectral 0.0088)
+  0.100  +5.944%  se 0.4206  regdev diff -0.00226  (ACI 0.0100, spectral 0.0078)
+  0.150  +8.710%  se 0.6594  regdev diff -0.00229  (ACI 0.0145, spectral 0.0122)
+  0.200  +10.581%  se 0.7663  regdev diff -0.00221  (ACI 0.0209, spectral 0.0187)
+  0.300  +13.247%  se 0.9590  regdev diff -0.00220  (ACI 0.0347, spectral 0.0325)
+  0.400  +15.250%  se 1.1426  regdev diff -0.00216  (ACI 0.0480, spectral 0.0459)
+  0.500  +16.753%  se 1.2519  regdev diff -0.00237  (ACI 0.0598, spectral 0.0575)
+Sensitivity (reading A): plain_rank: +0.139% (se 0.0197); joint_bandwidth_step: -0.051% (se 0.0077); regdev_selected_steps: +5.944% (se 0.4206); joint choice {'bandwidth': 0.35, 'step': 0.005}; regdev-selected steps aci 0.1, spectral 0.1
+Mean coverage by regime or bin (selected steps): {"aci": [0.8677, 0.9205, 0.878, 0.951], "spec_rc": [0.8771, 0.9216, 0.8818, 0.9367], "scaled": [0.8585, 0.8893, 0.931, 0.9494], "oracle_rc": [0.8999, 0.901, 0.9008, 0.8988], "pid": [0.8904, 0.9068, 0.8943, 0.9101]}
