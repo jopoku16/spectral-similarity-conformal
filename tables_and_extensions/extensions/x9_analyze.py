@@ -1,7 +1,7 @@
 """Extension X9: the plain rank alone (plain-rank ACI against ACI), and spectral ACI with the plain rank against
 plain-rank ACI, like for like, at every bandwidth of X8.
 
-Rules: EXTENSION_RULES_FIX4_X9.md.     python extensions/x9_analyze.py   (after x8_analyze.py and the X9 runs)
+Rules: the extension rule file of X9.     python extensions/x9_analyze.py   (after x8_analyze.py and the X9 runs)
 """
 import sys; sys.dont_write_bytecode = True
 import hashlib, json

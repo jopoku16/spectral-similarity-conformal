@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite the paper when you use this code."
-title: "Spectral Similarity Weights versus Equal Weights in Adaptive Conformal Prediction with Tuned Step Sizes: Simulations and Public Time Series"
+title: "Similarity Weights in Adaptive Conformal Inference: What Remains after Tuning the Step and Matching the Rank"
 type: software
-version: 3.0.0
+version: 3.1.0
 license: MIT
-date-released: 2026-12-24
+date-released: 2026-12-29
 repository-code: "https://github.com/jopoku16/spectral-similarity-conformal"
 authors:
   - family-names: Opoku

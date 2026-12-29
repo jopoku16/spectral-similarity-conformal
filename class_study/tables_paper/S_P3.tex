@@ -1,0 +1,35 @@
+{\footnotesize
+\resizebox{\textwidth}{!}{\begin{tabular}{l r r r c r r}
+\toprule
+Method & Coverage (\%) & MACE & MACE $-$ ACI & 98.75\% interval & Sign-flip $p$ & Cap share (\%) \\
+\midrule
+\multicolumn{7}{l}{\emph{ARIMA residuals, default step, main set}} \\
+ACI & 87.10 & 3.30 & -- & -- & -- & 0.00 \\
+Recency ACI & 89.40 & 1.36 & $-$1.94 & [$-$3.52, $-$0.36] & $<0.001$ & 1.18 \\
+Spectral & 89.28 & 1.93 & $-$1.37 & [$-$3.21, 0.48] & 0.051 & 5.62 \\
+OLCP-style & 90.43 & 2.70 & $-$0.60 & [$-$2.25, 1.06] & 0.335 & 10.99 \\
+ResCP-style & 88.29 & 2.75 & $-$0.55 & [$-$1.79, 0.69] & 0.240 & 2.55 \\
+\midrule
+\multicolumn{7}{l}{\emph{ARIMA residuals, tuned step, main set}} \\
+ACI & 87.94 & 2.28 & -- & -- & -- & 1.37 \\
+Recency ACI & 88.95 & 1.36 & $-$0.91 & [$-$2.43, 0.61] & 0.113 & 3.34 \\
+Spectral & 88.94 & 1.65 & $-$0.63 & [$-$2.12, 0.87] & 0.291 & 7.32 \\
+OLCP-style & 89.68 & 1.38 & $-$0.89 & [$-$2.36, 0.57] & 0.107 & 10.44 \\
+ResCP-style & 88.91 & 1.81 & $-$0.47 & [$-$1.61, 0.68] & 0.281 & 3.52 \\
+\midrule
+\multicolumn{7}{l}{\emph{Regression residuals, default step, main set}} \\
+ACI & 86.87 & 3.27 & -- & -- & -- & 0.00 \\
+Recency ACI & 90.27 & 1.66 & $-$1.61 & [$-$3.95, 0.73] & 0.070 & 4.17 \\
+Spectral & 88.52 & 2.20 & $-$1.06 & [$-$2.48, 0.36] & 0.042 & 5.11 \\
+OLCP-style & 91.25 & 2.21 & $-$1.06 & [$-$3.70, 1.57] & 0.275 & 16.54 \\
+ResCP-style & 88.32 & 2.78 & $-$0.49 & [$-$1.98, 1.00] & 0.372 & 2.66 \\
+\midrule
+\multicolumn{7}{l}{\emph{Regression residuals, tuned step, main set}} \\
+ACI & 88.12 & 2.10 & -- & -- & -- & 0.92 \\
+Recency ACI & 89.26 & 1.31 & $-$0.79 & [$-$1.87, 0.29] & 0.055 & 5.86 \\
+Spectral & 88.99 & 1.86 & $-$0.24 & [$-$1.02, 0.54] & 0.412 & 6.99 \\
+OLCP-style & 90.07 & 1.33 & $-$0.77 & [$-$2.24, 0.70] & 0.165 & 14.41 \\
+ResCP-style & 89.19 & 1.54 & $-$0.56 & [$-$1.62, 0.50] & 0.162 & 3.50 \\
+\bottomrule
+\end{tabular}}
+}

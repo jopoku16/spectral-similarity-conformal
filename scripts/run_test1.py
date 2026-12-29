@@ -1,6 +1,6 @@
 """Tests 1A and 1B: stages repro, pilot, dev, select, eval, ext.
 
-Frozen rules: TEST_RULES.md (hash in TEST_RULES.sha256).  Usage (from the repository folder):
+Frozen rules: the rule file of the first analysis (its hash is read from a small file that is not shipped).  Usage (from the repository folder):
 
     python scripts/run_test1.py repro  <design>            # guard, A's seeds, 250 reps, step 0.02
     python scripts/run_test1.py pilot  <design>            # timing on 4 development reps (no output kept)

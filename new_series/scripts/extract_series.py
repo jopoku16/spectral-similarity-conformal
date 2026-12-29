@@ -1,4 +1,4 @@
-"""Extraction of the twelve series (NEW_SERIES_RULES_FROZEN.md B2). Reads data_raw, writes series_csv/<ID>.csv (date,value).
+"""Extraction of the twelve series (rule B2 of the new-series rule file). Reads data_raw, writes series_csv/<ID>.csv (date,value).
 Must be run with python -I, from any folder:   python -I extract_series.py <new_series folder>
 Retained = final unbroken run of regular dates, last 5,000 at most (E3). Stops if a count, first date or last date differs from Part A.
 Values are written as published (repr of the float); no transformation (E7)."""
@@ -87,7 +87,7 @@ def abs_col(sid, rel, label_re, stype):
     series[sid] = retained(d, v, "M")
 abs_col("ABS_UNEMP_RATE_M", "ABS_UNEMP_RATE_M/62020001.xlsx", r"Unemployment rate ;\s+Persons ;", "Seasonally Adjusted")
 abs_col("ABS_RETAIL_TURNOVER_M", "ABS_RETAIL_TURNOVER_M/850101.xlsx", r"Turnover ;\s+Total \(State\) ;\s+Total \(Industry\) ;", "Seasonally Adjusted")
-EXPECT = {  # Part A of NEW_SERIES_RULES_FROZEN.md: n, first, last
+EXPECT = {  # Part A of the new-series rule file: n, first, last
     "WB_COPPER_M": (803, "1960-01-01", "2026-11-01"), "EIA_CRUDE_STOCKS_W": (2272, "1983-06-03", "2026-12-11"), "ZEN_SAUGEEN_DAY": (5000, "1966-04-24", "1979-12-31"),
     "ONS_D7BT": (467, "1988-01-01", "2026-11-01"), "ABS_UNEMP_RATE_M": (586, "1978-02-01", "2026-11-01"), "EIA_ETHANOL_PROD_W": (863, "2010-06-04", "2026-12-11"),
     "WB_GOLD_M": (803, "1960-01-01", "2026-11-01"), "EIA_NATGAS_STORAGE_W": (885, "2010-01-01", "2026-12-11"), "EIA_REFINERY_UTIL_W": (1885, "1990-11-02", "2026-12-11"),

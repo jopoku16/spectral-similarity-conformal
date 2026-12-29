@@ -1,6 +1,6 @@
 """Extension X7(b): spectral ACI (finite-sample rank) at bandwidths beyond the grid, on the same series as the frozen runs.
 
-Rules: EXTENSION_RULES_FIX4.md (hash in EXTENSION_RULES_FIX4.sha256, written before this script).
+Rules: the extension rule file of X1 to X7 (its hash is read from a small file, written before this script).
 Imports the project's engine and simulation library without editing them. Writes only into extensions/x7_runs/.
 
     python extensions/x7_run_bandwidths.py <design> [--procs 8]

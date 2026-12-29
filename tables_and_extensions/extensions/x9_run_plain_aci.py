@@ -1,6 +1,6 @@
 """Extension X9: ACI with the plain rank (equal weights, weighted quantile at level 1 - a), on the same series as the frozen runs.
 
-Rules: EXTENSION_RULES_FIX4_X9.md (hash in EXTENSION_RULES_FIX4_X9.sha256, written before this script).
+Rules: the extension rule file of X9 (its hash is read from a small file, written before this script).
 Imports the project's engine and simulation library without editing them. Writes only into extensions/x9_runs/.
 
     python extensions/x9_run_plain_aci.py <design> [--procs 2]

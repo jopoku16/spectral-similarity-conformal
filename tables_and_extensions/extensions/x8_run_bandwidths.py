@@ -1,6 +1,6 @@
 """Extension X8(b): spectral ACI with the PLAIN rank at bandwidths beyond the grid, on the same series as the frozen runs.
 
-Rules: EXTENSION_RULES_FIX4_X8.md (hash in EXTENSION_RULES_FIX4_X8.sha256, written before this script).
+Rules: the extension rule file of X8 (its hash is read from a small file, written before this script).
 Imports the project's engine and simulation library without editing them. Writes only into extensions/x8_runs/.
 
     python extensions/x8_run_bandwidths.py <design> [--procs 8]

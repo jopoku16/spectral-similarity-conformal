@@ -1,4 +1,4 @@
-"""Extensions X1 to X6 of EXTENSION_RULES_FIX4.md, from stored per-repetition and per-origin files only.
+"""Extensions X1 to X6 of the extension rule file, from stored per-repetition and per-origin files only.
 
     python extensions/run_x1_x6.py        (from the repository folder)
 

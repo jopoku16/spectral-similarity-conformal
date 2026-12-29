@@ -1,4 +1,4 @@
-"""Replication report numbers (NEW_SERIES_RULES_FROZEN.md B6 to B9). Reads the run folder (RUN_DIR); writes
+"""Replication report numbers (rules B6 to B9 of the new-series rule file). Reads the run folder (RUN_DIR); writes
 per_series_differences.csv, replication_summary.json and replication_summary.txt. Decides nothing beyond the frozen labels.
     RUN_DIR=<folder> python scripts/report_new.py"""
 from __future__ import annotations

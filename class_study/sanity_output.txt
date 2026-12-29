@@ -1,0 +1,184 @@
+development units (series x forecaster): 42; bundles (x 2 dev origins): 84; every bundle reaches series index < view.known <= first evaluation test point (asserted in code)
+
+CHECK 1: infinite parameter returns ACI-equal's radii on all 12 steps; tolerance 1e-9 absolute
+  recency bw=inf     max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  recency bw=1e12    max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  spectral bw=inf    max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  spectral bw=1e12   max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  olcp c=inf         max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  olcp c=1e12        max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  rescp tau=inf      max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+  rescp tau=1e12     max |radius - ACI-equal radius| over 84 bundles = 0.000e+00
+CHECK 1: PASS
+
+CHECK 2: weights >= 0, finite, sum to 1, at every test step, every grid value, every bundle (OLCP-style, ResCP-style, and the recency and spectral Gaussian kernels through the generic route)
+  OLCP-style and ResCP-style weight vectors checked: 133500; smallest weight 8.766e-41; max |sum - 1| = 6.661e-16; invalid: 0
+  recency and spectral Gaussian weights (every 6th bundle, 8 bandwidths): 37200 vectors, all valid: True
+CHECK 2: PASS
+
+EXTRA: generic weighted route vs engine.kernel_paths (Gaussian recency and spectral, every 4th bundle x 3 bandwidths x 12 steps): max |diff| = 0.000e+00  PASS
+
+CHECK 3: ACI-equal radii vs the stored radii of the earlier runs on the development origins (steps BASE_STEPS, 10 values).
+  The stored arrays are float32, so the comparison is exact equality after casting ours to float32 (on the common prefix when the dev block is cut); largest differences also shown.
+  U.S. utilities           arima      origin 1  stored shape (10, 105)  mine (10, 105)  exact(float32)=True  max rel diff 5.50e-08
+  U.S. utilities           arima      origin 2  stored shape (10, 105)  mine (10, 105)  exact(float32)=True  max rel diff 5.50e-08
+  U.S. utilities           regression origin 1  stored shape (10, 105)  mine (10, 105)  exact(float32)=True  max rel diff 5.29e-08
+  U.S. utilities           regression origin 2  stored shape (10, 105)  mine (10, 105)  exact(float32)=True  max rel diff 5.36e-08
+  U.S. gasoline            arima      origin 1  stored shape (10, 187)  mine (10, 187)  exact(float32)=True  max rel diff 5.89e-08
+  U.S. gasoline            arima      origin 2  stored shape (10, 187)  mine (10, 187)  exact(float32)=True  max rel diff 5.51e-08
+  U.S. gasoline            regression origin 1  stored shape (10, 187)  mine (10, 187)  exact(float32)=True  max rel diff 5.74e-08
+  U.S. gasoline            regression origin 2  stored shape (10, 187)  mine (10, 187)  exact(float32)=True  max rel diff 5.74e-08
+  Seattle temperature      arima      origin 1  stored shape (10, 146)  mine (10, 146)  exact(float32)=True  max rel diff 5.70e-08
+  Seattle temperature      arima      origin 2  stored shape (10, 146)  mine (10, 146)  exact(float32)=True  max rel diff 5.45e-08
+  Seattle temperature      regression origin 1  stored shape (10, 146)  mine (10, 146)  exact(float32)=True  max rel diff 5.02e-08
+  Seattle temperature      regression origin 2  stored shape (10, 146)  mine (10, 146)  exact(float32)=True  max rel diff 5.77e-08
+  German electricity       arima      origin 1  stored shape (10, 438)  mine (10, 438)  exact(float32)=True  max rel diff 5.76e-08
+  German electricity       arima      origin 2  stored shape (10, 438)  mine (10, 438)  exact(float32)=True  max rel diff 5.79e-08
+  German electricity       regression origin 1  stored shape (10, 438)  mine (10, 438)  exact(float32)=True  max rel diff 5.79e-08
+  German electricity       regression origin 2  stored shape (10, 438)  mine (10, 438)  exact(float32)=True  max rel diff 5.49e-08
+  Mauna Loa CO2            arima      origin 1  stored shape (10, 228)  mine (10, 228)  exact(float32)=True  max rel diff 5.45e-08
+  Mauna Loa CO2            arima      origin 2  stored shape (10, 228)  mine (10, 228)  exact(float32)=True  max rel diff 5.48e-08
+  Mauna Loa CO2            regression origin 1  stored shape (10, 228)  mine (10, 228)  exact(float32)=True  max rel diff 5.84e-08
+  Mauna Loa CO2            regression origin 2  stored shape (10, 228)  mine (10, 228)  exact(float32)=True  max rel diff 5.57e-08
+  Sunspots                 arima      origin 1  stored shape (10, 31)  mine (10, 31)  exact(float32)=True  max rel diff 5.36e-08
+  Sunspots                 arima      origin 2  stored shape (10, 31)  mine (10, 31)  exact(float32)=True  max rel diff 4.67e-08
+  Sunspots                 regression origin 1  stored shape (10, 31)  mine (10, 31)  exact(float32)=True  max rel diff 3.75e-08
+  Sunspots                 regression origin 2  stored shape (10, 31)  mine (10, 31)  exact(float32)=True  max rel diff 4.87e-08
+  El Nino                  arima      origin 1  stored shape (10, 73)  mine (10, 73)  exact(float32)=True  max rel diff 5.74e-08
+  El Nino                  arima      origin 2  stored shape (10, 73)  mine (10, 73)  exact(float32)=True  max rel diff 5.81e-08
+  El Nino                  regression origin 1  stored shape (10, 73)  mine (10, 73)  exact(float32)=True  max rel diff 5.86e-08
+  El Nino                  regression origin 2  stored shape (10, 73)  mine (10, 73)  exact(float32)=True  max rel diff 5.36e-08
+  U.S. real GDP            arima      origin 1  stored shape (10, 20)  mine (10, 20)  exact(float32)=True  max rel diff 4.50e-08
+  U.S. real GDP            arima      origin 2  stored shape (10, 20)  mine (10, 20)  exact(float32)=True  max rel diff 3.96e-08
+  U.S. real GDP            regression origin 1  stored shape (10, 20)  mine (10, 20)  exact(float32)=True  max rel diff 3.89e-08
+  U.S. real GDP            regression origin 2  stored shape (10, 20)  mine (10, 20)  exact(float32)=True  max rel diff 5.15e-08
+  Nile flow                arima      origin 1  stored shape (10, 10)  mine (10, 10)  exact(float32)=True  max rel diff 4.62e-08
+  Nile flow                arima      origin 2  stored shape (10, 10)  mine (10, 10)  exact(float32)=True  max rel diff 3.65e-08
+  Nile flow                regression origin 1  stored shape (10, 10)  mine (10, 10)  exact(float32)=True  max rel diff 4.10e-08
+  Nile flow                regression origin 2  stored shape (10, 10)  mine (10, 10)  exact(float32)=True  max rel diff 4.39e-08
+  WB_COPPER_M              arima      origin 1  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.13e-08
+  WB_COPPER_M              arima      origin 2  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.73e-08
+  WB_COPPER_M              regression origin 1  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.41e-08
+  WB_COPPER_M              regression origin 2  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.31e-08
+  EIA_CRUDE_STOCKS_W       arima      origin 1  stored shape (10, 227)  mine (10, 227)  exact(float32)=True  max rel diff 5.15e-08
+  EIA_CRUDE_STOCKS_W       arima      origin 2  stored shape (10, 227)  mine (10, 227)  exact(float32)=True  max rel diff 5.59e-08
+  EIA_CRUDE_STOCKS_W       regression origin 1  stored shape (10, 227)  mine (10, 227)  exact(float32)=True  max rel diff 5.62e-08
+  EIA_CRUDE_STOCKS_W       regression origin 2  stored shape (10, 227)  mine (10, 227)  exact(float32)=True  max rel diff 5.31e-08
+  ZEN_SAUGEEN_DAY          arima      origin 1  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.40e-08
+  ZEN_SAUGEEN_DAY          arima      origin 2  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.72e-08
+  ZEN_SAUGEEN_DAY          regression origin 1  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.78e-08
+  ZEN_SAUGEEN_DAY          regression origin 2  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.66e-08
+  ONS_D7BT                 arima      origin 1  stored shape (10, 47)  mine (10, 47)  exact(float32)=True  max rel diff 3.94e-08
+  ONS_D7BT                 arima      origin 2  stored shape (10, 47)  mine (10, 46)  exact(float32)=True  max rel diff 5.34e-08
+  ONS_D7BT                 regression origin 1  stored shape (10, 47)  mine (10, 47)  exact(float32)=True  max rel diff 5.49e-08
+  ONS_D7BT                 regression origin 2  stored shape (10, 47)  mine (10, 46)  exact(float32)=True  max rel diff 5.30e-08
+  ABS_UNEMP_RATE_M         arima      origin 1  stored shape (10, 59)  mine (10, 59)  exact(float32)=True  max rel diff 5.82e-08
+  ABS_UNEMP_RATE_M         arima      origin 2  stored shape (10, 59)  mine (10, 59)  exact(float32)=True  max rel diff 5.03e-08
+  ABS_UNEMP_RATE_M         regression origin 1  stored shape (10, 59)  mine (10, 59)  exact(float32)=True  max rel diff 4.97e-08
+  ABS_UNEMP_RATE_M         regression origin 2  stored shape (10, 59)  mine (10, 59)  exact(float32)=True  max rel diff 4.72e-08
+  EIA_ETHANOL_PROD_W       arima      origin 1  stored shape (10, 86)  mine (10, 86)  exact(float32)=True  max rel diff 4.89e-08
+  EIA_ETHANOL_PROD_W       arima      origin 2  stored shape (10, 86)  mine (10, 86)  exact(float32)=True  max rel diff 5.28e-08
+  EIA_ETHANOL_PROD_W       regression origin 1  stored shape (10, 86)  mine (10, 86)  exact(float32)=True  max rel diff 4.68e-08
+  EIA_ETHANOL_PROD_W       regression origin 2  stored shape (10, 86)  mine (10, 86)  exact(float32)=True  max rel diff 5.01e-08
+  WB_GOLD_M                arima      origin 1  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.27e-08
+  WB_GOLD_M                arima      origin 2  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.68e-08
+  WB_GOLD_M                regression origin 1  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.26e-08
+  WB_GOLD_M                regression origin 2  stored shape (10, 80)  mine (10, 80)  exact(float32)=True  max rel diff 5.33e-08
+  EIA_NATGAS_STORAGE_W     arima      origin 1  stored shape (10, 88)  mine (10, 88)  exact(float32)=True  max rel diff 4.85e-08
+  EIA_NATGAS_STORAGE_W     arima      origin 2  stored shape (10, 88)  mine (10, 88)  exact(float32)=True  max rel diff 5.26e-08
+  EIA_NATGAS_STORAGE_W     regression origin 1  stored shape (10, 88)  mine (10, 88)  exact(float32)=True  max rel diff 5.59e-08
+  EIA_NATGAS_STORAGE_W     regression origin 2  stored shape (10, 88)  mine (10, 88)  exact(float32)=True  max rel diff 4.99e-08
+  EIA_REFINERY_UTIL_W      arima      origin 1  stored shape (10, 188)  mine (10, 188)  exact(float32)=True  max rel diff 5.51e-08
+  EIA_REFINERY_UTIL_W      arima      origin 2  stored shape (10, 188)  mine (10, 188)  exact(float32)=True  max rel diff 5.45e-08
+  EIA_REFINERY_UTIL_W      regression origin 1  stored shape (10, 188)  mine (10, 188)  exact(float32)=True  max rel diff 5.14e-08
+  EIA_REFINERY_UTIL_W      regression origin 2  stored shape (10, 188)  mine (10, 188)  exact(float32)=True  max rel diff 5.64e-08
+  ZEN_USBIRTHS_DAY         arima      origin 1  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.52e-08
+  ZEN_USBIRTHS_DAY         arima      origin 2  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.71e-08
+  ZEN_USBIRTHS_DAY         regression origin 1  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.57e-08
+  ZEN_USBIRTHS_DAY         regression origin 2  stored shape (10, 500)  mine (10, 500)  exact(float32)=True  max rel diff 5.48e-08
+  EIA_GASOLINE_STOCKS_W    arima      origin 1  stored shape (10, 193)  mine (10, 193)  exact(float32)=True  max rel diff 5.01e-08
+  EIA_GASOLINE_STOCKS_W    arima      origin 2  stored shape (10, 193)  mine (10, 193)  exact(float32)=True  max rel diff 5.73e-08
+  EIA_GASOLINE_STOCKS_W    regression origin 1  stored shape (10, 193)  mine (10, 193)  exact(float32)=True  max rel diff 5.33e-08
+  EIA_GASOLINE_STOCKS_W    regression origin 2  stored shape (10, 193)  mine (10, 193)  exact(float32)=True  max rel diff 5.70e-08
+  ABS_RETAIL_TURNOVER_M    arima      origin 1  stored shape (10, 52)  mine (10, 52)  exact(float32)=True  max rel diff 5.19e-08
+  ABS_RETAIL_TURNOVER_M    arima      origin 2  stored shape (10, 52)  mine (10, 52)  exact(float32)=True  max rel diff 4.77e-08
+  ABS_RETAIL_TURNOVER_M    regression origin 1  stored shape (10, 52)  mine (10, 52)  exact(float32)=True  max rel diff 5.02e-08
+  ABS_RETAIL_TURNOVER_M    regression origin 2  stored shape (10, 52)  mine (10, 52)  exact(float32)=True  max rel diff 4.69e-08
+  bundles exactly reproduced: 84/84; series with every stored bundle reproduced: 21/21
+CHECK 3: PASS
+
+EXTRA 2: spectral and recency radii at the rule bandwidth vs the stored 'spec_rc' and 'rec_rc' radii of the earlier runs (float32 exact, dev origins): 168/168  PASS
+
+CHECK 4: development coverage (mean over the two development origins) within 0.05 of 0.90 for at least 75 % of the 18 main series, per forecaster x method x regime (default, tuned; joint shown)
+  arima      aci_equal    default : 15/18 within 0.05 (need 14) ok   min cov 0.831, max 0.941
+  arima      aci_equal    joint   : 16/18 within 0.05 (need 14) ok   min cov 0.844, max 0.932
+  arima      aci_equal    tuned   : 16/18 within 0.05 (need 14) ok   min cov 0.844, max 0.932
+  arima      aci_recency  default : 17/18 within 0.05 (need 14) ok   min cov 0.878, max 0.957
+  arima      aci_recency  joint   : 18/18 within 0.05 (need 14) ok   min cov 0.855, max 0.938
+  arima      aci_recency  tuned   : 17/18 within 0.05 (need 14) ok   min cov 0.843, max 0.946
+  arima      olcp         default : 13/18 within 0.05 (need 14) FAIL   min cov 0.884, max 0.995
+  arima      olcp         joint   : 17/18 within 0.05 (need 14) ok   min cov 0.843, max 0.946
+  arima      olcp         tuned   : 18/18 within 0.05 (need 14) ok   min cov 0.878, max 0.944
+  arima      rescp        default : 18/18 within 0.05 (need 14) ok   min cov 0.862, max 0.950
+  arima      rescp        joint   : 18/18 within 0.05 (need 14) ok   min cov 0.852, max 0.938
+  arima      rescp        tuned   : 18/18 within 0.05 (need 14) ok   min cov 0.852, max 0.938
+  arima      spectral     default : 15/18 within 0.05 (need 14) ok   min cov 0.831, max 0.975
+  arima      spectral     joint   : 17/18 within 0.05 (need 14) ok   min cov 0.837, max 0.925
+  arima      spectral     tuned   : 16/18 within 0.05 (need 14) ok   min cov 0.831, max 0.956
+  regression aci_equal    default : 10/18 within 0.05 (need 14) FAIL   min cov 0.637, max 0.932
+  regression aci_equal    joint   : 14/18 within 0.05 (need 14) ok   min cov 0.705, max 0.920
+  regression aci_equal    tuned   : 14/18 within 0.05 (need 14) ok   min cov 0.705, max 0.920
+  regression aci_recency  default : 16/18 within 0.05 (need 14) ok   min cov 0.760, max 0.958
+  regression aci_recency  joint   : 17/18 within 0.05 (need 14) ok   min cov 0.753, max 0.925
+  regression aci_recency  tuned   : 17/18 within 0.05 (need 14) ok   min cov 0.781, max 0.915
+  regression olcp         default : 14/18 within 0.05 (need 14) ok   min cov 0.668, max 0.957
+  regression olcp         joint   : 16/18 within 0.05 (need 14) ok   min cov 0.740, max 0.938
+  regression olcp         tuned   : 17/18 within 0.05 (need 14) ok   min cov 0.726, max 0.931
+  regression rescp        default : 14/18 within 0.05 (need 14) ok   min cov 0.688, max 0.928
+  regression rescp        joint   : 16/18 within 0.05 (need 14) ok   min cov 0.747, max 0.920
+  regression rescp        tuned   : 15/18 within 0.05 (need 14) ok   min cov 0.767, max 0.926
+  regression spectral     default : 15/18 within 0.05 (need 14) ok   min cov 0.654, max 0.944
+  regression spectral     joint   : 15/18 within 0.05 (need 14) ok   min cov 0.747, max 0.909
+  regression spectral     tuned   : 14/18 within 0.05 (need 14) ok   min cov 0.726, max 0.938
+CHECK 4: FAIL
+  series outside the band (main set, default or tuned):
+    arima aci_equal default: WB_COPPER_M 0.850; EIA_ETHANOL_PROD_W 0.849; WB_GOLD_M 0.831
+    arima aci_equal tuned: U.S. utilities 0.848; WB_GOLD_M 0.844
+    arima aci_recency default: ONS_D7BT 0.957
+    arima aci_recency tuned: EIA_ETHANOL_PROD_W 0.843
+    arima olcp default: U.S. utilities 0.995; WB_COPPER_M 0.963; ONS_D7BT 0.978; EIA_NATGAS_STORAGE_W 0.955; ABS_RETAIL_TURNOVER_M 0.962
+    arima spectral default: WB_COPPER_M 0.975; ABS_UNEMP_RATE_M 0.975; WB_GOLD_M 0.831
+    arima spectral tuned: WB_COPPER_M 0.956; WB_GOLD_M 0.831
+    regression aci_equal default: U.S. utilities 0.819; Seattle temperature 0.637; Mauna Loa CO2 0.849; WB_COPPER_M 0.831; ONS_D7BT 0.829; EIA_ETHANOL_PROD_W 0.849; WB_GOLD_M 0.775; ABS_RETAIL_TURNOVER_M 0.673
+    regression aci_equal tuned: U.S. utilities 0.843; Seattle temperature 0.705; WB_GOLD_M 0.838; ABS_RETAIL_TURNOVER_M 0.808
+    regression aci_recency default: Seattle temperature 0.760; ABS_UNEMP_RATE_M 0.958
+    regression aci_recency tuned: Seattle temperature 0.781
+    regression olcp default: Seattle temperature 0.668; ONS_D7BT 0.957; EIA_ETHANOL_PROD_W 0.837; ABS_RETAIL_TURNOVER_M 0.837
+    regression olcp tuned: Seattle temperature 0.726
+    regression rescp default: U.S. utilities 0.843; Seattle temperature 0.688; WB_GOLD_M 0.819; ABS_RETAIL_TURNOVER_M 0.721
+    regression rescp tuned: Seattle temperature 0.767; ONS_D7BT 0.850; ABS_RETAIL_TURNOVER_M 0.817
+    regression spectral default: Seattle temperature 0.654; WB_GOLD_M 0.775; ABS_RETAIL_TURNOVER_M 0.750
+    regression spectral tuned: Seattle temperature 0.726; ONS_D7BT 0.828; WB_GOLD_M 0.844; ABS_RETAIL_TURNOVER_M 0.837
+
+CHECK 5: causality. Values (regression forecaster) or scores and features (all bundles sampled) after index t0 are replaced; radii at indices <= t0 must not change.
+  value-level perturbation: 20 (series, method) comparisons; max |radius change| at indices <= t0 = 0.000e+00
+  score/feature-level perturbation on 17 bundles x 5 methods: max |radius change| at indices <= t0 = 0.000e+00
+CHECK 5: PASS
+
+CHECK 6: agreement with the authors' MIT-licensed ResCP code on WB_COPPER_M (development origin 1), by TRANSCRIPTION of their formulas into this test.
+  repository: [path of the local copy of the repository, not shipped] ; origin RobertoNeglia/reservoir-conformal-prediction (from .git/logs/HEAD) ; commit 1d8e560b77890ee1fc7acad591d33b7b3e4b694f ; licence file: MIT License
+  import test in isolated mode (python -I) of the modules their sampler needs: ModuleNotFoundError: No module named 'torch'
+  Normal-mode check of the packages their sampler file imports (no import of their code): torch: present; pytorch_lightning: MISSING; tsl: MISSING
+  pytorch_lightning and tsl are not installed and were not installed; their sampler module cannot be imported. THIS IS A TRANSCRIPTION CHECK, NOT AN IMPORT.
+  Transcribed (source line numbers in reservoir_conformal_prediction/src):
+    torch_reservoir_computing/reservoir.py lines 132-136 and 154-155 (state update): state_before_tanh = W_internal @ previous_state + W_input @ current_input; state = tanh(state_before_tanh) (leak None, noise 0)
+    reservoir_conformal_residual_sampler.py lines 711-712 (state normalisation): X = X / norm(X, axis=1)
+    reservoir_conformal_residual_sampler.py lines 100-101 and 136 (class ConformalResidualSampler, cosine, no decay) and lines 828-830 (numpy class): unnorm = cal_states @ test_state.T; weights = softmax(unnorm / T)
+  (a) reservoir update with identical w_in and W: max |our state[t] - their state[t-1]| = 0.000e+00 (ours is indexed one step earlier by design: state at t is built from inputs up to t-1; theirs includes the input at t)
+  (b) normalised states, identical: max |diff| = 0.000e+00
+  (c) weights, identical normalised states: 400 weight vectors (5 tau x 80 test steps); max |our weight - their softmax weight| = 2.220e-16  (required <= 1e-8)
+  Differences in definition found by reading their source (reported, not tuned away): their sampler draws residuals by multinomial sampling from the weights and takes quantiles of the sample, ours takes the weighted finite-sample rank; their reservoir defaults are sparse with Bernoulli +-1 input weights and leak/density options, ours is dense uniform(-1,1) with no leak (rule file, section 5); their calibration set is fixed with optional linear or exponential decay (ours: growing pool, no decay); their states include the current input. None of these is a disagreement about the weight function; each is a difference in procedure that section 8 of the rule file already says this check does not cover.
+  Their torch code runs in float32; the transcription runs in float64.
+CHECK 6: PASS (transcription, not import)
+
+SUMMARY: check1 PASS, check2 PASS, check3 PASS, check4 FAIL, check5 PASS, check6 PASS (transcription), extra PASS, extra2 PASS   (85 s)

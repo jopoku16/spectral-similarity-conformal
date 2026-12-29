@@ -1,0 +1,24 @@
+Independent recomputation of eval_P1.csv from eval_results.csv (variant main only)
+Code: code/recompute_independent.py (does not import or read study.py).
+Stored rows 126, recomputed rows 126, matched 126, only in stored 0, only in recomputed 0
+
+Column                max |stored - recomputed|   (bootstrap: see note)
+k                    0.000e+00
+mean_D               8.882e-15
+sd_D                 1.510e-14
+t_lo                 8.438e-15
+t_hi                 2.309e-14
+signflip_p           8.327e-17
+boot_lo              7.105e-15
+boot_hi              1.776e-14
+
+label_t              label mismatches: 0 of 126
+label_boot           label mismatches: 0 of 126
+label                label mismatches: 0 of 126
+
+Notes:
+- D per series = 100 (mean NIS_method - mean NIS_comparator)/mean NIS_comparator, mean NIS over the two evaluation origins.
+- t interval: mean +- t(0.99375, k-1) sd/sqrt(k). Sign-flip: exact enumeration of all 2^k sign patterns of the series D values, statistic |mean|, two-sided, ties counted with a 1e-9 relative tolerance.
+- Bootstrap: percentile bootstrap over series, 20,000 draws, seed 20261227, a fresh generator for every cell (default_rng(seed).integers(0,k,(20000,k)), percentiles 0.625 and 99.375); the bootstrap columns agree with the stored ones to rounding.
+- Unseen = 18 main series minus the 8 series on which the two added weightings had been run before. Label rule: t label = bootstrap label and sign-flip p < 0.0125 exactly when the t interval excludes 0.
+- Nothing stored was changed. Recomputed table: recompute_P1.csv.

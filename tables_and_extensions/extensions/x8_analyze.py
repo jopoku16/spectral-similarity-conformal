@@ -1,6 +1,6 @@
 """Extension X8: d of spectral ACI with the plain rank by bandwidth, inside the grid (stored files) and beyond it (x8_runs).
 
-Rules: EXTENSION_RULES_FIX4_X8.md.
+Rules: the extension rule file of X8.
 
     python extensions/x8_analyze.py --grid-only     part (a) only, from stored files; writes x8_part_a_grid.txt
     python extensions/x8_analyze.py                 parts (a), (b), (c); writes x8_plain_rank_bandwidth.json and .txt

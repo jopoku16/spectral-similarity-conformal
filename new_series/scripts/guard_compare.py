@@ -1,4 +1,4 @@
-"""Guard gate (NEW_SERIES_RULES_FROZEN.md B4). Compares the guard run (first run's nine series through the copied scripts,
+"""Guard gate (rule B4 of the new-series rule file). Compares the guard run (first run's nine series through the copied scripts,
 folder guard_run) with the first run's saved outputs. Writes guard_run/GUARD_PASS.json on success.
     python scripts/guard_compare.py
 Tolerance: absolute 1e-12 on every numeric column (timing column 'seconds' excepted), equal text columns, equal row sets;

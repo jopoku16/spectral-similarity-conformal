@@ -1,0 +1,12 @@
+\begin{tabular}{l l >{\raggedright\arraybackslash}p{10.5cm}}
+\toprule
+Check & Result & Statement \\
+\midrule
+1 & Pass & Parameter $=\infty$ (and $10^{12}$) returns the ACI radii on all 12 steps in all 84 bundles for recency, spectral, OLCP-style and ResCP-style; maximum difference 0 (tolerance $10^{-9}$). \\
+2 & Pass & 133{,}500 OLCP-style and ResCP-style weight vectors finite, non-negative, peak $\le 1$, sums to one within $10^{-12}$. \\
+3 & Pass & ACI radii equal the stored radii of the earlier runs exactly after float32 casting in 84 of 84 development bundles (21 of 21 series, both forecasters). \\
+4 & Fail & Fails in 2 of 30 cells (the other 28 pass): regression residuals, ACI, default step, 10 of 18 series within 0.05 of 0.90 (need 14); ARIMA residuals, OLCP-style, default step, 13 of 18 (need 14). Not a code fault; no rule, method or code was changed; recorded as a diagnostic that failed in these two cells. \\
+5 & Pass & Replacing values, scores, features or states after index $t_0$ leaves the radii up to $t_0$ unchanged (maximum change 0). \\
+6 & Pass (transcription) & A transcription check against the published source, not an import: the authors\textquotesingle{} sampler could not be imported, their code was not run. With our matrices and states, our weights equal their softmax weights to $2.2\times10^{-16}$ over 400 weight vectors (required $10^{-8}$) on Copper price, origin 1. \\
+\bottomrule
+\end{tabular}

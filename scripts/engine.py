@@ -1,10 +1,10 @@
 """Core engine: vectorised-over-steps implementations of the interval methods.
 
-Frozen rules: TEST_RULES.md (sha256 in TEST_RULES.sha256).  New code written after the freeze.
+Frozen rules: the rule file of the first analysis (its hash is read from a small file that is not shipped).  New code written after the freeze.
 
 Everything here is a re-implementation.  The pool of past scores and the kernel
 weights do not depend on the step, so every function evaluates all steps from one pass
-over the test times.  Conventions follow A's release v2.0.0 (see TEST_RULES.md F5):
+over the test times.  Conventions follow A's release v2.0.0 (see rule F5):
 
 * ACI and scaled ACI and AgACI use the order statistic of rank min(ceil((n+1)(1-a)), n).
 * Kernel methods: 'plain' = weighted quantile at level 1-a, 'rc' = finite-sample rank

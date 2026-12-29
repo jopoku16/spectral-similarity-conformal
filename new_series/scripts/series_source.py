@@ -1,6 +1,6 @@
 """Series table of the run. Switch by the environment variable SERIES_SET:
    first (the first run's nine series, through the released series_specs; used only by the guard)
-   new   (the twelve new series of NEW_SERIES_RULES_FROZEN.md Part A, read from series_csv\\<ID>.csv; the default)
+   new   (the twelve new series of Part A of the new-series rule file, read from series_csv\\<ID>.csv; the default)
 SERIES_ONLY (optional, comma separated names) keeps only those series, in table order (not used in the frozen run).
 The new table is in draw order. Settings by frequency (rule section 9): monthly 12, 72, 12; weekly 52, 156, 365.25/7; daily 7, 180, 7
 (nominal period, spectral window, phase period)."""
